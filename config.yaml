@@ -1,0 +1,13 @@
+onboarding:
+  seen:
+    profile_build_offered: true
+model: groq/compound
+fallback_model:
+  - provider: groq
+    model: groq/compound-mini
+  - provider: groq
+    model: llama-3.3-70b-versatile
+  - provider: nvidia
+    model: meta/llama-3.1-8b-instruct
+  - provider: gemini
+    model: gemini-3.5-flash

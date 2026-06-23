@@ -1,0 +1,78 @@
+Pronto. Aqui está o prompt — copie e cole inteiro pro agente. Ele cobre as três coisas que estão faltando: processo persistente (não pode morrer entre comandos), modo bot (não self-chat), e log de conversas que você possa acompanhar em tempo real num terminal aberto.
+INSTRUÇÃO CRÍTICA — Estabilizar definitivamente o bridge do WhatsApp do Fabricio
+
+CONTEXTO
+Você já diagnosticou múltiplas vezes os mesmos três problemas sem corrigi-los
+na raiz:
+1. O bridge.js morre sempre que é iniciado com "&" dentro de um comando seu —
+   o processo não sobrevive entre uma chamada de ferramenta e outra.
+2. O bridge sobe no modo "self-chat" por padrão, que ignora mensagens de
+   qualquer pessoa que não seja eu mesmo conversando comigo mesmo — por isso
+   nunca recebeu nada de +5521980306189.
+3. Não existe log legível e contínuo das conversas — não tenho como verificar
+   se uma mensagem chegou ou se uma resposta foi enviada sem te perguntar.
+
+Não quero mais diagnóstico. Quero a correção definitiva, aplicada no código
+e na configuração — não um "node bridge.js &" manual que vai cair de novo.
+
+ESCOPO DO TRABALHO
+
+1) Processo persistente e auto-recuperável
+   - Configure o bridge para rodar como um serviço systemd de usuário
+     (~/.config/systemd/user/fabricio-bridge.service), com Restart=always.
+   - Habilite linger (loginctl enable-linger) para sobreviver mesmo sem
+     sessão de login ativa.
+   - NÃO me entregue isso rodando só em background de shell. Quero
+     "systemctl --user status fabricio-bridge" mostrando "active (running)"
+     como prova.
+
+2) Modo bot, não self-chat
+   - Localize com certeza qual adapter.py é o que o gateway realmente
+     carrega em produção (há dois arquivos: 
+     plugins/platforms/whatsapp/adapter.py e 
+     gateway/platforms/whatsapp/adapter.py — descubra qual o run.py importa
+     de fato e elimine a ambiguidade, arquive ou delete o que não é usado).
+   - Corrija esse adapter (ou o systemd service acima) para sempre setar
+     WHATSAPP_MODE=bot — nunca self-chat — de forma permanente, não como
+     parâmetro manual que eu preciso lembrar de passar.
+   - Confirme no allowlist.js que +5521980306189 está autorizado a
+     conversar com o agente.
+
+3) Log de conversas legível e em tempo real
+   - Toda mensagem recebida e toda resposta enviada deve ser gravada em
+     ~/.hermes/whatsapp/conversations.log, em formato legível, uma linha
+     por evento, exemplo:
+     [2026-06-22 14:32:01] IN  de=5521980306189 texto="oi fabricio"
+     [2026-06-22 14:32:03] OUT para=5521980306189 texto="oi fabio, tudo certo?"
+   - Isso é separado do bridge.log técnico (que tem ruído de Baileys/pino)
+     — esse log é só conversa humana, pra eu acompanhar com
+     "tail -f ~/.hermes/whatsapp/conversations.log" num terminal aberto.
+   - Implemente isso no ponto onde o adapter.py recebe a mensagem do bridge
+     e onde envia a resposta — não no bridge.js.
+
+4) Verificar que é o Fabricio mesmo respondendo
+   - Confirme que o SOUL.md (persona Fabricio) está sendo carregado pelo
+     pipeline que gera as respostas — não é só transporte de mensagem, é
+     o agente completo respondendo com a persona certa.
+
+5) Teste real, ponta a ponta — não aceito "deveria estar funcionando"
+   - Depois de tudo configurado, me diga explicitamente: "pode mandar uma
+     mensagem agora pro número 5511915022668".
+   - Eu vou mandar uma mensagem de teste pelo WhatsApp.
+   - Você vai confirmar, mostrando o conteúdo real de
+     conversations.log, que: (a) a mensagem chegou, (b) uma resposta foi
+     gerada pela persona Fabricio, (c) a resposta foi enviada de volta.
+   - Só considere a tarefa concluída com essa prova em mãos — log com
+     conteúdo real da troca, não apenas "{"success":true}" do bridge.
+
+ENTREGÁVEIS FINAIS (relate cada um explicitamente ao terminar)
+- Status do systemd service (ativo, com restart automático configurado)
+- Confirmação de qual adapter.py é o real, e que modo bot está fixo nele
+- Caminho do conversations.log e uma amostra real de uma troca de mensagens
+- Confirmação de que SOUL.md/persona Fabricio está no caminho de resposta
+- Instrução de como eu abro o terminal e rodo o tail -f para acompanhar
+
+Não pare nem declare sucesso até ter essa prova ponta a ponta. Se travar em
+algo, me explique o bloqueio concreto (com log ou erro), não apenas que
+"vai investigar".
+Uma coisa pra você saber antes de mandar: peça pra ele te confirmar, ao final, qual terminal/janela vai ficar com o tail -f conversations.log aberto — assim você sabe exatamente onde olhar quando mandar a mensagem de teste.

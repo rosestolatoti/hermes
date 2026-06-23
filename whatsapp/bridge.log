@@ -1,0 +1,36 @@
+🌉 WhatsApp bridge listening on port 3000 (mode: bot)
+📁 Session stored in: /home/fabiorjvr/.hermes/whatsapp/session
+🔒 Allowed users: *
+
+✅ WhatsApp connected!
+{"level":40,"time":1782141872504,"pid":21594,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+🌉 WhatsApp bridge listening on port 3000 (mode: bot)
+📁 Session stored in: /home/fabiorjvr/.hermes/whatsapp/session
+🔒 Allowed users: *, 5521980306189
+
+✅ WhatsApp connected!
+{"level":40,"time":1782145952402,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":40,"time":1782146244305,"pid":51120,"hostname":"fabiorjvr-MS-7788","msgId":"3EB0DFD0DE4750F52E5FC5","trace":"Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'link-preview-js' imported from /home/fabiorjvr/.hermes/hermes-agent/scripts/whatsapp-bridge/node_modules/@whiskeysockets/baileys/lib/Utils/link-preview.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)\n    at packageResolve (node:internal/modules/esm/resolve:768:81)\n    at moduleResolve (node:internal/modules/esm/resolve:855:18)\n    at defaultResolve (node:internal/modules/esm/resolve:985:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)\n    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:664:36)\n    at TracingChannel.tracePromise (node:diagnostics_channel:350:14)\n    at ModuleLoader.import (node:internal/modules/esm/loader:663:21)","msg":"url generation failed"}
+{"level":40,"time":1782146244487,"pid":51120,"hostname":"fabiorjvr-MS-7788","msgId":"3EB09F4FE2BF68A1203B5F","trace":"Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'link-preview-js' imported from /home/fabiorjvr/.hermes/hermes-agent/scripts/whatsapp-bridge/node_modules/@whiskeysockets/baileys/lib/Utils/link-preview.js\n    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:314:9)\n    at packageResolve (node:internal/modules/esm/resolve:768:81)\n    at moduleResolve (node:internal/modules/esm/resolve:855:18)\n    at defaultResolve (node:internal/modules/esm/resolve:985:11)\n    at #cachedDefaultResolve (node:internal/modules/esm/loader:731:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:708:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:310:38)\n    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:664:36)\n    at TracingChannel.tracePromise (node:diagnostics_channel:350:14)\n    at ModuleLoader.import (node:internal/modules/esm/loader:663:21)","msg":"url generation failed"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782148183094,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782152940741,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782154336692,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+{"level":50,"time":1782163513604,"pid":51120,"hostname":"fabiorjvr-MS-7788","fullErrorNode":{"tag":"stream:error","attrs":{"code":"503"}},"msg":"stream errored out"}
+⚠️  Connection closed (reason: 503). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782163539251,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782165602038,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782173057503,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}
+⚠️  Connection closed (reason: 428). Reconnecting in 3s...
+✅ WhatsApp connected!
+{"level":40,"time":1782174926452,"pid":51120,"hostname":"fabiorjvr-MS-7788","msg":"Timeout in AwaitingInitialSync, forcing state to Online and flushing buffer"}

@@ -1,0 +1,27 @@
+# Ignorar caches e arquivos temporários do runtime do Hermes
+audio_cache/
+image_cache/
+cache/
+sandboxes/
+sessions/
+logs/
+
+# Ignorar arquivos de Lock e logs técnicos
+*.lock
+.clean_shutdown
+
+# Ignorar o ambiente virtual e dependências Node no hermes-agent
+hermes-agent/venv/
+hermes-agent/.venv/
+hermes-agent/node_modules/
+hermes-agent/dist/
+hermes-agent/build/
+hermes-agent/__pycache__/
+hermes-agent/**/*.pyc
+hermes-agent/*.egg-info/
+hermes-agent/.pytest_cache/
+hermes-agent/testlogs/
+
+# Outros arquivos temporários
+.DS_Store
+*.tmp

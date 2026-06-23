@@ -1,0 +1,223 @@
+================================================================================
+PLANO DE DIAGNÓSTICO E CORREÇÃO — AGENTE FABRICIO VIA WHATSAPP
+================================================================================
+Gerado em: 2026-06-22 14:15 (horário de Brasília)
+Autor: Análise automatizada do sistema Hermes instalado em ~/.hermes/
+
+================================================================================
+PARTE 1 — ESTADO ATUAL DO SISTEMA (o que já funciona)
+================================================================================
+
+✅ Bridge WhatsApp (bridge.js) — FUNCIONANDO
+   - Serviço systemd: fabricio-bridge.service → active (running), PID 51120
+   - Uptime: 29+ minutos contínuos
+   - Health check: curl localhost:3000/health → {"status":"connected"}
+   - Modo: bot (correto, não self-chat)
+   - Sessão: /home/fabiorjvr/.hermes/whatsapp/session (pareado e conectado)
+   - Allowed users: *, 5521980306189
+
+✅ Gateway Hermes (hermes-gateway.service) — ATIVO MAS NÃO FUNCIONAL
+   - Serviço systemd: hermes-gateway.service → active (running), PID 55210
+   - Conectou ao bridge: "[Whatsapp] Using existing bridge (status: connected)"
+   - gateway_state.json: {"platforms":{"whatsapp":{"state":"connected"}}}
+   - channel_directory.json: whatsapp já tem 1 contato (Fábio Ferreira)
+   - PORÉM: active_agents = 0 (nenhum agente respondendo)
+
+✅ conversations.log — FUNCIONANDO (parcialmente)
+   - Já registra mensagens IN e OUT
+   - Caminho: ~/.hermes/whatsapp/conversations.log
+   - Conteúdo atual mostra que 1 mensagem chegou ("ola, tudo bem ?")
+   - PORÉM: a resposta foi ERRO de API, não resposta do Fabricio
+
+✅ Configuração WhatsApp (.env) — CORRETA
+   - WHATSAPP_ENABLED=true
+   - WHATSAPP_MODE=bot
+   - WHATSAPP_ALLOWED_USERS=*
+   - GATEWAY_ALLOW_ALL_USERS=true
+
+✅ Persona Fabricio (SOUL.md) — EXISTE E CARREGADA
+   - Arquivo: /home/fabiorjvr/.hermes/SOUL.md (32 linhas, persona completa)
+   - O sistema Hermes carrega SOUL.md automaticamente via prompt_builder.py
+   - Quando o agente FUNCIONAR, vai responder como Fabricio
+
+✅ Modificações no adapter.py — APLICADAS
+   - Linha 567: whatsapp_mode = "bot" (hardcoded, nunca mais self-chat)
+   - Linhas 1283-1316: handle_message() e _log_conversation_event() implementados
+   - Log de IN/OUT para conversations.log funcionando
+
+================================================================================
+PARTE 2 — CAUSA RAIZ DO PROBLEMA (por que o Fabricio NÃO responde)
+================================================================================
+
+🚨 PROBLEMA ÚNICO E CENTRAL: O MODELO DE IA ESTÁ COM QUOTA ESGOTADA
+
+O gateway está configurado para usar o provider "gemini" com o modelo
+"gemini-3.1-pro-preview" como padrão. Esse modelo está no tier gratuito do
+Google e a quota foi COMPLETAMENTE ESGOTADA (limit: 0).
+
+EVIDÊNCIA CONCRETA dos logs do journalctl:
+────────────────────────────────────────────────────────────────
+  Provider: gemini  Model: gemini-3.1-pro-preview
+  HTTP 429 (RESOURCE_EXHAUSTED): You exceeded your current quota
+  * Quota exceeded: generate_content_free_tier_requests, limit: 0
+  * Quota exceeded: generate_content_free_tier_input_token_count, limit: 0
+  ❌ Rate limited after 3 retries
+  💀 Final error: HTTP 429
+────────────────────────────────────────────────────────────────
+
+O QUE ACONTECE NA PRÁTICA:
+1. Mensagem chega pelo WhatsApp → bridge.js recebe → ✅ OK
+2. Gateway detecta a mensagem → adapter.py processa → ✅ OK
+3. Gateway tenta gerar resposta chamando API do Gemini → ❌ FALHA (429)
+4. Após 3 tentativas, gateway envia mensagem de ERRO ao usuário
+5. Gateway retorna erro e NÃO instancia um agente (active_agents: 0)
+
+PROVA DEFINITIVA no conversations.log:
+────────────────────────────────────────────────────────────────
+  [13:37:10] IN  de=216792836399263 texto="ola, tudo bem ?"
+  [13:37:10] OUT texto="📬 No home channel is set..."  ← msg de sistema
+  [13:37:24] OUT texto="⏱️ Rate limited..."             ← erro de API
+  [13:37:24] OUT texto="❌ Rate limited after 3 retries" ← erro final
+────────────────────────────────────────────────────────────────
+
+A mensagem CHEGOU. O bridge ENTREGOU. O gateway RECEBEU.
+Mas a IA não conseguiu gerar resposta porque o modelo está bloqueado.
+
+================================================================================
+PARTE 3 — REQUISITOS NOVOS DO USUÁRIO
+================================================================================
+
+1. USAR O MELHOR MODELO DE PROGRAMAÇÃO DISPONÍVEL (FREE)
+   Dentre os modelos gratuitos e funcionais disponíveis no seu PC:
+   - groq/compound: Excelente modelo de programação, pois conta com suporte nativo
+     a web search e code execution (execução de código pelo próprio agente).
+   - llama-3.3-70b-versatile (via Groq): É o modelo de 70 bilhões de parâmetros,
+     altamente capaz em raciocínio lógico, depuração e escrita de código.
+
+2. RETORNO E FEEDBACK GARANTIDOS SE A QUOTA FOR EXCEDIDA
+   - Atualmente, se a quota estourar, o Hermes envia um trace técnico horrível
+     em JSON ou desliga.
+   - Queremos garantir que se a quota estiver estourada, o Fabricio SEMPRE envie
+     uma resposta limpa e compreensível em português de volta pelo WhatsApp.
+
+================================================================================
+PARTE 4 — PLANO DE CORREÇÃO (PASSO A PASSO)
+================================================================================
+
+═══════════════════════════════════════════════════════════════
+PASSO 1: Configurar a Cadeia de Fallback no config.yaml
+═══════════════════════════════════════════════════════════════
+
+Para garantir que o agente responda mesmo se o modelo principal estourar a cota,
+podemos configurar uma cadeia de backup ("fallback_model") no topo do arquivo
+`~/.hermes/config.yaml`. Se o principal falhar, o Hermes ativa o próximo da fila.
+
+Propomos o seguinte conteúdo para o `~/.hermes/config.yaml`:
+────────────────────────────────────────────────────────────────
+onboarding:
+  seen:
+    profile_build_offered: true
+
+# 1. Modelo Principal (Melhor para Programação/Ferramentas)
+model: groq/compound
+
+# 2. Modelos de Backup (Em ordem de qualidade/disponibilidade)
+fallback_model:
+  - provider: groq
+    model: llama-3.3-70b-versatile
+  - provider: nvidia
+    model: meta/llama-3.1-8b-instruct
+  - provider: gemini
+    model: gemini-3.5-flash
+  - provider: zai
+    model: glm-4.5-flash
+────────────────────────────────────────────────────────────────
+
+Isso garante que se o `groq/compound` falhar por limite de requisições, o Hermes
+tentará usar o `llama-3.3-70b-versatile`, depois os modelos da NVIDIA, Gemini
+e GLM.
+
+═══════════════════════════════════════════════════════════════
+PASSO 2: Interceptar Erros de API no Gateway para Mensagem Limpa
+═══════════════════════════════════════════════════════════════
+
+Para garantir que o usuário receba uma mensagem amigável em português quando todos
+os modelos da cadeia de fallback falharem ou estiverem sem quota, propomos
+modificar a tratamento de erros no gateway em `/home/fabiorjvr/.hermes/hermes-agent/gateway/run.py`
+(Linha 16115).
+
+Código original:
+────────────────────────────────────────────────────────────────
+            if not final_response:
+                error_msg = f"⚠️ {result['error']}" if result.get("error") else ""
+                return {
+                    "final_response": error_msg,
+                    ...
+────────────────────────────────────────────────────────────────
+
+Modificação proposta (interceptador de cota/rate-limit):
+────────────────────────────────────────────────────────────────
+            if not final_response:
+                err = result.get("error", "")
+                err_str = str(err).lower()
+                if any(x in err_str for x in ["quota", "429", "rate limit", "resource_exhausted", "limit exceeded"]):
+                    error_msg = "Desculpe, a cota de uso da API de Inteligência Artificial do Fabricio foi temporariamente excedida em todos os provedores gratuitos. Por favor, tente novamente em instantes."
+                else:
+                    error_msg = f"⚠️ {err}" if err else ""
+                return {
+                    "final_response": error_msg,
+                    ...
+────────────────────────────────────────────────────────────────
+
+Isso garante que o usuário SEMPRE receba um feedback legível caso a IA falhe por quota.
+
+═══════════════════════════════════════════════════════════════
+PASSO 3: Aplicar as Configurações
+═══════════════════════════════════════════════════════════════
+
+1. Atualizar o `~/.hermes/config.yaml` com as definições de modelo e fallback.
+2. Aplicar o patch de tratamento de erro amigável em `gateway/run.py`.
+
+═══════════════════════════════════════════════════════════════
+PASSO 4: Reiniciar e Monitorar
+═══════════════════════════════════════════════════════════════
+
+  systemctl --user restart hermes-gateway
+
+  Verificar se o gateway subiu com sucesso:
+  systemctl --user status hermes-gateway
+
+  Visualizar o log em tempo real:
+  tail -f ~/.hermes/whatsapp/conversations.log
+
+═══════════════════════════════════════════════════════════════
+PASSO 5: Teste Real
+═══════════════════════════════════════════════════════════════
+
+  1. Enviar mensagem de programação/teste pelo WhatsApp.
+  2. Acompanhar a resposta no terminal.
+
+================================================================================
+PARTE 5 — CHECKLIST DE VERIFICAÇÃO COMPLETA
+================================================================================
+
+  [ ] 1. Config.yaml atualizado com groq/compound e cadeia de fallback
+  [ ] 2. Patch de resposta amigável de quota aplicado no gateway/run.py
+  [ ] 3. hermes-gateway.service reiniciado e ativo
+  [ ] 4. WhatsApp Bridge (fabricio-bridge.service) ativo e saudável na porta 3000
+  [ ] 5. Terminal com tail -f conversations.log aberto
+  [ ] 6. Envio de mensagem de teste do WhatsApp
+  [ ] 7. Resposta gerada via Groq/Compound (ou fallback se necessário) e entregue
+  [ ] 8. Teste de simulação de erro de cota (se aplicável) retorna mensagem limpa
+
+================================================================================
+PARTE 6 — RESUMO EXECUTIVO
+================================================================================
+
+Com o novo plano, o Fabricio utilizará o **groq/compound** como modelo principal
+(o melhor modelo gratuito para tarefas de programação com execução de código
+e pesquisa web), e terá uma cadeia automática de backup com Llama 3.3 70B,
+NVIDIA Llama, Gemini Flash e GLM Flash.
+Adicionalmente, se todas as cotas estiverem esgotadas, o gateway interceptará
+o erro técnico e responderá uma mensagem limpa em português informando o ocorrido
+para manter o usuário sempre atualizado.
