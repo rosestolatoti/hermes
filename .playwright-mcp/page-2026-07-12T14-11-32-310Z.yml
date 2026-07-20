@@ -1,0 +1,471 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content":
+      - /url: "#main-content"
+    - banner [ref=e3]:
+      - generic [ref=e7]:
+        - link "Statista Homepage" [ref=e8] [cursor=pointer]:
+          - /url: https://www.statista.com
+        - search [ref=e24]:
+          - textbox "Search" [ref=e25]:
+            - /placeholder: Search Statistics
+          - button "Search for content" [ref=e26] [cursor=pointer]
+        - generic [ref=e29]:
+          - navigation "Primary" [ref=e31]:
+            - list [ref=e32]:
+              - listitem [ref=e33]:
+                - generic [ref=e34]:
+                  - link "Statistics" [ref=e35] [cursor=pointer]:
+                    - /url: /markets/
+                  - button "Statistics" [ref=e36] [cursor=pointer]
+              - listitem [ref=e39]:
+                - button "Insights" [ref=e40] [cursor=pointer]
+              - listitem [ref=e43]:
+                - link "Research AI" [ref=e44] [cursor=pointer]:
+                  - /url: /research-ai/
+              - listitem [ref=e45]:
+                - generic [ref=e46]:
+                  - link "Connect" [ref=e47] [cursor=pointer]:
+                    - /url: /business/connect-api/
+                    - text: Connect
+                    - generic [ref=e48]: New
+                  - button "Connect" [ref=e49] [cursor=pointer]
+              - listitem [ref=e52]:
+                - link "Daily Data" [ref=e53] [cursor=pointer]:
+                  - /url: /chartoftheday/
+              - listitem [ref=e54]:
+                - generic [ref=e55]:
+                  - link "Services" [ref=e56] [cursor=pointer]:
+                    - /url: /business/about-us/
+                  - button "Services" [ref=e57] [cursor=pointer]
+              - listitem [ref=e60]:
+                - button "Solutions" [ref=e61] [cursor=pointer]
+              - listitem [ref=e64]:
+                - generic [ref=e65]:
+                  - link "Prices & Access" [ref=e66] [cursor=pointer]:
+                    - /url: /accounts/individuals/
+                  - button "Prices & Access" [ref=e67] [cursor=pointer]
+          - navigation "Meta" [ref=e71]:
+            - list [ref=e72]:
+              - listitem [ref=e73]:
+                - button "Select language" [ref=e74] [cursor=pointer]
+              - listitem [ref=e77]:
+                - button "Login" [ref=e79] [cursor=pointer]
+    - main [ref=e81]:
+      - region [ref=e83]:
+        - navigation "breadcrumbs" [ref=e84]:
+          - list [ref=e85]:
+            - listitem [ref=e86]:
+              - link "Technology & Telecommunications" [ref=e87] [cursor=pointer]:
+                - /url: /markets/418/technology-telecommunications/
+              - text: ›
+            - listitem [ref=e88]:
+              - link "Software" [ref=e89] [cursor=pointer]:
+                - /url: /markets/418/topic/484/software/
+        - generic [ref=e90]:
+          - heading "Most used programming languages among developers worldwide as of 2025" [level=2] [ref=e92]
+          - article "Most used programming languages among developers worldwide as of 2025" [ref=e94]:
+            - generic [ref=e95]:
+              - generic [ref=e97]:
+                - generic [ref=e100]:
+                  - paragraph [ref=e101]: The chart is not accessible to screen readers. Please switch to the table view to access the data.
+                  - generic [ref=e102]:
+                    - generic [ref=e105]:
+                      - img [ref=e106]:
+                        - generic [ref=e134]: Share of respondents
+                        - generic [ref=e180]:
+                          - generic [ref=e181]: JavaScript
+                          - generic [ref=e182]: HTML/CSS
+                          - generic [ref=e183]: SQL
+                          - generic [ref=e184]: Python
+                          - generic [ref=e185]: Bash/Shell
+                          - generic [ref=e186]: TypeScript
+                          - generic [ref=e187]: Java
+                          - generic [ref=e188]: C#
+                          - generic [ref=e189]: C++
+                          - generic [ref=e190]: PowerShell
+                          - generic [ref=e191]: C
+                          - generic [ref=e192]: PHP
+                          - generic [ref=e193]: Go
+                          - generic [ref=e194]: Rust
+                          - generic [ref=e195]: Kotlin
+                          - generic [ref=e196]: Lua
+                          - generic [ref=e197]: Assembly
+                          - generic [ref=e198]: Ruby
+                          - generic [ref=e199]: Dart
+                          - generic [ref=e200]: Swift
+                          - generic [ref=e201]: R
+                          - generic [ref=e202]: Groovy
+                          - generic [ref=e203]: Visual Basic (.Net)
+                          - generic [ref=e204]: VBA
+                          - generic [ref=e205]: MATLAB
+                          - generic [ref=e206]: Perl
+                          - generic [ref=e207]: GDScript
+                          - generic [ref=e208]: Elixir
+                          - generic [ref=e209]: Scala
+                          - generic [ref=e210]: Delphi
+                          - generic [ref=e211]: Lisp
+                          - generic [ref=e212]: MicroPython
+                          - generic [ref=e213]: Zig
+                          - generic [ref=e214]: Erlang
+                          - generic [ref=e215]: Fortran
+                          - generic [ref=e216]: Ada
+                          - generic [ref=e217]: F#
+                          - generic [ref=e218]: OCaml
+                          - generic [ref=e219]: Gleam
+                          - generic [ref=e220]: Prolog
+                          - generic [ref=e221]: COBOL
+                          - generic [ref=e222]: Mojo
+                      - generic [ref=e223]: 0%
+                      - generic [ref=e224]: 20%
+                      - generic [ref=e225]: 40%
+                      - generic [ref=e226]: 60%
+                      - generic [ref=e227]: 80%
+                    - button [ref=e229] [cursor=pointer]: Expand statistic
+                - generic [ref=e232]:
+                  - paragraph [ref=e234]:
+                    - button [ref=e235] [cursor=pointer]
+                  - generic [ref=e239]:
+                    - link "© Statista 2026" [ref=e241] [cursor=pointer]:
+                      - /url: /statistics/report-content/statistic/793628
+                    - button [ref=e246] [cursor=pointer]
+                - generic [ref=e250]:
+                  - generic [ref=e251]:
+                    - button "Settings" [ref=e252] [cursor=pointer]
+                    - tooltip "Adjust the presentation of the statistic and data points." [ref=e255]
+                  - generic [ref=e256]:
+                    - button "Share on Social Media" [ref=e257] [cursor=pointer]
+                    - tooltip "Share the statistic on social media channels or embed the statistic in your website using \"Embed Code\", where available." [ref=e260]
+                  - generic [ref=e261]:
+                    - button "Citation" [ref=e262] [cursor=pointer]
+                    - 'tooltip "Cite this statistic and select one of the following formats: APA, Chicago, Harvard, MLA & Bluebook." [ref=e265]'
+                  - generic [ref=e266]:
+                    - button "Print" [ref=e267] [cursor=pointer]
+                    - tooltip "Print the statistic including description and metadata." [ref=e270]
+              - generic [ref=e272]:
+                - generic [ref=e275]:
+                  - generic [ref=e276]: Download
+                  - generic [ref=e277]:
+                    - button "PDF +" [ref=e279] [cursor=pointer]:
+                      - generic [ref=e281]: PDF
+                      - generic [ref=e282]: +
+                    - button "XLS +" [ref=e284] [cursor=pointer]:
+                      - generic [ref=e286]: XLS
+                      - generic [ref=e287]: +
+                    - button "PNG +" [ref=e289] [cursor=pointer]:
+                      - generic [ref=e291]: PNG
+                      - generic [ref=e292]: +
+                    - button "PPT +" [ref=e294] [cursor=pointer]:
+                      - generic [ref=e296]: PPT
+                      - generic [ref=e297]: +
+                - article [ref=e300]:
+                  - generic [ref=e301]:
+                    - generic [ref=e302]:
+                      - generic [ref=e303]: Source
+                      - paragraph [ref=e304]:
+                        - button "Show sources information" [ref=e305] [cursor=pointer]
+                        - button "Show publisher information" [ref=e308] [cursor=pointer]
+                        - link "Use Ask Statista Research Service" [ref=e311] [cursor=pointer]:
+                          - /url: https://ask.statista.com/
+                    - generic [ref=e314]:
+                      - generic [ref=e315]: Release date
+                      - paragraph [ref=e316]: July 2025
+                  - generic [ref=e317]:
+                    - generic [ref=e318]:
+                      - generic [ref=e319]: Region
+                      - paragraph [ref=e320]: Worldwide
+                    - generic [ref=e321]:
+                      - generic [ref=e322]: Survey time period
+                      - paragraph [ref=e323]: May 29 to June 23, 2025
+                    - generic [ref=e324]:
+                      - generic [ref=e325]: Number of respondents
+                      - paragraph [ref=e326]: 49,009 respondents
+                    - generic [ref=e327]:
+                      - generic [ref=e328]: Special properties
+                      - paragraph [ref=e329]: Software developers
+                    - generic [ref=e330]:
+                      - generic [ref=e331]: Method of interview
+                      - paragraph [ref=e332]: Online survey
+                    - generic [ref=e333]:
+                      - generic [ref=e334]: Supplementary notes
+                      - paragraph
+                      - paragraph [ref=e335]: "Original question: \"Which programming, scripting, and markup languages have you done extensive development work in over the past year, and which do you want to work in over the next year? (If you both worked with the language and want to continue to do so, please check both boxes in that row.)\""
+                      - paragraph
+                    - generic [ref=e336]:
+                      - generic [ref=e337]: Citation formats
+                      - button "Citation formats View options" [ref=e338] [cursor=pointer]:
+                        - generic [ref=e341]: Citation formats
+                        - text: View options
+          - article [ref=e342]:
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - heading "Most used programming languages among developers worldwide 2025" [level=1] [ref=e347]
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - text: Published by
+                    - generic [ref=e350]:
+                      - link "Christy Tila" [ref=e351] [cursor=pointer]:
+                        - /url: /aboutus/our-research-commitment/2385/christy-tila
+                      - text: ","
+                  - text: Jul 6, 2026
+              - generic [ref=e352]:
+                - generic [ref=e353]:
+                  - link "Link to Statistic" [ref=e354] [cursor=pointer]:
+                    - /url: "#statisticContainer"
+                  - paragraph [ref=e356]: As of 2025, JavaScript and HTML/CSS are the most commonly used programming languages among software developers around the world, with more than 66 percent of respondents stating that they used JavaScript and just around 61.9 percent using HTML/CSS. Python, SQL, and Bash/Shell rounded out the top five most widely used programming languages around the world.
+                  - heading "Programming languages" [level=2] [ref=e357]
+                  - paragraph [ref=e358]:
+                    - text: At a very basic level, programming languages serve as sets of instructions that direct computers on how to behave and carry out tasks. Thanks to the increased prevalence of, and reliance on, computers and electronic devices in today’s society, these languages play a crucial role in the everyday lives of people around the world. An increasing number of people are interested in furthering their understanding of these tools through courses and
+                    - link "bootcamps" [ref=e359] [cursor=pointer]:
+                      - /url: /statistics/626932/north-america-coding-bootcamp-graduating-student-numbers/
+                    - text: ", while current developers are constantly"
+                    - link "seeking new languages" [ref=e360] [cursor=pointer]:
+                      - /url: /statistics/793631/worldwide-developer-survey-most-wanted-languages/
+                    - text: and resources to learn to add to their skills. Furthermore, programming knowledge is becoming an important skill to possess within various industries throughout the business world. Job seekers with skills in Python, R, and SQL will find their knowledge to be among the most highly
+                    - link "desirable data science skills" [ref=e361] [cursor=pointer]:
+                      - /url: /statistics/1016247/united-states-wanted-data-science-skills/
+                    - text: and likely assist in their search for employment.
+                - button "Read more" [ref=e364] [cursor=pointer]
+          - article [ref=e367]:
+            - generic [ref=e368]:
+              - heading "Other statistics on the topic Software development" [level=2] [ref=e369]:
+                - generic [ref=e370]: Other statistics on the topic
+                - link "Software development" [ref=e371] [cursor=pointer]:
+                  - /url: /topics/1694/app-developers/
+              - generic [ref=e374]:
+                - link "+ Formal education levels of software developers 2025" [ref=e375] [cursor=pointer]:
+                  - /url: /statistics/793568/worldwide-developer-survey-level-formal-education/
+                  - generic [ref=e376]: +
+                  - paragraph [ref=e379]: Formal education levels of software developers 2025
+                - link "+ Programming languages used for software development worldwide 2024" [ref=e380] [cursor=pointer]:
+                  - /url: /statistics/869092/worldwide-software-developer-survey-languages-used/
+                  - generic [ref=e381]: +
+                  - paragraph [ref=e384]: Programming languages used for software development worldwide 2024
+                - link "+ Number of programming languages used software development organizations global 2024" [ref=e385] [cursor=pointer]:
+                  - /url: /statistics/1616230/share-of-programming-languages-used-globally/
+                  - generic [ref=e386]: +
+                  - paragraph [ref=e389]: Number of programming languages used software development organizations global 2024
+                - link "+ Most popular programming languages worldwide 2024" [ref=e390] [cursor=pointer]:
+                  - /url: /statistics/1292294/popular-it-skills-worldwide/
+                  - generic [ref=e391]: +
+                  - paragraph [ref=e394]: Most popular programming languages worldwide 2024
+      - generic [ref=e397]:
+        - generic [ref=e399]:
+          - text: Access all statistics starting from
+          - strong [ref=e400]: $1,788 USD
+          - text: yearly
+          - superscript [ref=e401]:
+            - text: "*"
+            - superscript
+        - button "Prices & Access" [ref=e404] [cursor=pointer]
+      - generic [ref=e405]:
+        - paragraph [ref=e406]: "* For commercial use only"
+        - generic [ref=e407]:
+          - generic [ref=e408]:
+            - generic [ref=e409]:
+              - paragraph [ref=e410]: Basic Account
+              - generic [ref=e411]: For single users
+              - generic [ref=e415]:
+                - generic [ref=e416]: $0 USD
+                - generic [ref=e417]: Always free
+              - link "Register now" [ref=e419] [cursor=pointer]:
+                - /url: /accounts/individuals?recommendation=basic
+              - generic [ref=e420]: Access limited to Free Statistics. Premium Statistics are not included.
+            - list [ref=e421]:
+              - listitem [ref=e422]:
+                - generic [ref=e426]: Free Statistics
+          - generic [ref=e427]:
+            - generic [ref=e428]: Based on your interests
+            - generic [ref=e429]:
+              - paragraph [ref=e430]: Starter Account
+              - generic [ref=e431]: For single users
+              - generic [ref=e435]:
+                - generic [ref=e436]: $149 USD
+                - generic [ref=e437]:
+                  - text: per month, billed annually
+                  - superscript [ref=e438]: "1"
+              - link "Buy now" [ref=e440] [cursor=pointer]:
+                - /url: /accounts/individuals?recommendation=starter
+            - list [ref=e441]:
+              - listitem [ref=e442]:
+                - generic [ref=e446]: Free Statistics
+              - listitem [ref=e447]:
+                - generic [ref=e451]: Premium Statistics
+          - generic [ref=e452]:
+            - generic [ref=e453]:
+              - paragraph [ref=e454]: Professional Account
+              - generic [ref=e455]: For teams of up to 99 users
+              - generic [ref=e459]: Talk to sales for pricing
+              - link "Contact us" [ref=e462] [cursor=pointer]:
+                - /url: /31/request/custom-solution/1/form/professional_account
+            - list [ref=e463]:
+              - listitem [ref=e464]:
+                - generic [ref=e468]: Free + Premium Statistics
+              - listitem [ref=e469]:
+                - generic [ref=e473]: Reports
+              - listitem [ref=e474]:
+                - generic [ref=e478]: Market Insights
+        - paragraph [ref=e479]: 1 All prices do not include sales tax. The account requires an annual contract and will renew after one year to the regular list price.
+        - link "Compare accounts" [ref=e481] [cursor=pointer]:
+          - /url: /accounts/individuals#accountOverview__table
+      - generic [ref=e487]:
+        - generic [ref=e488]: "Leading companies trust Statista:"
+        - generic [ref=e489]:
+          - img "paypal" [ref=e490]
+          - img "google" [ref=e491]
+          - img "adobe" [ref=e492]
+          - img "pg" [ref=e493]
+          - img "samsung" [ref=e494]
+          - img "telekom" [ref=e495]
+      - region [ref=e497]:
+        - generic [ref=e498]:
+          - heading [level=2] [ref=e499]:
+            - generic [ref=e500]:
+              - strong [ref=e501]: "Related reports:"
+              - text: Available to download in PDF or PPTX format
+          - generic [ref=e502]:
+            - generic [ref=e505]:
+              - img "All datain one format" [ref=e506]
+              - generic [ref=e507]: All data in one format
+            - generic [ref=e509]:
+              - generic [ref=e510]:
+                - generic [ref=e511]: Python
+                - list [ref=e512]:
+                  - listitem [ref=e513]: 32 page/s
+                  - listitem [ref=e514]: English
+                  - listitem [ref=e516]: pptx
+                  - listitem [ref=e518]: Detailed references
+              - paragraph [ref=e519]: "Everything on \"Python\" in one document: edited and divided into chapters, including detailed references."
+              - link "Go to report" [ref=e521] [cursor=pointer]:
+                - /url: /study/135459/python-programming-language/
+          - generic [ref=e522]:
+            - generic [ref=e523]: Further reports
+            - list [ref=e524]:
+              - listitem [ref=e525]:
+                - link "IT skills" [ref=e526] [cursor=pointer]:
+                  - /url: /study/109392/it-skills/
+              - listitem [ref=e529]:
+                - link "Software development" [ref=e530] [cursor=pointer]:
+                  - /url: /study/15207/app-developers-statista-dossier/
+              - listitem [ref=e533]:
+                - link "Employment in the IT industry" [ref=e534] [cursor=pointer]:
+                  - /url: /study/62497/employment-in-the-it-industry/
+              - listitem [ref=e537]:
+                - link "AI in software development" [ref=e538] [cursor=pointer]:
+                  - /url: /study/203859/ai-in-software-development/
+      - blockquote [ref=e545]:
+        - blockquote [ref=e548]: Statista has been my savior on several occasions. The site is easy to maneuver and the data is in a format that can go right into a report or presentation.
+        - img "Marlene Greenfield" [ref=e550]
+        - paragraph [ref=e551]: Marlene Greenfield Vice President, Hearst Magazines
+      - region [ref=e553]:
+        - generic [ref=e554]:
+          - heading [level=2] [ref=e555]:
+            - generic [ref=e556]:
+              - strong [ref=e557]: Statistics on
+              - text: "\" Python \""
+          - generic [ref=e559]:
+            - tablist [ref=e560]:
+              - tab "Overview" [selected] [ref=e562] [cursor=pointer]
+              - tab "Consumption" [ref=e564] [cursor=pointer]
+              - tab "Special focus:frameworks" [ref=e566] [cursor=pointer]
+              - tab "Special focus:Django" [ref=e568] [cursor=pointer]
+              - tab "Software developer market" [ref=e570] [cursor=pointer]
+            - tabpanel "Overview" [ref=e572]:
+              - generic [ref=e573]:
+                - generic [ref=e574]: The most important statistics
+                - list [ref=e575]:
+                  - listitem [ref=e576]:
+                    - link "Most used programming languages among developers worldwide 2025" [ref=e577] [cursor=pointer]:
+                      - /url: /statistics/793628/worldwide-developer-survey-most-used-languages/
+                  - listitem [ref=e580]:
+                    - link "Length of time developers have spent on coding globally 2024" [ref=e581] [cursor=pointer]:
+                      - /url: /statistics/789933/worldwide-developer-survey-years-spent-coding/
+                  - listitem [ref=e584]:
+                    - link "YoY increase in open source downloads globally 2023, by ecosystem" [ref=e585] [cursor=pointer]:
+                      - /url: /statistics/1268862/worldwide-open-source-downloads-ecosystems-growth/
+                  - listitem [ref=e588]:
+                    - link "Global method of Python programmers developing for the cloud 2019-2023" [ref=e589] [cursor=pointer]:
+                      - /url: /statistics/1238921/python-users-developing-for-cloud/
+      - region [ref=e593]:
+        - generic [ref=e594]:
+          - heading "Discover Statista" [level=2] [ref=e596]
+          - search [ref=e598]:
+            - generic [ref=e599]: Statista Search
+            - textbox "Statista Search" [ref=e601]:
+              - /placeholder: Find statistics, forecasts and reports
+            - button "Statista Search" [ref=e602] [cursor=pointer]
+          - generic [ref=e604]:
+            - text: Need help with using Statista for your research?
+            - link "Tutorials and first steps" [ref=e605] [cursor=pointer]:
+              - /url: /getting-started/welcome-to-statista
+      - generic [ref=e607]:
+        - heading [level=2] [ref=e608]:
+          - generic [ref=e609]:
+            - strong [ref=e610]: "Further Content:"
+            - text: You might find this interesting as well
+        - generic [ref=e612]:
+          - heading "Topics" [level=3] [ref=e613]
+          - link "Software development" [ref=e614] [cursor=pointer]:
+            - /url: /topics/1694/app-developers/
+          - link "Apple" [ref=e616] [cursor=pointer]:
+            - /url: /topics/847/apple/
+          - link "Smartphones" [ref=e618] [cursor=pointer]:
+            - /url: /topics/840/smartphones/
+          - link "Microsoft" [ref=e620] [cursor=pointer]:
+            - /url: /topics/823/microsoft/
+      - generic [ref=e625]:
+        - generic [ref=e627]:
+          - generic [ref=e628]: Do you have any questions about our business solutions?
+          - paragraph [ref=e629]: We provide you with detailed information about our Professional Account.
+        - button "Contact us now" [ref=e632] [cursor=pointer]
+    - contentinfo [ref=e633]:
+      - navigation "Secondary" [ref=e635]:
+        - list [ref=e636]:
+          - listitem [ref=e637]:
+            - link "Home" [ref=e638] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e639]:
+            - link "About Statista" [ref=e640] [cursor=pointer]:
+              - /url: /business/about-us
+          - listitem [ref=e641]:
+            - link "Career" [ref=e642] [cursor=pointer]:
+              - /url: https://career.statista.com
+          - listitem [ref=e643]:
+            - link "Contact" [ref=e644] [cursor=pointer]:
+              - /url: /contact/
+          - listitem [ref=e645]:
+            - link "Help & FAQ" [ref=e646] [cursor=pointer]:
+              - /url: /help/
+          - listitem [ref=e647]:
+            - link "Report Bug" [ref=e648] [cursor=pointer]:
+              - /url: /bugreport/
+          - listitem [ref=e649]:
+            - link "Privacy" [ref=e650] [cursor=pointer]:
+              - /url: /imprint/#privacy/
+          - listitem [ref=e651]:
+            - button "Cookie settings" [ref=e652] [cursor=pointer]
+          - listitem [ref=e653]:
+            - link "Imprint" [ref=e654] [cursor=pointer]:
+              - /url: /imprint/
+  - generic:
+    - status
+  - dialog "We respect your privacy" [ref=e657]:
+    - generic [ref=e658]:
+      - generic [ref=e659]:
+        - generic:
+          - heading "We respect your privacy" [level=2] [ref=e660]
+          - generic [ref=e661]:
+            - text: This website and our 903 partners use cookies to store and access personal data such as unique identifiers to ensure that the content is accurate, up to date and that the website functions properly. You can control your cookie preferences at any time through the 'Cookie settings' button. If you consent, we will use those means to collect information about your visits for aggregated statistics to improve our service.
+            - link "More information about your privacy, opens in a new tab" [ref=e662] [cursor=pointer]:
+              - /url: https://www.statista.com/imprint/
+              - text: Privacy Statement
+          - generic [ref=e663]:
+            - heading "We and our partners process data to provide:" [level=3] [ref=e664]
+            - paragraph [ref=e666]:
+              - text: Use precise geolocation data. Actively scan device characteristics for identification. Store and/or access information on a device. Personalised advertising and content, advertising and content measurement, audience research and services development.
+              - button "List of Partners (vendors)" [ref=e667] [cursor=pointer]
+      - generic [ref=e669]:
+        - button "Adjust settings, Opens the preference center dialog" [ref=e670] [cursor=pointer]: Adjust settings
+        - generic [ref=e671]:
+          - button "Reject optional cookies" [ref=e672] [cursor=pointer]
+          - button "Accept all" [ref=e673] [cursor=pointer]

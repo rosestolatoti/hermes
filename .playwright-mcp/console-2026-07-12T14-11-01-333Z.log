@@ -1,0 +1,4 @@
+[    1431ms] Uncaught ReferenceError: define is not defined
+    at <anonymous> (https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@%5E1.0.1/dist/embed-amd.js:1:0)
+[    2291ms] [ERROR] Got invalid theme mode: . Resetting to auto. @ https://pandas.pydata.org/docs/_static/scripts/pydata-sphinx-theme.js?digest=956a7be408686d7d6a7b:0
+[    2291ms] [LOG] [PST]: Changed to auto mode using the light theme. @ https://pandas.pydata.org/docs/_static/scripts/pydata-sphinx-theme.js?digest=956a7be408686d7d6a7b:0

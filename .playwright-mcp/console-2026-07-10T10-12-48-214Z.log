@@ -1,0 +1,25 @@
+[    2485ms] [WARNING] Amazon APS script loaded. @ https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:1
+[    2769ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js?cb=31099614:18
+[    2782ms] [WARNING] [GPT] Slot.setForceSafeFrame is deprecated, use Slot.setConfig({safeFrame: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js?cb=31099614:18
+[    3043ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.forbes.com/blaize/profile:0
+[    3051ms] [LOG] Error fetching Zephr user information! @ https://i.forbesimg.com/simple-site/dist/js/nextJS-2770ed481dc1ea5e22a9.js:1
+[    3356ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.forbes.com/blaize/account:0
+[    3906ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://www.forbes.com/blaize/profile/savedArticles:0
+[    4767ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://id.rlcdn.com/464246.gif?partner_uid=05507a5d-f609-4e4c-a3ae-de0be567fb25:0
+[    4835ms] [LOG] [BC]Item will not be scraped due to incorrect type:  !== article @ https://forbes.blueconic.net/script.js:141
+[    4842ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://forbes.blueconic.net/plugin/library/087de3517b0d2d65dac863715c9e268c:14
+[    5151ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.ipredictive.com/d/sync/cookie/generic?https://us-u.openx.net/w/1.0/sd?id=537073028&val=${ADELPHIC_CUID}:0
+[    5344ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js?cb=31099614:18
+[    5362ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js?cb=31099614:18
+[    5639ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://idsync.rlcdn.com/395886.gif?partner_uid=3518287170038661178:0
+[    5640ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://idsync.rlcdn.com/380609.gif?gdpr=0&partner_uid=KkTM7H8Qwb4xQJi5ekDU7ykWmroxF8y6fkMjX_c_:0
+[    5659ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://ups.analytics.yahoo.com/ups/58813/fed?gpp_sid=-1&gdpr=false&us_privacy=1---&v=1&url=https%3A%2F%2Fwww.forbes.com%2Fcouncils%2Fforbestechcouncil%2F:0
+[    4767ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://id.rlcdn.com/464246.gif?partner_uid=05507a5d-f609-4e4c-a3ae-de0be567fb25:0
+[    5151ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://sync.ipredictive.com/d/sync/cookie/generic?https://us-u.openx.net/w/1.0/sd?id=537073028&val=${ADELPHIC_CUID}:0
+[    6334ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    6334ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    6387ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0

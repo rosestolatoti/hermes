@@ -1,0 +1,885 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - text:  
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - button "Site navigation" [ref=e6] [cursor=pointer]:
+        - img [ref=e7]: 
+      - link [ref=e11] [cursor=pointer]:
+        - /url: ../../index.html
+        - img "pandas 3.0.4 documentation - Home" [ref=e12]
+      - text:       
+      - button "Search" [ref=e14] [cursor=pointer]:
+        - img [ref=e15]: 
+      - button "On this page" [ref=e17] [cursor=pointer]:
+        - img [ref=e18]: 
+  - main [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - navigation "Breadcrumb" [ref=e29]:
+          - list [ref=e30]:
+            - listitem [ref=e31]:
+              - link "Home" [ref=e32] [cursor=pointer]:
+                - /url: ../../index.html
+                - img [ref=e33]: 
+            - listitem [ref=e35]:
+              - text: 
+              - link "Getting started" [ref=e36] [cursor=pointer]:
+                - /url: ../index.html
+            - listitem [ref=e37]:
+              - text: 
+              - link "Comparison with other tools" [ref=e38] [cursor=pointer]:
+                - /url: index.html
+            - listitem [ref=e39]:
+              - text: 
+              - generic [ref=e40]: Comparison with spreadsheets
+        - article [ref=e41]:
+          - generic [ref=e42]:
+            - heading "Comparison with spreadsheets" [level=1] [ref=e43]
+            - paragraph [ref=e44]:
+              - text: Since many potential pandas users have some familiarity with spreadsheet programs like
+              - link "Excel" [ref=e45] [cursor=pointer]:
+                - /url: https://support.microsoft.com/en-us/excel
+              - text: ", this page is meant to provide some examples of how various spreadsheet operations would be performed using pandas. This page will use terminology and link to documentation for Excel, but much will be the same/similar in"
+              - link "Google Sheets" [ref=e46] [cursor=pointer]:
+                - /url: https://support.google.com/a/users/answer/9282959
+              - text: ","
+              - link "LibreOffice Calc" [ref=e47] [cursor=pointer]:
+                - /url: https://help.libreoffice.org/latest/en-US/text/scalc/main0000.html?DbPAR=CALC
+              - text: ","
+              - link "Apple Numbers" [ref=e48] [cursor=pointer]:
+                - /url: https://www.apple.com/numbers/compatibility/
+              - text: ", and other Excel-compatible spreadsheet software."
+            - paragraph [ref=e49]:
+              - text: If you’re new to pandas, you might want to first read through
+              - link "10 Minutes to pandas" [ref=e50] [cursor=pointer]:
+                - /url: ../../user_guide/10min.html#min
+              - text: to familiarize yourself with the library.
+            - paragraph [ref=e51]: "As is customary, we import pandas and NumPy as follows:"
+            - generic [ref=e53]:
+              - generic [ref=e54]: "In [1]: import pandas as pd In [2]: import numpy as np"
+              - button "Copy to clipboard" [ref=e55] [cursor=pointer]:
+                - img "Copy to clipboard" [ref=e56]
+            - generic [ref=e60]:
+              - heading "Data structures" [level=2] [ref=e61]
+              - generic [ref=e62]:
+                - heading "General terminology translation" [level=3] [ref=e63]
+                - table [ref=e65]:
+                  - rowgroup [ref=e69]:
+                    - row [ref=e70]:
+                      - columnheader [ref=e71]:
+                        - paragraph [ref=e72]: pandas
+                      - columnheader [ref=e73]:
+                        - paragraph [ref=e74]: Excel
+                  - rowgroup [ref=e75]:
+                    - row [ref=e76]:
+                      - cell [ref=e77]:
+                        - paragraph [ref=e78]:
+                          - code [ref=e79]: DataFrame
+                      - cell [ref=e80]:
+                        - paragraph [ref=e81]: worksheet
+                    - row [ref=e82]:
+                      - cell [ref=e83]:
+                        - paragraph [ref=e84]:
+                          - code [ref=e85]: Series
+                      - cell [ref=e86]:
+                        - paragraph [ref=e87]: column
+                    - row [ref=e88]:
+                      - cell [ref=e89]:
+                        - paragraph [ref=e90]:
+                          - code [ref=e91]: Index
+                      - cell [ref=e92]:
+                        - paragraph [ref=e93]: row headings
+                    - row [ref=e94]:
+                      - cell [ref=e95]:
+                        - paragraph [ref=e96]: row
+                      - cell [ref=e97]:
+                        - paragraph [ref=e98]: row
+                    - row [ref=e99]:
+                      - cell [ref=e100]:
+                        - paragraph [ref=e101]:
+                          - code [ref=e102]: NaN
+                      - cell [ref=e103]:
+                        - paragraph [ref=e104]: empty cell
+              - generic [ref=e105]:
+                - heading [level=3] [ref=e106]:
+                  - code [ref=e107]: DataFrame
+                - paragraph [ref=e108]:
+                  - text: A
+                  - code [ref=e109]: DataFrame
+                  - text: in pandas is analogous to an Excel worksheet. While an Excel workbook can contain multiple worksheets, pandas
+                  - code [ref=e110]: DataFrame
+                  - text: s exist independently.
+              - generic [ref=e111]:
+                - heading [level=3] [ref=e112]:
+                  - code [ref=e113]: Series
+                - paragraph [ref=e114]:
+                  - text: A
+                  - code [ref=e115]: Series
+                  - text: is the data structure that represents one column of a
+                  - code [ref=e116]: DataFrame
+                  - text: . Working with a
+                  - code [ref=e117]: Series
+                  - text: is analogous to referencing a column of a spreadsheet.
+              - generic [ref=e118]:
+                - heading [level=3] [ref=e119]:
+                  - code [ref=e120]: Index
+                - paragraph [ref=e121]:
+                  - text: Every
+                  - code [ref=e122]: DataFrame
+                  - text: and
+                  - code [ref=e123]: Series
+                  - text: has an
+                  - code [ref=e124]: Index
+                  - text: ", which are labels on the"
+                  - emphasis [ref=e125]: rows
+                  - text: of the data. In pandas, if no index is specified, a
+                  - link [ref=e126] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.RangeIndex.html#pandas.RangeIndex
+                    - code [ref=e127]: RangeIndex
+                  - text: is used by default (first row = 0, second row = 1, and so on), analogous to row headings/numbers in spreadsheets.
+                - paragraph [ref=e128]:
+                  - text: In pandas, indexes can be set to one (or multiple) unique values, which is like having a column that is used as the row identifier in a worksheet. Unlike most spreadsheets, these
+                  - code [ref=e129]: Index
+                  - text: values can actually be used to reference the rows. (Note that
+                  - link "this can be done in Excel with structured references" [ref=e130] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/using-structured-references-with-excel-tables-f5ed2452-2337-4f71-bed3-c8ae6d2b276e
+                  - text: .) For example, in spreadsheets, you would reference the first row as
+                  - code [ref=e131]: A1:Z1
+                  - text: ", while in pandas you could use"
+                  - code [ref=e132]: populations.loc['Chicago']
+                  - text: .
+                - paragraph [ref=e133]:
+                  - text: Index values are also persistent, so if you re-order the rows in a
+                  - code [ref=e134]: DataFrame
+                  - text: ", the label for a particular row don’t change."
+                - paragraph [ref=e135]:
+                  - text: See the
+                  - link "indexing documentation" [ref=e136] [cursor=pointer]:
+                    - /url: ../../user_guide/indexing.html#indexing
+                  - text: for much more on how to use an
+                  - code [ref=e137]: Index
+                  - text: effectively.
+              - generic [ref=e138]:
+                - heading "Copies vs. in place operations" [level=3] [ref=e139]
+                - paragraph [ref=e140]:
+                  - text: Most pandas operations return copies of the
+                  - code [ref=e141]: Series
+                  - text: /
+                  - code [ref=e142]: DataFrame
+                  - text: ". To make the changes “stick”, you’ll need to either assign to a new variable:"
+                - blockquote [ref=e143]:
+                  - generic [ref=e146]:
+                    - generic [ref=e147]: sorted_df = df.sort_values("col1")
+                    - button "Copy to clipboard" [ref=e148] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e149]
+                - paragraph [ref=e153]: "or overwrite the original one:"
+                - blockquote [ref=e154]:
+                  - generic [ref=e157]:
+                    - generic [ref=e158]: df = df.sort_values("col1")
+                    - button "Copy to clipboard" [ref=e159] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e160]
+                - generic [ref=e164]:
+                  - paragraph [ref=e165]: Note 
+                  - paragraph [ref=e166]:
+                    - text: You will see an
+                    - code [ref=e167]: inplace=True
+                    - text: or
+                    - code [ref=e168]: copy=False
+                    - text: "keyword argument available for some methods:"
+                  - generic [ref=e170]:
+                    - generic [ref=e171]: df.replace(5, inplace=True)
+                    - button "Copy to clipboard" [ref=e172] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e173]
+                  - paragraph [ref=e177]:
+                    - text: There is an active discussion about deprecating and removing
+                    - code [ref=e178]: inplace
+                    - text: and
+                    - code [ref=e179]: copy
+                    - text: for most methods (e.g.
+                    - code [ref=e180]: dropna
+                    - text: ) except for a very small subset of methods (including
+                    - code [ref=e181]: replace
+                    - text: ). Both keywords won’t be necessary anymore in the context of Copy-on-Write. The proposal can be found
+                    - link "here" [ref=e182] [cursor=pointer]:
+                      - /url: https://github.com/pandas-dev/pandas/pull/51466
+                    - text: .
+            - generic [ref=e183]:
+              - heading "Data input / output" [level=2] [ref=e184]
+              - generic [ref=e185]:
+                - heading "Constructing a DataFrame from values" [level=3] [ref=e186]
+                - paragraph [ref=e187]:
+                  - text: In a spreadsheet,
+                  - link "values can be typed directly into cells" [ref=e188] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/enter-data-manually-in-worksheet-cells-c798181d-d75a-41b1-92ad-6c0800f80038
+                  - text: .
+                - paragraph [ref=e189]:
+                  - text: A pandas
+                  - code [ref=e190]: DataFrame
+                  - text: can be constructed in many different ways, but for a small number of values, it is often convenient to specify it as a Python dictionary, where the keys are the column names and the values are the data.
+                - generic [ref=e192]:
+                  - generic [ref=e193]: "In [3]: df = pd.DataFrame({\"x\": [1, 3, 5], \"y\": [2, 4, 6]}) In [4]: df Out[4]: x y 0 1 2 1 3 4 2 5 6"
+                  - button "Copy to clipboard" [ref=e194] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e195]
+              - generic [ref=e199]:
+                - heading "Reading external data" [level=3] [ref=e200]
+                - paragraph [ref=e201]:
+                  - text: Both
+                  - link "Excel" [ref=e202] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/import-data-from-data-sources-power-query-be4330b3-5356-486c-a168-b68e9e616f5a
+                  - text: and
+                  - link "pandas" [ref=e203] [cursor=pointer]:
+                    - /url: ../intro_tutorials/02_read_write.html#min-tut-02-read-write
+                  - text: can import data from various sources in various formats.
+                - generic [ref=e204]:
+                  - heading "CSV" [level=4] [ref=e205]
+                  - paragraph [ref=e206]:
+                    - text: Let’s load and display the
+                    - link "tips" [ref=e207] [cursor=pointer]:
+                      - /url: https://github.com/pandas-dev/pandas/blob/main/pandas/tests/io/data/csv/tips.csv
+                    - text: dataset from the pandas tests, which is a CSV file. In Excel, you would download and then
+                    - link "open the CSV" [ref=e208] [cursor=pointer]:
+                      - /url: https://support.microsoft.com/en-us/office/import-or-export-text-txt-or-csv-files-5250ac4c-663c-47ce-937b-339e391393ba
+                    - text: . In pandas, you pass the URL or local path of the CSV file to
+                    - link [ref=e209] [cursor=pointer]:
+                      - /url: ../../reference/api/pandas.read_csv.html#pandas.read_csv
+                      - code [ref=e210]: read_csv()
+                    - text: ":"
+                  - generic [ref=e212]:
+                    - generic [ref=e213]: "In [5]: url = ( ...: \"https://raw.githubusercontent.com/pandas-dev\" ...: \"/pandas/main/pandas/tests/io/data/csv/tips.csv\" ...: ) ...: In [6]: tips = pd.read_csv(url) In [7]: tips Out[7]: total_bill tip sex smoker day time size 0 16.99 1.01 Female No Sun Dinner 2 1 10.34 1.66 Male No Sun Dinner 3 2 21.01 3.50 Male No Sun Dinner 3 3 23.68 3.31 Male No Sun Dinner 2 4 24.59 3.61 Female No Sun Dinner 4 .. ... ... ... ... ... ... ... 239 29.03 5.92 Male No Sat Dinner 3 240 27.18 2.00 Female Yes Sat Dinner 2 241 22.67 2.00 Male Yes Sat Dinner 2 242 17.82 1.75 Male No Sat Dinner 2 243 18.78 3.00 Female No Thur Dinner 2 [244 rows x 7 columns]"
+                    - button "Copy to clipboard" [ref=e214] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e215]
+                  - paragraph [ref=e219]:
+                    - text: Like
+                    - link "Excel’s Text Import Wizard" [ref=e220] [cursor=pointer]:
+                      - /url: https://support.microsoft.com/en-us/office/text-import-wizard-c5b02af6-fda1-4440-899f-f78bafe41857
+                    - text: ","
+                    - code [ref=e221]: read_csv
+                    - text: "can take a number of parameters to specify how the data should be parsed. For example, if the data was instead tab delimited, and did not have column names, the pandas command would be:"
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: "tips = pd.read_csv(\"tips.csv\", sep=\"\\t\", header=None) # alternatively, read_table is an alias to read_csv with tab delimiter tips = pd.read_table(\"tips.csv\", header=None)"
+                    - button "Copy to clipboard" [ref=e225] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e226]
+                - generic [ref=e230]:
+                  - heading "Excel files" [level=4] [ref=e231]
+                  - paragraph [ref=e232]:
+                    - text: Excel opens
+                    - link "various Excel file formats" [ref=e233] [cursor=pointer]:
+                      - /url: https://support.microsoft.com/en-us/office/file-formats-that-are-supported-in-excel-0943ff2c-6014-4e8d-aaea-b83d51d46247
+                    - text: by double-clicking them, or using
+                    - link "the Open menu" [ref=e234] [cursor=pointer]:
+                      - /url: https://support.microsoft.com/en-us/office/open-files-from-the-file-menu-97f087d8-3136-4485-8e86-c5b12a8c4176
+                    - text: . In pandas, you use
+                    - link "special methods for reading and writing from/to Excel files" [ref=e235] [cursor=pointer]:
+                      - /url: ../../user_guide/io.html#io-excel
+                    - text: .
+                  - paragraph [ref=e236]:
+                    - text: Let’s first
+                    - link "create a new Excel file" [ref=e237] [cursor=pointer]:
+                      - /url: ../../user_guide/io.html#io-excel-writer
+                    - text: based on the
+                    - code [ref=e238]: tips
+                    - text: "dataframe in the above example:"
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: tips.to_excel("./tips.xlsx")
+                    - button "Copy to clipboard" [ref=e242] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e243]
+                  - paragraph [ref=e247]:
+                    - text: Should you wish to subsequently access the data in the
+                    - code [ref=e248]: tips.xlsx
+                    - text: file, you can read it into your module using
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: tips_df = pd.read_excel("./tips.xlsx", index_col=0)
+                    - button "Copy to clipboard" [ref=e252] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e253]
+                  - paragraph [ref=e257]: You have just read in an Excel file using pandas!
+              - generic [ref=e258]:
+                - heading "Limiting output" [level=3] [ref=e259]
+                - paragraph [ref=e260]:
+                  - text: Spreadsheet programs will only show one screenful of data at a time and then allow you to scroll, so there isn’t really a need to limit output. In pandas, you’ll need to put a little more thought into controlling how your
+                  - code [ref=e261]: DataFrame
+                  - text: s are displayed.
+                - paragraph [ref=e262]:
+                  - text: By default, pandas will truncate output of large
+                  - code [ref=e263]: DataFrame
+                  - text: s to show the first and last rows. This can be overridden by
+                  - link "changing the pandas options" [ref=e264] [cursor=pointer]:
+                    - /url: ../../user_guide/options.html#options
+                  - text: ", or using"
+                  - link [ref=e265] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head
+                    - code [ref=e266]: DataFrame.head()
+                  - text: or
+                  - link [ref=e267] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.tail.html#pandas.DataFrame.tail
+                    - code [ref=e268]: DataFrame.tail()
+                  - text: .
+                - generic [ref=e270]:
+                  - generic [ref=e271]: "In [8]: tips.head(5) Out[8]: total_bill tip sex smoker day time size 0 16.99 1.01 Female No Sun Dinner 2 1 10.34 1.66 Male No Sun Dinner 3 2 21.01 3.50 Male No Sun Dinner 3 3 23.68 3.31 Male No Sun Dinner 2 4 24.59 3.61 Female No Sun Dinner 4"
+                  - button "Copy to clipboard" [ref=e272] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e273]
+              - generic [ref=e277]:
+                - heading "Exporting data" [level=3] [ref=e278]
+                - paragraph [ref=e279]:
+                  - text: By default, desktop spreadsheet software will save to its respective file format (
+                  - code [ref=e280]: .xlsx
+                  - text: ","
+                  - code [ref=e281]: .ods
+                  - text: ", etc). You can, however,"
+                  - link "save to other file formats" [ref=e282] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/save-a-workbook-in-another-file-format-6a16c862-4a36-48f9-a300-c2ca0065286e
+                  - text: .
+                - paragraph [ref=e283]:
+                  - link "pandas can create Excel files" [ref=e284] [cursor=pointer]:
+                    - /url: ../../user_guide/io.html#io-excel-writer
+                  - text: ","
+                  - link "CSV" [ref=e285] [cursor=pointer]:
+                    - /url: ../../user_guide/io.html#io-store-in-csv
+                  - text: ", or"
+                  - link "a number of other formats" [ref=e286] [cursor=pointer]:
+                    - /url: ../../user_guide/io.html#io
+                  - text: .
+            - generic [ref=e287]:
+              - heading "Data operations" [level=2] [ref=e288]
+              - generic [ref=e289]:
+                - heading "Operations on columns" [level=3] [ref=e290]
+                - paragraph [ref=e291]:
+                  - text: In spreadsheets,
+                  - link "formulas" [ref=e292] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173
+                  - text: are often created in individual cells and then
+                  - link "dragged" [ref=e293] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/copy-a-formula-by-dragging-the-fill-handle-in-excel-for-mac-dd928259-622b-473f-9a33-83aa1a63e218
+                  - text: into other cells to compute them for other columns. In pandas, you’re able to do operations on whole columns directly.
+                - paragraph [ref=e294]:
+                  - text: pandas provides vectorized operations by specifying the individual
+                  - code [ref=e295]: Series
+                  - text: in the
+                  - code [ref=e296]: DataFrame
+                  - text: . New columns can be assigned in the same way. The
+                  - link [ref=e297] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop
+                    - code [ref=e298]: DataFrame.drop()
+                  - text: method drops a column from the
+                  - code [ref=e299]: DataFrame
+                  - text: .
+                - generic [ref=e301]:
+                  - generic [ref=e302]: "In [9]: tips[\"total_bill\"] = tips[\"total_bill\"] - 2 In [10]: tips[\"new_bill\"] = tips[\"total_bill\"] / 2 In [11]: tips Out[11]: total_bill tip sex smoker day time size new_bill 0 14.99 1.01 Female No Sun Dinner 2 7.495 1 8.34 1.66 Male No Sun Dinner 3 4.170 2 19.01 3.50 Male No Sun Dinner 3 9.505 3 21.68 3.31 Male No Sun Dinner 2 10.840 4 22.59 3.61 Female No Sun Dinner 4 11.295 .. ... ... ... ... ... ... ... ... 239 27.03 5.92 Male No Sat Dinner 3 13.515 240 25.18 2.00 Female Yes Sat Dinner 2 12.590 241 20.67 2.00 Male Yes Sat Dinner 2 10.335 242 15.82 1.75 Male No Sat Dinner 2 7.910 243 16.78 3.00 Female No Thur Dinner 2 8.390 [244 rows x 8 columns] In [12]: tips = tips.drop(\"new_bill\", axis=1)"
+                  - button "Copy to clipboard" [ref=e303] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e304]
+                - paragraph [ref=e308]:
+                  - text: Note that we aren’t having to tell it to do that subtraction cell-by-cell — pandas handles that for us. See
+                  - link "how to create new columns derived from existing columns" [ref=e309] [cursor=pointer]:
+                    - /url: ../intro_tutorials/05_add_columns.html#min-tut-05-columns
+                  - text: .
+              - generic [ref=e310]:
+                - heading "Filtering" [level=3] [ref=e311]
+                - paragraph [ref=e312]:
+                  - link "In Excel, filtering is done through a graphical menu." [ref=e313] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/filter-data-in-a-range-or-table-01832226-31b5-4568-8806-38c37dcc180e
+                - img "Screenshot showing filtering of the total_bill column to values greater than 10" [ref=e314]
+                - paragraph [ref=e315]:
+                  - text: DataFrames can be filtered in multiple ways; the most intuitive of which is using
+                  - link "boolean indexing" [ref=e316] [cursor=pointer]:
+                    - /url: ../../user_guide/indexing.html#indexing-boolean
+                  - text: .
+                - generic [ref=e318]:
+                  - generic [ref=e319]: "In [13]: tips[tips[\"total_bill\"] > 10] Out[13]: total_bill tip sex smoker day time size 0 14.99 1.01 Female No Sun Dinner 2 2 19.01 3.50 Male No Sun Dinner 3 3 21.68 3.31 Male No Sun Dinner 2 4 22.59 3.61 Female No Sun Dinner 4 5 23.29 4.71 Male No Sun Dinner 4 .. ... ... ... ... ... ... ... 239 27.03 5.92 Male No Sat Dinner 3 240 25.18 2.00 Female Yes Sat Dinner 2 241 20.67 2.00 Male Yes Sat Dinner 2 242 15.82 1.75 Male No Sat Dinner 2 243 16.78 3.00 Female No Thur Dinner 2 [204 rows x 7 columns]"
+                  - button "Copy to clipboard" [ref=e320] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e321]
+                - paragraph [ref=e325]:
+                  - text: The above statement is simply passing a
+                  - code [ref=e326]: Series
+                  - text: of
+                  - code [ref=e327]: "True"
+                  - text: /
+                  - code [ref=e328]: "False"
+                  - text: objects to the DataFrame, returning all rows with
+                  - code [ref=e329]: "True"
+                  - text: .
+                - generic [ref=e331]:
+                  - generic [ref=e332]: "In [14]: is_dinner = tips[\"time\"] == \"Dinner\" In [15]: is_dinner Out[15]: 0 True 1 True 2 True 3 True 4 True ... 239 True 240 True 241 True 242 True 243 True Name: time, Length: 244, dtype: bool In [16]: is_dinner.value_counts() Out[16]: time True 176 False 68 Name: count, dtype: int64 In [17]: tips[is_dinner] Out[17]: total_bill tip sex smoker day time size 0 14.99 1.01 Female No Sun Dinner 2 1 8.34 1.66 Male No Sun Dinner 3 2 19.01 3.50 Male No Sun Dinner 3 3 21.68 3.31 Male No Sun Dinner 2 4 22.59 3.61 Female No Sun Dinner 4 .. ... ... ... ... ... ... ... 239 27.03 5.92 Male No Sat Dinner 3 240 25.18 2.00 Female Yes Sat Dinner 2 241 20.67 2.00 Male Yes Sat Dinner 2 242 15.82 1.75 Male No Sat Dinner 2 243 16.78 3.00 Female No Thur Dinner 2 [176 rows x 7 columns]"
+                  - button "Copy to clipboard" [ref=e333] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e334]
+              - generic [ref=e338]:
+                - heading "If/then logic" [level=3] [ref=e339]
+                - paragraph [ref=e340]:
+                  - text: Let’s say we want to make a
+                  - code [ref=e341]: bucket
+                  - text: column with values of
+                  - code [ref=e342]: low
+                  - text: and
+                  - code [ref=e343]: high
+                  - text: ", based on whether the"
+                  - code [ref=e344]: total_bill
+                  - text: is less or more than $10.
+                - paragraph [ref=e345]:
+                  - text: In spreadsheets, logical comparison can be done with
+                  - link "conditional formulas" [ref=e346] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/create-conditional-formulas-ca916c57-abd8-4b44-997c-c309b7307831
+                  - text: . We’d use a formula of
+                  - code [ref=e347]: =IF(A2 < 10, "low", "high")
+                  - text: ", dragged to all cells in a new"
+                  - code [ref=e348]: bucket
+                  - text: column.
+                - img "Screenshot showing the formula from above in a bucket column of the tips spreadsheet" [ref=e349]
+                - paragraph [ref=e350]:
+                  - text: The same operation in pandas can be accomplished using the
+                  - code [ref=e351]: where
+                  - text: method from
+                  - code [ref=e352]: numpy
+                  - text: .
+                - generic [ref=e354]:
+                  - generic [ref=e355]: "In [18]: tips[\"bucket\"] = np.where(tips[\"total_bill\"] < 10, \"low\", \"high\") In [19]: tips Out[19]: total_bill tip sex smoker day time size bucket 0 14.99 1.01 Female No Sun Dinner 2 high 1 8.34 1.66 Male No Sun Dinner 3 low 2 19.01 3.50 Male No Sun Dinner 3 high 3 21.68 3.31 Male No Sun Dinner 2 high 4 22.59 3.61 Female No Sun Dinner 4 high .. ... ... ... ... ... ... ... ... 239 27.03 5.92 Male No Sat Dinner 3 high 240 25.18 2.00 Female Yes Sat Dinner 2 high 241 20.67 2.00 Male Yes Sat Dinner 2 high 242 15.82 1.75 Male No Sat Dinner 2 high 243 16.78 3.00 Female No Thur Dinner 2 high [244 rows x 8 columns]"
+                  - button "Copy to clipboard" [ref=e356] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e357]
+              - generic [ref=e361]:
+                - heading "Date functionality" [level=3] [ref=e362]
+                - paragraph [ref=e363]:
+                  - emphasis [ref=e364]: This section will refer to “dates”, but timestamps are handled similarly.
+                - paragraph [ref=e365]:
+                  - text: "We can think of date functionality in two parts: parsing, and output. In spreadsheets, date values are generally parsed automatically, though there is a"
+                  - link "DATEVALUE" [ref=e366] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/datevalue-function-df8b07d4-7761-4a93-bc33-b7471bbff252
+                  - text: function if you need it. In pandas, you need to explicitly convert plain text to datetime objects, either
+                  - link "while reading from a CSV" [ref=e367] [cursor=pointer]:
+                    - /url: ../../user_guide/io.html#io-read-csv-table-datetime
+                  - text: or
+                  - link "once in a DataFrame" [ref=e368] [cursor=pointer]:
+                    - /url: ../intro_tutorials/09_timeseries.html#min-tut-09-timeseries-properties
+                  - text: .
+                - paragraph [ref=e369]:
+                  - text: Once parsed, spreadsheets display the dates in a default format, though
+                  - link "the format can be changed" [ref=e370] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/format-a-date-the-way-you-want-8e10019e-d5d8-47a1-ba95-db95123d273e
+                  - text: . In pandas, you’ll generally want to keep dates as
+                  - code [ref=e371]: datetime
+                  - text: objects while you’re doing calculations with them. Outputting
+                  - emphasis [ref=e372]: parts
+                  - text: of dates (such as the year) is done through
+                  - link "date functions" [ref=e373] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/date-and-time-functions-reference-fd1b5961-c1ae-4677-be58-074152f97b81
+                  - text: in spreadsheets, and
+                  - link "datetime properties" [ref=e374] [cursor=pointer]:
+                    - /url: ../intro_tutorials/09_timeseries.html#min-tut-09-timeseries-properties
+                  - text: in pandas.
+                - paragraph [ref=e375]:
+                  - text: Given
+                  - code [ref=e376]: date1
+                  - text: and
+                  - code [ref=e377]: date2
+                  - text: in columns
+                  - code [ref=e378]: A
+                  - text: and
+                  - code [ref=e379]: B
+                  - text: "of a spreadsheet, you might have these formulas:"
+                - table [ref=e381]:
+                  - rowgroup [ref=e382]:
+                    - row [ref=e383]:
+                      - columnheader [ref=e384]:
+                        - paragraph [ref=e385]: column
+                      - columnheader [ref=e386]:
+                        - paragraph [ref=e387]: formula
+                  - rowgroup [ref=e388]:
+                    - row [ref=e389]:
+                      - cell [ref=e390]:
+                        - paragraph [ref=e391]:
+                          - code [ref=e392]: date1_year
+                      - cell [ref=e393]:
+                        - paragraph [ref=e394]:
+                          - code [ref=e395]: =YEAR(A2)
+                    - row [ref=e396]:
+                      - cell [ref=e397]:
+                        - paragraph [ref=e398]:
+                          - code [ref=e399]: date2_month
+                      - cell [ref=e400]:
+                        - paragraph [ref=e401]:
+                          - code [ref=e402]: =MONTH(B2)
+                    - row [ref=e403]:
+                      - cell [ref=e404]:
+                        - paragraph [ref=e405]:
+                          - code [ref=e406]: date1_next
+                      - cell [ref=e407]:
+                        - paragraph [ref=e408]:
+                          - code [ref=e409]: =DATE(YEAR(A2),MONTH(A2)+1,1)
+                    - row [ref=e410]:
+                      - cell [ref=e411]:
+                        - paragraph [ref=e412]:
+                          - code [ref=e413]: months_between
+                      - cell [ref=e414]:
+                        - paragraph [ref=e415]:
+                          - code [ref=e416]: =DATEDIF(A2,B2,"M")
+                - paragraph [ref=e417]: The equivalent pandas operations are shown below.
+                - generic [ref=e419]:
+                  - generic [ref=e420]: "In [20]: tips[\"date1\"] = pd.Timestamp(\"2013-01-15\") In [21]: tips[\"date2\"] = pd.Timestamp(\"2015-02-15\") In [22]: tips[\"date1_year\"] = tips[\"date1\"].dt.year In [23]: tips[\"date2_month\"] = tips[\"date2\"].dt.month In [24]: tips[\"date1_next\"] = tips[\"date1\"] + pd.offsets.MonthBegin() In [25]: tips[\"months_between\"] = tips[\"date2\"].dt.to_period(\"M\") - tips[ ....: \"date1\" ....: ].dt.to_period(\"M\") ....: In [26]: tips[ ....: [\"date1\", \"date2\", \"date1_year\", \"date2_month\", \"date1_next\", \"months_between\"] ....: ] ....: Out[26]: date1 date2 date1_year date2_month date1_next months_between 0 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 1 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 2 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 3 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 4 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> .. ... ... ... ... ... ... 239 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 240 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 241 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 242 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> 243 2013-01-15 2015-02-15 2013 2 2013-02-01 <25 * MonthEnds> [244 rows x 6 columns]"
+                  - button "Copy to clipboard" [ref=e421] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e422]
+                - paragraph [ref=e426]:
+                  - text: See
+                  - link "Time series / date functionality" [ref=e427] [cursor=pointer]:
+                    - /url: ../../user_guide/timeseries.html#timeseries
+                  - text: for more details.
+              - generic [ref=e428]:
+                - heading "Selection of columns" [level=3] [ref=e429]
+                - paragraph [ref=e430]: "In spreadsheets, you can select columns you want by:"
+                - list [ref=e431]:
+                  - listitem [ref=e432]:
+                    - paragraph [ref=e433]:
+                      - link "Hiding columns" [ref=e434] [cursor=pointer]:
+                        - /url: https://support.microsoft.com/en-us/office/hide-or-show-rows-or-columns-659c2cad-802e-44ee-a614-dde8443579f8
+                  - listitem [ref=e435]:
+                    - paragraph [ref=e436]:
+                      - link "Deleting columns" [ref=e437] [cursor=pointer]:
+                        - /url: https://support.microsoft.com/en-us/office/insert-or-delete-rows-and-columns-6f40e6e4-85af-45e0-b39d-65dd504a3246
+                  - listitem [ref=e438]:
+                    - paragraph [ref=e439]:
+                      - link "Referencing a range" [ref=e440] [cursor=pointer]:
+                        - /url: https://support.microsoft.com/en-us/office/create-or-change-a-cell-reference-c7b8b95d-c594-4488-947e-c835903cebaa
+                      - text: from one worksheet into another
+                - paragraph [ref=e441]:
+                  - text: Since spreadsheet columns are typically
+                  - link "named in a header row" [ref=e442] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/turn-excel-table-headers-on-or-off-c91d1742-312c-4480-820f-cf4b534c8b3b
+                  - text: ", renaming a column is simply a matter of changing the text in that first cell."
+                - paragraph [ref=e443]: The same operations are expressed in pandas below.
+                - generic [ref=e444]:
+                  - heading "Keep certain columns" [level=4] [ref=e445]
+                  - generic [ref=e447]:
+                    - generic [ref=e448]: "In [27]: tips[[\"sex\", \"total_bill\", \"tip\"]] Out[27]: sex total_bill tip 0 Female 14.99 1.01 1 Male 8.34 1.66 2 Male 19.01 3.50 3 Male 21.68 3.31 4 Female 22.59 3.61 .. ... ... ... 239 Male 27.03 5.92 240 Female 25.18 2.00 241 Male 20.67 2.00 242 Male 15.82 1.75 243 Female 16.78 3.00 [244 rows x 3 columns]"
+                    - button "Copy to clipboard" [ref=e449] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e450]
+                - generic [ref=e454]:
+                  - heading "Drop a column" [level=4] [ref=e455]
+                  - generic [ref=e457]:
+                    - generic [ref=e458]: "In [28]: tips.drop(\"sex\", axis=1) Out[28]: total_bill tip smoker day time size 0 14.99 1.01 No Sun Dinner 2 1 8.34 1.66 No Sun Dinner 3 2 19.01 3.50 No Sun Dinner 3 3 21.68 3.31 No Sun Dinner 2 4 22.59 3.61 No Sun Dinner 4 .. ... ... ... ... ... ... 239 27.03 5.92 No Sat Dinner 3 240 25.18 2.00 Yes Sat Dinner 2 241 20.67 2.00 Yes Sat Dinner 2 242 15.82 1.75 No Sat Dinner 2 243 16.78 3.00 No Thur Dinner 2 [244 rows x 6 columns]"
+                    - button "Copy to clipboard" [ref=e459] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e460]
+                - generic [ref=e464]:
+                  - heading "Rename a column" [level=4] [ref=e465]
+                  - generic [ref=e467]:
+                    - generic [ref=e468]: "In [29]: tips.rename(columns={\"total_bill\": \"total_bill_2\"}) Out[29]: total_bill_2 tip sex smoker day time size 0 14.99 1.01 Female No Sun Dinner 2 1 8.34 1.66 Male No Sun Dinner 3 2 19.01 3.50 Male No Sun Dinner 3 3 21.68 3.31 Male No Sun Dinner 2 4 22.59 3.61 Female No Sun Dinner 4 .. ... ... ... ... ... ... ... 239 27.03 5.92 Male No Sat Dinner 3 240 25.18 2.00 Female Yes Sat Dinner 2 241 20.67 2.00 Male Yes Sat Dinner 2 242 15.82 1.75 Male No Sat Dinner 2 243 16.78 3.00 Female No Thur Dinner 2 [244 rows x 7 columns]"
+                    - button "Copy to clipboard" [ref=e469] [cursor=pointer]:
+                      - img "Copy to clipboard" [ref=e470]
+              - generic [ref=e474]:
+                - heading "Sorting by values" [level=3] [ref=e475]
+                - paragraph [ref=e476]:
+                  - text: Sorting in spreadsheets is accomplished via
+                  - link "the sort dialog" [ref=e477] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-62d0b95d-2a90-4610-a6ae-2e545c4a4654
+                  - text: .
+                - img "Screenshot of dialog from Excel showing sorting by the sex then total_bill columns" [ref=e478]
+                - paragraph [ref=e479]:
+                  - text: pandas has a
+                  - link [ref=e480] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.sort_values.html#pandas.DataFrame.sort_values
+                    - code [ref=e481]: DataFrame.sort_values()
+                  - text: method, which takes a list of columns to sort by.
+                - generic [ref=e483]:
+                  - generic [ref=e484]: "In [30]: tips = tips.sort_values([\"sex\", \"total_bill\"]) In [31]: tips Out[31]: total_bill tip sex smoker day time size 67 1.07 1.00 Female Yes Sat Dinner 1 92 3.75 1.00 Female Yes Fri Dinner 2 111 5.25 1.00 Female No Sat Dinner 1 145 6.35 1.50 Female No Thur Lunch 2 135 6.51 1.25 Female No Thur Lunch 2 .. ... ... ... ... ... ... ... 182 43.35 3.50 Male Yes Sun Dinner 3 156 46.17 5.00 Male No Sun Dinner 6 59 46.27 6.73 Male No Sat Dinner 4 212 46.33 9.00 Male No Sat Dinner 4 170 48.81 10.00 Male Yes Sat Dinner 3 [244 rows x 7 columns]"
+                  - button "Copy to clipboard" [ref=e485] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e486]
+            - generic [ref=e490]:
+              - heading "String processing" [level=2] [ref=e491]
+              - generic [ref=e492]:
+                - heading "Finding length of string" [level=3] [ref=e493]
+                - paragraph [ref=e494]:
+                  - text: In spreadsheets, the number of characters in text can be found with the
+                  - link "LEN" [ref=e495] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/len-lenb-functions-29236f94-cedc-429d-affd-b5e33d2c67cb
+                  - text: function. This can be used with the
+                  - link "TRIM" [ref=e496] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/trim-function-410388fa-c5df-49c6-b16c-9e5630b479f9
+                  - text: function to remove extra whitespace.
+                - generic [ref=e498]:
+                  - generic [ref=e499]: =LEN(TRIM(A2))
+                  - button "Copy to clipboard" [ref=e500] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e501]
+                - paragraph [ref=e505]:
+                  - text: You can find the length of a character string with
+                  - link [ref=e506] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.Series.str.len.html#pandas.Series.str.len
+                    - code [ref=e507]: Series.str.len()
+                  - text: . In Python 3, all strings are Unicode strings.
+                  - code [ref=e508]: len
+                  - text: includes trailing blanks. Use
+                  - code [ref=e509]: len
+                  - text: and
+                  - code [ref=e510]: rstrip
+                  - text: to exclude trailing blanks.
+                - generic [ref=e512]:
+                  - generic [ref=e513]: "In [32]: tips[\"time\"].str.len() Out[32]: 67 6 92 6 111 6 145 5 135 5 .. 182 6 156 6 59 6 212 6 170 6 Name: time, Length: 244, dtype: int64 In [33]: tips[\"time\"].str.rstrip().str.len() Out[33]: 67 6 92 6 111 6 145 5 135 5 .. 182 6 156 6 59 6 212 6 170 6 Name: time, Length: 244, dtype: int64"
+                  - button "Copy to clipboard" [ref=e514] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e515]
+                - paragraph [ref=e519]: Note this will still include multiple spaces within the string, so isn’t 100% equivalent.
+              - generic [ref=e520]:
+                - heading "Finding position of substring" [level=3] [ref=e521]
+                - paragraph [ref=e522]:
+                  - text: The
+                  - link "FIND" [ref=e523] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/find-findb-functions-c7912941-af2a-4bdf-a553-d0d89b0a0628
+                  - text: spreadsheet function returns the position of a substring, with the first character being
+                  - code [ref=e524]: "1"
+                  - text: .
+                - img "Screenshot of FIND formula being used in Excel" [ref=e525]
+                - paragraph [ref=e526]:
+                  - text: You can find the position of a character in a column of strings with the
+                  - link [ref=e527] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.Series.str.find.html#pandas.Series.str.find
+                    - code [ref=e528]: Series.str.find()
+                  - text: method.
+                  - code [ref=e529]: find
+                  - text: searches for the first position of the substring. If the substring is found, the method returns its position. If not found, it returns
+                  - code [ref=e530]: "-1"
+                  - text: . Keep in mind that Python indexes are zero-based.
+                - generic [ref=e532]:
+                  - generic [ref=e533]: "In [34]: tips[\"sex\"].str.find(\"ale\") Out[34]: 67 3 92 3 111 3 145 3 135 3 .. 182 1 156 1 59 1 212 1 170 1 Name: sex, Length: 244, dtype: int64"
+                  - button "Copy to clipboard" [ref=e534] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e535]
+              - generic [ref=e539]:
+                - heading "Extracting substring by position" [level=3] [ref=e540]
+                - paragraph [ref=e541]:
+                  - text: Spreadsheets have a
+                  - link "MID" [ref=e542] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/mid-midb-functions-d5f9e25c-d7d6-472e-b568-4ecb12433028
+                  - text: "formula for extracting a substring from a given position. To get the first character:"
+                - generic [ref=e544]:
+                  - generic [ref=e545]: =MID(A2,1,1)
+                  - button "Copy to clipboard" [ref=e546] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e547]
+                - paragraph [ref=e551]:
+                  - text: With pandas you can use
+                  - code [ref=e552]: "[]"
+                  - text: notation to extract a substring from a string by position locations. Keep in mind that Python indexes are zero-based.
+                - generic [ref=e554]:
+                  - generic [ref=e555]: "In [35]: tips[\"sex\"].str[0:1] Out[35]: 67 F 92 F 111 F 145 F 135 F .. 182 M 156 M 59 M 212 M 170 M Name: sex, Length: 244, dtype: str"
+                  - button "Copy to clipboard" [ref=e556] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e557]
+              - generic [ref=e561]:
+                - heading "Extracting nth word" [level=3] [ref=e562]
+                - paragraph [ref=e563]:
+                  - text: In Excel, you might use the
+                  - link "Text to Columns Wizard" [ref=e564] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/split-text-into-different-columns-with-the-convert-text-to-columns-wizard-30b14928-5550-41f5-97ca-7a3e9c363ed7
+                  - text: for splitting text and retrieving a specific column. (Note
+                  - link "it’s possible to do so through a formula as well" [ref=e565] [cursor=pointer]:
+                    - /url: https://exceljet.net/formula/extract-nth-word-from-text-string
+                  - text: .)
+                - paragraph [ref=e566]: The simplest way to extract words in pandas is to split the strings by spaces, then reference the word by index. Note there are more powerful approaches should you need them.
+                - generic [ref=e568]:
+                  - generic [ref=e569]: "In [36]: firstlast = pd.DataFrame({\"String\": [\"John Smith\", \"Jane Cook\"]}) In [37]: firstlast[\"First_Name\"] = firstlast[\"String\"].str.split(\" \", expand=True)[0] In [38]: firstlast[\"Last_Name\"] = firstlast[\"String\"].str.rsplit(\" \", expand=True)[1] In [39]: firstlast Out[39]: String First_Name Last_Name 0 John Smith John Smith 1 Jane Cook Jane Cook"
+                  - button "Copy to clipboard" [ref=e570] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e571]
+              - generic [ref=e575]:
+                - heading "Changing case" [level=3] [ref=e576]
+                - paragraph [ref=e577]:
+                  - text: Spreadsheets provide
+                  - link "UPPER, LOWER, and PROPER functions" [ref=e578] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/change-the-case-of-text-01481046-0fa7-4f3b-a693-496795a7a44d
+                  - text: for converting text to upper, lower, and title case, respectively.
+                - paragraph [ref=e579]:
+                  - text: The equivalent pandas methods are
+                  - link [ref=e580] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.Series.str.upper.html#pandas.Series.str.upper
+                    - code [ref=e581]: Series.str.upper()
+                  - text: ","
+                  - link [ref=e582] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.Series.str.lower.html#pandas.Series.str.lower
+                    - code [ref=e583]: Series.str.lower()
+                  - text: ", and"
+                  - link [ref=e584] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.Series.str.title.html#pandas.Series.str.title
+                    - code [ref=e585]: Series.str.title()
+                  - text: .
+                - generic [ref=e587]:
+                  - generic [ref=e588]: "In [40]: firstlast = pd.DataFrame({\"string\": [\"John Smith\", \"Jane Cook\"]}) In [41]: firstlast[\"upper\"] = firstlast[\"string\"].str.upper() In [42]: firstlast[\"lower\"] = firstlast[\"string\"].str.lower() In [43]: firstlast[\"title\"] = firstlast[\"string\"].str.title() In [44]: firstlast Out[44]: string upper lower title 0 John Smith JOHN SMITH john smith John Smith 1 Jane Cook JANE COOK jane cook Jane Cook"
+                  - button "Copy to clipboard" [ref=e589] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e590]
+            - generic [ref=e594]:
+              - heading "Merging" [level=2] [ref=e595]
+              - paragraph [ref=e596]: "The following tables will be used in the merge examples:"
+              - generic [ref=e598]:
+                - generic [ref=e599]: "In [45]: df1 = pd.DataFrame({\"key\": [\"A\", \"B\", \"C\", \"D\"], \"value\": np.random.randn(4)}) In [46]: df1 Out[46]: key value 0 A 0.469112 1 B -0.282863 2 C -1.509059 3 D -1.135632 In [47]: df2 = pd.DataFrame({\"key\": [\"B\", \"D\", \"D\", \"E\"], \"value\": np.random.randn(4)}) In [48]: df2 Out[48]: key value 0 B 1.212112 1 D -0.173215 2 D 0.119209 3 E -1.044236"
+                - button "Copy to clipboard" [ref=e600] [cursor=pointer]:
+                  - img "Copy to clipboard" [ref=e601]
+              - paragraph [ref=e605]:
+                - text: In Excel, there are
+                - link "merging of tables can be done through a VLOOKUP" [ref=e606] [cursor=pointer]:
+                  - /url: https://support.microsoft.com/en-us/office/how-can-i-merge-two-or-more-tables-c80a9fce-c1ab-4425-bb96-497dd906d656
+                - text: .
+              - img "Screenshot showing a VLOOKUP formula between two tables in Excel, with some values being filled in and others with \"#N/A\"" [ref=e607]
+              - paragraph [ref=e608]:
+                - text: pandas DataFrames have a
+                - link [ref=e609] [cursor=pointer]:
+                  - /url: ../../reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge
+                  - code [ref=e610]: merge()
+                - text: method, which provides similar functionality. The data does not have to be sorted ahead of time, and different join types are accomplished via the
+                - code [ref=e611]: how
+                - text: keyword.
+              - generic [ref=e613]:
+                - generic [ref=e614]: "In [49]: inner_join = df1.merge(df2, on=[\"key\"], how=\"inner\") In [50]: inner_join Out[50]: key value_x value_y 0 B -0.282863 1.212112 1 D -1.135632 -0.173215 2 D -1.135632 0.119209 In [51]: left_join = df1.merge(df2, on=[\"key\"], how=\"left\") In [52]: left_join Out[52]: key value_x value_y 0 A 0.469112 NaN 1 B -0.282863 1.212112 2 C -1.509059 NaN 3 D -1.135632 -0.173215 4 D -1.135632 0.119209 In [53]: right_join = df1.merge(df2, on=[\"key\"], how=\"right\") In [54]: right_join Out[54]: key value_x value_y 0 B -0.282863 1.212112 1 D -1.135632 -0.173215 2 D -1.135632 0.119209 3 E NaN -1.044236 In [55]: outer_join = df1.merge(df2, on=[\"key\"], how=\"outer\") In [56]: outer_join Out[56]: key value_x value_y 0 A 0.469112 NaN 1 B -0.282863 1.212112 2 C -1.509059 NaN 3 D -1.135632 -0.173215 4 D -1.135632 0.119209 5 E NaN -1.044236"
+                - button "Copy to clipboard" [ref=e615] [cursor=pointer]:
+                  - img "Copy to clipboard" [ref=e616]
+              - paragraph [ref=e620]:
+                - code [ref=e621]: merge
+                - text: has a number of advantages over
+                - code [ref=e622]: VLOOKUP
+                - text: ":"
+              - list [ref=e623]:
+                - listitem [ref=e624]:
+                  - paragraph [ref=e625]: The lookup value doesn’t need to be the first column of the lookup table
+                - listitem [ref=e626]:
+                  - paragraph [ref=e627]: If multiple rows are matched, there will be one row for each match, instead of just the first
+                - listitem [ref=e628]:
+                  - paragraph [ref=e629]: It will include all columns from the lookup table, instead of just a single specified column
+                - listitem [ref=e630]:
+                  - paragraph [ref=e631]:
+                    - text: It supports
+                    - link "more complex join operations" [ref=e632] [cursor=pointer]:
+                      - /url: ../../user_guide/merging.html#merging-join
+            - generic [ref=e633]:
+              - heading "Other considerations" [level=2] [ref=e634]
+              - generic [ref=e635]:
+                - heading "Fill Handle" [level=3] [ref=e636]
+                - paragraph [ref=e637]: Create a series of numbers following a set pattern in a certain set of cells. In a spreadsheet, this would be done by shift+drag after entering the first number or by entering the first two or three values and then dragging.
+                - paragraph [ref=e638]: This can be achieved by creating a series and assigning it to the desired cells.
+                - generic [ref=e640]:
+                  - generic [ref=e641]: "In [57]: df = pd.DataFrame({\"AAA\": [1] * 8, \"BBB\": list(range(0, 8))}) In [58]: df Out[58]: AAA BBB 0 1 0 1 1 1 2 1 2 3 1 3 4 1 4 5 1 5 6 1 6 7 1 7 In [59]: series = list(range(1, 5)) In [60]: series Out[60]: [1, 2, 3, 4] In [61]: df.loc[2:5, \"AAA\"] = series In [62]: df Out[62]: AAA BBB 0 1 0 1 1 1 2 1 2 3 2 3 4 3 4 5 4 5 6 1 6 7 1 7"
+                  - button "Copy to clipboard" [ref=e642] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e643]
+              - generic [ref=e647]:
+                - heading "Drop Duplicates" [level=3] [ref=e648]
+                - paragraph [ref=e649]:
+                  - text: Excel has built-in functionality for
+                  - link "removing duplicate values" [ref=e650] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/find-and-remove-duplicates-00e35bea-b46a-4d5d-b28e-66a552dc138d
+                  - text: . This is supported in pandas via
+                  - link [ref=e651] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates
+                    - code [ref=e652]: drop_duplicates()
+                  - text: .
+                - generic [ref=e654]:
+                  - generic [ref=e655]: "In [63]: df = pd.DataFrame( ....: { ....: \"class\": [\"A\", \"A\", \"A\", \"B\", \"C\", \"D\"], ....: \"student_count\": [42, 35, 42, 50, 47, 45], ....: \"all_pass\": [\"Yes\", \"Yes\", \"Yes\", \"No\", \"No\", \"Yes\"], ....: } ....: ) ....: In [64]: df.drop_duplicates() Out[64]: class student_count all_pass 0 A 42 Yes 1 A 35 Yes 3 B 50 No 4 C 47 No 5 D 45 Yes In [65]: df.drop_duplicates([\"class\", \"student_count\"]) Out[65]: class student_count all_pass 0 A 42 Yes 1 A 35 Yes 3 B 50 No 4 C 47 No 5 D 45 Yes"
+                  - button "Copy to clipboard" [ref=e656] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e657]
+              - generic [ref=e661]:
+                - heading "Pivot Tables" [level=3] [ref=e662]
+                - paragraph [ref=e663]:
+                  - link "PivotTables" [ref=e664] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576
+                  - text: from spreadsheets can be replicated in pandas through
+                  - link "Reshaping and pivot tables" [ref=e665] [cursor=pointer]:
+                    - /url: ../../user_guide/reshaping.html#reshaping
+                  - text: . Using the
+                  - code [ref=e666]: tips
+                  - text: dataset again, let’s find the average gratuity by size of the party and sex of the server.
+                - paragraph [ref=e667]: "In Excel, we use the following configuration for the PivotTable:"
+                - img "Screenshot showing a PivotTable in Excel, using sex as the column, size as the rows, then average tip as the values" [ref=e668]
+                - paragraph [ref=e669]: "The equivalent in pandas:"
+                - generic [ref=e671]:
+                  - generic [ref=e672]: "In [66]: pd.pivot_table( ....: tips, values=\"tip\", index=[\"size\"], columns=[\"sex\"], aggfunc=np.average ....: ) ....: Out[66]: sex Female Male size 1 1.276667 1.920000 2 2.528448 2.614184 3 3.250000 3.476667 4 4.021111 4.172143 5 5.140000 3.750000 6 4.600000 5.850000"
+                  - button "Copy to clipboard" [ref=e673] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e674]
+              - generic [ref=e678]:
+                - heading "Adding a row" [level=3] [ref=e679]
+                - paragraph [ref=e680]:
+                  - text: Assuming we are using a
+                  - link [ref=e681] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.RangeIndex.html#pandas.RangeIndex
+                    - code [ref=e682]: RangeIndex
+                  - text: (numbered
+                  - code [ref=e683]: "0"
+                  - text: ","
+                  - code [ref=e684]: "1"
+                  - text: ", etc.), we can use"
+                  - link [ref=e685] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.concat.html#pandas.concat
+                    - code [ref=e686]: concat()
+                  - text: to add a row to the bottom of a
+                  - code [ref=e687]: DataFrame
+                  - text: .
+                - generic [ref=e689]:
+                  - generic [ref=e690]: "In [67]: df Out[67]: class student_count all_pass 0 A 42 Yes 1 A 35 Yes 2 A 42 Yes 3 B 50 No 4 C 47 No 5 D 45 Yes In [68]: new_row = pd.DataFrame([[\"E\", 51, True]], ....: columns=[\"class\", \"student_count\", \"all_pass\"]) ....: In [69]: pd.concat([df, new_row]) Out[69]: class student_count all_pass 0 A 42 Yes 1 A 35 Yes 2 A 42 Yes 3 B 50 No 4 C 47 No 5 D 45 Yes 0 E 51 True"
+                  - button "Copy to clipboard" [ref=e691] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e692]
+              - generic [ref=e696]:
+                - heading "Find and Replace" [level=3] [ref=e697]
+                - paragraph [ref=e698]:
+                  - link "Excel’s Find dialog" [ref=e699] [cursor=pointer]:
+                    - /url: https://support.microsoft.com/en-us/office/find-or-replace-text-and-numbers-on-a-worksheet-0e304ca5-ecef-4808-b90f-fdb42f892e90
+                  - text: takes you to cells that match, one by one. In pandas, this operation is generally done for an entire column or
+                  - code [ref=e700]: DataFrame
+                  - text: at once through
+                  - link "conditional expressions" [ref=e701] [cursor=pointer]:
+                    - /url: ../intro_tutorials/03_subset_data.html#min-tut-03-subset-rows-and-columns
+                  - text: .
+                - generic [ref=e703]:
+                  - generic [ref=e704]: "In [70]: tips Out[70]: total_bill tip sex smoker day time size 67 1.07 1.00 Female Yes Sat Dinner 1 92 3.75 1.00 Female Yes Fri Dinner 2 111 5.25 1.00 Female No Sat Dinner 1 145 6.35 1.50 Female No Thur Lunch 2 135 6.51 1.25 Female No Thur Lunch 2 .. ... ... ... ... ... ... ... 182 43.35 3.50 Male Yes Sun Dinner 3 156 46.17 5.00 Male No Sun Dinner 6 59 46.27 6.73 Male No Sat Dinner 4 212 46.33 9.00 Male No Sat Dinner 4 170 48.81 10.00 Male Yes Sat Dinner 3 [244 rows x 7 columns] In [71]: tips == \"Sun\" Out[71]: total_bill tip sex smoker day time size 67 False False False False False False False 92 False False False False False False False 111 False False False False False False False 145 False False False False False False False 135 False False False False False False False .. ... ... ... ... ... ... ... 182 False False False False True False False 156 False False False False True False False 59 False False False False False False False 212 False False False False False False False 170 False False False False False False False [244 rows x 7 columns] In [72]: tips[\"day\"].str.contains(\"S\") Out[72]: 67 True 92 False 111 True 145 False 135 False ... 182 True 156 True 59 True 212 True 170 True Name: day, Length: 244, dtype: bool"
+                  - button "Copy to clipboard" [ref=e705] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e706]
+                - paragraph [ref=e710]:
+                  - text: pandas’
+                  - link [ref=e711] [cursor=pointer]:
+                    - /url: ../../reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace
+                    - code [ref=e712]: replace()
+                  - text: is comparable to Excel’s
+                  - code [ref=e713]: Replace All
+                  - text: .
+                - generic [ref=e715]:
+                  - generic [ref=e716]: "In [73]: tips.replace(\"Thu\", \"Thursday\") Out[73]: total_bill tip sex smoker day time size 67 1.07 1.00 Female Yes Sat Dinner 1 92 3.75 1.00 Female Yes Fri Dinner 2 111 5.25 1.00 Female No Sat Dinner 1 145 6.35 1.50 Female No Thur Lunch 2 135 6.51 1.25 Female No Thur Lunch 2 .. ... ... ... ... ... ... ... 182 43.35 3.50 Male Yes Sun Dinner 3 156 46.17 5.00 Male No Sun Dinner 6 59 46.27 6.73 Male No Sat Dinner 4 212 46.33 9.00 Male No Sat Dinner 4 170 48.81 10.00 Male Yes Sat Dinner 3 [244 rows x 7 columns]"
+                  - button "Copy to clipboard" [ref=e717] [cursor=pointer]:
+                    - img "Copy to clipboard" [ref=e718]
+        - generic [ref=e722]:
+          - generic:
+            - link [ref=e723] [cursor=pointer]:
+              - /url: comparison_with_sql.html
+              - img [ref=e724]: 
+              - generic [ref=e726]:
+                - paragraph [ref=e727]: previous
+                - paragraph [ref=e728]: Comparison with SQL
+            - link [ref=e729] [cursor=pointer]:
+              - /url: comparison_with_sas.html
+              - generic [ref=e730]:
+                - paragraph [ref=e731]: next
+                - paragraph [ref=e732]: Comparison with SAS
+              - img [ref=e733]: 
+      - list [ref=e735]:
+        - listitem [ref=e736]:
+          - link "Data structures" [ref=e737] [cursor=pointer]:
+            - /url: "#data-structures"
+        - listitem [ref=e738]:
+          - link "Data input / output" [ref=e739] [cursor=pointer]:
+            - /url: "#data-input-output"
+        - listitem [ref=e740]:
+          - link "Data operations" [ref=e741] [cursor=pointer]:
+            - /url: "#data-operations"
+        - listitem [ref=e742]:
+          - link "String processing" [ref=e743] [cursor=pointer]:
+            - /url: "#string-processing"
+        - listitem [ref=e744]:
+          - link "Merging" [ref=e745] [cursor=pointer]:
+            - /url: "#merging"
+        - listitem [ref=e746]:
+          - link "Other considerations" [ref=e747] [cursor=pointer]:
+            - /url: "#other-considerations"
+  - contentinfo [ref=e748]:
+    - generic [ref=e749]:
+      - generic [ref=e750]:
+        - paragraph [ref=e752]:
+          - text: © 2026, pandas via
+          - link "NumFOCUS, Inc." [ref=e753] [cursor=pointer]:
+            - /url: https://numfocus.org
+          - text: Hosted by
+          - link "OVHcloud" [ref=e754] [cursor=pointer]:
+            - /url: https://www.ovhcloud.com
+          - text: .
+        - paragraph [ref=e756]:
+          - text: Created using
+          - link "Sphinx" [ref=e757] [cursor=pointer]:
+            - /url: https://www.sphinx-doc.org/
+          - text: 9.0.4.
+      - paragraph [ref=e760]:
+        - text: Built with the
+        - link "PyData Sphinx Theme" [ref=e761] [cursor=pointer]:
+          - /url: https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html
+        - text: 0.16.1.

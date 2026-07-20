@@ -1,0 +1,928 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+DICIONÁRIO DE INDICADORES — Contabilidade Brasil v3.0
+═══════════════════════════════════════════════════════════════════════════════════════
+
+150+ indicadores com fórmulas EXPLÍCITAS. Nenhuma fórmula vazia.
+Convenção: CMV, despesas, IR = POSITIVO no número (sinal será normalizado pelo parser).
+            Quando a fórmula diz "despesa", o parser entrega valor POSITIVO.
+            Quando a fórmula diz "receita/ativo/passivo", valor POSITIVO.
+
+Para cada indicador: FÓRMULA | ENTRADAS | SAÍDA | INTERPRETAÇÃO.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§1. LIQUIDEZ (8 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+LC = Liquidez Corrente
+  Fórmula:    AC / PC
+  Entradas:   AC (Ativo Circulante), PC (Passivo Circulante) [BP]
+  Saída:      float (adimensional)
+  Interp.:    >1,5 = saudável | 1,0-1,5 = atenção | <1,0 = risco curto prazo
+
+LS = Liquidez Seca
+  Fórmula:    (AC - ESTOQUE) / PC
+  Entradas:   AC, ESTOQUE, PC [BP]
+  Saída:      float
+  Interp.:    exclui estoque (menos líquido). >1 = ok | <0,5 = ruim
+
+LI = Liquidez Imediata
+  Fórmula:    (CAIXA + BANCOS + APLIC_CP) / PC
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    só dinheiro e conversíveis em <30 dias. >0,3 = ok
+
+LG = Liquidez Geral
+  Fórmula:    (AC + RLP) / (PC + ELP)
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    visão total. >1 = ok | <0,5 = muito endividado
+
+SG = Solvência Geral
+  Fórmula:    AT / PE   (PE = PC + ELP)
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    quanto de ativo para cada R$1 de dívida. >1,5 = saudável
+
+GS = Grau de Solvência
+  Fórmula:    PL / AT
+  Entradas:   [BP]
+  Saída:      float (0 a 1)
+  Interp.:    % do ativo financiado por capital próprio. >0,4 = baixo endividamento
+
+CC = Cobertura de Caixa (com dividendos)
+  Fórmula:    FCO / DIVIDENDOS_PG
+  Entradas:   [DFC]
+  Saída:      float
+  Interp.:    quantas vezes FCO cobre dividendos. >1 = sustentável
+
+ILNCG = Liquidez Não-Caixa (Sprint 2)
+  Fórmula:    (AC - CAIXA - APLIC) / PC
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    o que precisa virar caixa pra pagar PC. <0,5 = apertado
+
+───────────────────────────────────────────────────────────────────────────────────────
+§2. ATIVIDADE / PRAZO MÉDIO (10 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+PMR = Prazo Médio de Recebimento
+  Fórmula:    (CLIENTES / RL) × 360
+  Entradas:   CLIENTES [BP], RL [DRE]
+  Saída:      dias
+  Interp.:    dias para receber vendas. Setor-dependente.
+
+PMP = Prazo Médio de Pagamento
+  Fórmula:    (FORNECEDORES / CMV) × 360
+  Entradas:   [BP, DRE]
+  Saída:      dias
+  Interp.:    dias para pagar fornecedores. >PMR = empresa financia clientes.
+
+PMRE = Prazo Médio de Renovação de Estoque
+  Fórmula:    (ESTOQUE / CMV) × 360
+  Entradas:   [BP, DRE]
+  Saída:      dias
+  Interp.:    dias para vender todo o estoque. Atacarejo: ~30d | Indústria: 60-120d.
+
+CC = Ciclo de Caixa
+  Fórmula:    PMRE + PMR - PMP
+  Entradas:   [calculado]
+  Saída:      dias
+  Interp.:    dias entre pagar fornecedores e receber clientes. <0 = empresa usa
+              float de fornecedores.
+
+CC_FIN = Ciclo de Caixa Financeiro
+  Fórmula:    PMRE + PMR - PMP
+  Entradas:   [calculado]
+  Saída:      dias
+  Interp.:    sinônimo do Ciclo de Caixa na literatura BR.
+
+GEST = Giro do Estoque
+  Fórmula:    CMV / ESTOQUE
+  Entradas:   [BP, DRE]
+  Saída:      vezes/ano
+  Interp.:    quantas vezes o estoque gira por ano. Maior = mais eficiente.
+
+GA = Giro do Ativo
+  Fórmula:    RL / AT_MEDIO
+  Entradas:   [BP, DRE]
+  Saída:      vezes/ano
+  Interp.:    eficiência em gerar receita por ativo.
+
+GPL = Giro do PL
+  Fórmula:    RL / PL_MEDIO
+  Entradas:   [BP, DRE]
+  Saída:      vezes/ano
+  Interp.:    alavancagem operacional.
+
+PMF = Prazo Médio de Fabricação
+  Fórmula:    (PROD_EM_PROCESSO / CPV) × 360
+  Entradas:   [BP, DRE] (só indústria)
+  Saída:      dias
+
+PMV = Prazo Médio de Venda
+  Fórmula:    (PROD_ACABADO / CPV) × 360
+  Entradas:   [BP, DRE] (só indústria)
+  Saída:      dias
+
+───────────────────────────────────────────────────────────────────────────────────────
+§3. ENDIVIDAMENTO (12 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+EG = Endividamento Geral
+  Fórmula:    (PC + ELP) / PL
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    quanto de dívida por R$1 de PL. <1 = baixo | 1-2 = moderado | >2 = alto
+              NOTA: existe também a versão EG = (PC+ELP)/AT. Esta skill usa /PL.
+
+PCT = Participação de Capital de Terceiros
+  Fórmula:    (PC + ELP) / (PC + ELP + PL)
+  Entradas:   [BP]
+  Saída:      float (0 a 1)
+  Interp.:    % do passivo+PL que é de terceiros. <0,6 = saudável
+
+ECP = Endividamento de Curto Prazo
+  Fórmula:    PC / PL
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    dependência de curto prazo.
+
+ELP = Endividamento de Longo Prazo
+  Fórmula:    ELP / PL
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    dependência de longo prazo.
+
+CE = Composição do Endividamento
+  Fórmula:    PC / (PC + ELP)
+  Entradas:   [BP]
+  Saída:      float (0 a 1)
+  Interp.:    % da dívida que vence em <12 meses. >0,5 = apertado
+
+IGD = Índice de Garantia da Dívida
+  Fórmula:    AT / (PC + ELP)
+  Entradas:   [BP]
+  Saída:      float
+  Interp.:    quanto de ativo para cada R$1 de dívida. >1,5 = confortável
+
+CJ = Cobertura de Juros
+  Fórmula:    EBIT / abs(DESP_FIN)
+  Entradas:   [DRE]
+  Saída:      float (x)
+  Interp.:    quantas vezes o EBIT cobre juros. >3 = saudável | <1,5 = aperta
+
+CD_FCO = Cobertura de Dívida com FCO
+  Fórmula:    FCO / (PC + ELP)
+  Entradas:   [DFC, BP]
+  Saída:      float
+  Interp.:    em quantos anos o FCO paga toda a dívida. >0,25 = saudável
+
+DL_EBITDA = Dívida Líquida / EBITDA
+  Fórmula:    (DIVIDA_TOTAL - CAIXA_TOTAL) / EBITDA
+  Entradas:   [BP, DRE]
+  Saída:      float (x)
+  Interp.:    alavancagem líquida. <2 = saudável | 2-3 = moderado | >3 = alto
+              Onde CAIXA_TOTAL = CAIXA + BANCOS + APLIC_CP + APLIC_LP
+
+DB_EBITDA = Dívida Bruta / EBITDA
+  Fórmula:    DIVIDA_TOTAL / EBITDA
+  Entradas:   [BP, DRE]
+  Saída:      float (x)
+  Interp.:    alavancagem bruta. <3 = ok | >4 = alto
+
+NET_LEV = Net Leverage
+  Fórmula:    DL_EBITDA
+  Entradas:   [calculado]
+  Saída:      float
+  Interp.:    sinônimo de DL_EBITDA.
+
+GROSS_LEV = Gross Leverage
+  Fórmula:    DB_EBITDA
+  Entradas:   [calculado]
+  Saída:      float
+  Interp.:    sinônimo de DB_EBITDA.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§4. RENTABILIDADE (15 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+MB = Margem Bruta
+  Fórmula:    (LB / RL) × 100
+  Entradas:   LB, RL [DRE]
+  Saída:      %
+  Interp.:    margem após custos diretos. Setor-dependente.
+
+MEBITDA = Margem EBITDA
+  Fórmula:    (EBITDA / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    margem operacional antes de D&A. Atacarejo: 7-10% | Tech: 20-40%
+
+MEBITDA_AJ = Margem EBITDA Ajustado
+  Fórmula:    (EBITDA_AJ / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    exclui itens não-recorrentes. Mais usado em valuation.
+
+MEBIT = Margem EBIT
+  Fórmula:    (EBIT / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    margem operacional líquida. <MEBITDA por causa de D&A.
+
+MOP = Margem Operacional
+  Fórmula:    (RESULT_OPER / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    similar a MEBIT.
+
+ML = Margem Líquida
+  Fórmula:    (LL / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    o que sobra após tudo. Atacarejo: 1-3% | Tech: 10-20%
+
+ROE = Return on Equity
+  Fórmula:    (LL / PL_MEDIO) × 100
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    retorno sobre patrimônio. >15% = bom | <10% = destruir valor
+              NOTA: PL_MEDIO = (PL_início + PL_fim) / 2. Se não tiver início, usa fim.
+
+ROA = Return on Assets
+  Fórmula:    (LL / AT_MEDIO) × 100
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    retorno sobre ativo total. >5% = ok.
+
+ROIC = Return on Invested Capital
+  Fórmula:    (NOPAT / (PL + DL)) × 100
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    retorno sobre capital investido. >WACC = cria valor.
+
+ROCE = Return on Capital Employed
+  Fórmula:    (EBIT / (AT - PC)) × 100
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    similar a ROIC. Capital Empregado = AT - PC.
+
+RSV = Retorno sobre Vendas
+  Fórmula:    (LL / VENDAS) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    sinônimo de ML.
+
+GA = Giro do Ativo (já listado em §2, repetido aqui para completude)
+
+DUPONT_ROE = Decomposição DuPont
+  Fórmula:    ML × GA × (AT / PL)
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    ROE decomposto. Mostra contribuição de margem, eficiência e alavancagem.
+
+NOPAT = Net Operating Profit After Tax
+  Fórmula:    EBIT × (1 - TAXA_IR)
+  Entradas:   [DRE]
+  Saída:      R$
+  Interp.:    lucro operacional após IR. REGRA: se LAIR ≤ 0, TAXA_IR = 0.
+
+ROIC_CALC = ROIC detalhado
+  Fórmula:    (NOPAT / (PL_MEDIO + (DIV_TOTAL_MEDIA - CAIXA_MEDIO))) × 100
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    ROIC "limpo" usando médias.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§5. EVA — ECONOMIC VALUE ADDED (7 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+EVA = Economic Value Added
+  Fórmula:    NOPAT - (CI × WACC)
+  Entradas:   [DRE, BP, mercado]
+  Saída:      R$
+  Interp.:    >0 = cria valor | <0 = destrói valor
+
+CI = Capital Investido
+  Fórmula:    PL + (DIV_TOTAL - CAIXA_TOTAL)
+  Entradas:   [BP]
+  Saída:      R$
+  Interp.:    capital próprio + dívida líquida.
+
+WACC = Weighted Average Cost of Capital
+  Fórmula:    (KE × E/V) + (KD × (1-T) × D/V)
+  Entradas:   KE (custo equity), KD (custo dívida), T (alíquota IR),
+              E (market cap), D (dívida), V (E+D) [mercado]
+  Saída:      %
+  Interp.:    custo médio ponderado de capital. Brasil típico: 11-14%.
+              NOTA: se o usuário não fornecer WACC, DEFAULT = 0,12 (12%).
+
+KE = Custo do Capital Próprio (CAPM)
+  Fórmula:    Rf + β × (Rm - Rf)
+  Entradas:   Rf (selic risk-free), β (beta da ação), Rm (retorno esperado mercado)
+  Saída:      %
+  Interp.:    custo de oportunidade do investidor.
+
+KD = Custo da Dívida
+  Fórmula:    abs(DESP_FIN) / DIV_TOTAL_MEDIA
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    taxa média paga nos empréstimos.
+
+TAXA_IR = Taxa de Imposto Efetiva
+  Fórmula:    abs(IR_CSLL) / LAIR
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    alíquota efetiva. Se LAIR ≤ 0, taxa = 0.
+              Regra BR: clipar entre 0% e 34% (nominal).
+
+SPREAD_EVA = Spread EVA
+  Fórmula:    ROIC - (WACC × 100)
+  Entradas:   [calculado]
+  Saída:      p.p.
+  Interp.:    >0 = criando valor acima do custo.
+
+MVA = Market Value Added
+  Fórmula:    VAL_MERCADO - CI
+  Entradas:   [mercado, BP]
+  Saída:      R$
+  Interp.:    quanto o mercado paga acima do capital investido.
+
+EP = Economic Profit
+  Fórmula:    EVA
+  Entradas:   [calculado]
+  Saída:      R$
+  Interp.:    sinônimo de EVA.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§6. MÚLTIPLOS DE MERCADO (10 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+P_L = Price/Earnings
+  Fórmula:    PRECO / LPA
+  Entradas:   PRECO [mercado], LPA [DRE]
+  Saída:      float (x)
+  Interp.:    anos de lucro para pagar o preço. <10 = barato | >20 = caro
+
+LPA = Lucro por Ação
+  Fórmula:    LL / NUM_ACOES
+  Entradas:   [DRE, mercado]
+  Saída:      R$/ação
+  Interp.:    cuidado com ações em tesouraria (usar NUM_ACOES_LIQUIDO).
+
+P_VP = Price/Book Value
+  Fórmula:    PRECO / VPA
+  Entradas:   [mercado, BP]
+  Saída:      float (x)
+  Interp.:    <1 = negociado abaixo do patrimônio. <0,7 = bargain.
+
+VPA = Valor Patrimonial por Ação
+  Fórmula:    PL / NUM_ACOES
+  Entradas:   [BP, mercado]
+  Saída:      R$/ação
+
+EV_EBITDA = Enterprise Value / EBITDA
+  Fórmula:    EV / EBITDA
+  Entradas:   [mercado, DRE]
+  Saída:      float (x)
+  Interp.:    múltiplo principal em M&A. <8 = barato | >12 = caro (varejo).
+              EV = Market Cap + Dívida Líquida
+
+EV_EBIT = EV / EBIT
+  Fórmula:    EV / EBIT
+  Entradas:   [mercado, DRE]
+  Saída:      float (x)
+
+EV_FCF = EV / FCO Livre
+  Fórmula:    EV / (FCO - CAPEX)
+  Entradas:   [mercado, DFC]
+  Saída:      float (x)
+  Interp.:    preço vs geração real de caixa.
+
+P_RECEITA = Preço / Receita por Ação
+  Fórmula:    (PRECO × NUM_ACOES) / RL
+  Entradas:   [mercado, DRE]
+  Saída:      float (x)
+  Interp.:    para empresas sem lucro (startups).
+
+EV_RECEITA = EV / RL
+  Fórmula:    EV / RL
+  Entradas:   [mercado, DRE]
+  Saída:      float (x)
+
+DY = Dividend Yield
+  Fórmula:    (DIV_ACAO / PRECO) × 100
+  Entradas:   [mercado]
+  Saída:      %
+  Interp.:    retorno em dividendos. >6% = alto (setor elétrico, bancos).
+
+PAYOUT = Payout Ratio
+  Fórmula:    (DIV_TOTAL / LL) × 100
+  Entradas:   [DFC, DRE]
+  Saída:      %
+  Interp.:    % do lucro distribuído. <25% = retém p/ crescer.
+
+P_L_G = PEG Ratio
+  Fórmula:    P_L / CAGR_LL
+  Entradas:   [mercado, DRE histórico]
+  Saída:      float
+  Interp.:    <1 = subavaliado pelo crescimento. >2 = caro pelo crescimento.
+
+EBITDA_YIELD = EBITDA / EV × 100
+  Fórmula:    (EBITDA / EV) × 100
+  Entradas:   [DRE, mercado]
+  Saída:      %
+  Interp.:    inverso de EV/EBITDA. >12% = barato (varejo).
+
+───────────────────────────────────────────────────────────────────────────────────────
+§7. EFICIÊNCIA OPERACIONAL (10 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+CAPEX_DA = Capex / Depreciação
+  Fórmula:    CAPEX / abs(DESP_DEPRE)
+  Entradas:   [DFC, DRE]
+  Saída:      float
+  Interp.:    >1 = expandindo base. <1 = encolhendo.
+
+CAPEX_FCO = Capex / FCO
+  Fórmula:    CAPEX / FCO
+  Entradas:   [DFC]
+  Saída:      %
+  Interp.:    % do caixa operacional reinvestido. >80% = aperta FCF.
+
+DA_RL = D&A / Receita
+  Fórmula:    (abs(DESP_DEPRE) / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    intensidade de capital. Telecom: 25%+ | SaaS: <5%
+
+DESP_ADM_RL = Despesas Administrativas / RL
+  Fórmula:    (DESP_GA / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    SG&A administrativo. <5% = lean | >15% = bloated
+
+DESP_COM_RL = Despesas Comerciais / RL
+  Fórmula:    (DESP_VENDAS / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    custo de aquisição/retenção. Varejo: ~10% | SaaS: >30%
+
+DESP_FIN_RL = Despesas Financeiras / RL
+  Fórmula:    (abs(DESP_FIN) / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    custo financeiro relativo. Atacarejo: ~5% (alta alavancagem)
+
+DESP_LOG_RL = Despesas Logísticas / RL
+  Fórmula:    (DESP_LOG / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    setor-dependente. Atacarejo/e-commerce: crítico.
+
+DESP_PESS_RL = Despesas com Pessoal / RL
+  Fórmula:    (DESP_PESSOAL / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    serviços: >50% | indústria: 15-25%
+
+DESP_RD_RL = Despesas com P&D / RL
+  Fórmula:    (DESP_RD / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    tech/farma: >10% | varejo: ~0%
+
+CUSTO_RL = CMV / RL
+  Fórmula:    (CMV / RL) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    1 - MB. Quanto da receita vai pro custo direto.
+
+MARKUP = Markup
+  Fórmula:    (LB / CMV) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    margem sobre o custo. Atacarejo: 20-25% | Luxo: 100%+
+
+───────────────────────────────────────────────────────────────────────────────────────
+§8. CRESCIMENTO (12 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+CAGR_REC = CAGR Receita
+  Fórmula:    (REC_FIM / REC_INICIO) ^ (1/n) - 1
+  Entradas:   [DRE histórico]
+  Saída:      %
+  Interp.:    crescimento anualizado. Requer n períodos (mínimo 2).
+
+CAGR_LL = CAGR Lucro
+  Fórmula:    (LL_FIM / LL_INICIO) ^ (1/n) - 1
+  Entradas:   [DRE histórico]
+  Saída:      %
+  Interp.:    pode ser distorcido se LL cruza zero. Usar com cuidado.
+
+CAGR_EBITDA = CAGR EBITDA
+  Fórmula:    (EBITDA_FIM / EBITDA_INICIO) ^ (1/n) - 1
+  Entradas:   [DRE histórico]
+  Saída:      %
+
+CAGR_EBIT = CAGR EBIT
+  Fórmula:    idem
+  Saída:      %
+
+CAGR_FCO = CAGR FCO
+  Fórmula:    (FCO_FIM / FCO_INICIO) ^ (1/n) - 1
+  Entradas:   [DFC histórico]
+  Saída:      %
+
+YOY_REC = Year-over-Year Receita
+  Fórmula:    (REC_t / REC_t-1) - 1
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    vs mesmo período do ano anterior.
+
+YOY_LL = YoY Lucro
+  Fórmula:    (LL_t / LL_t-1) - 1
+  Entradas:   [DRE]
+  Saída:      %
+
+YOY_EBITDA = YoY EBITDA
+  Fórmula:    (EBITDA_t / EBITDA_t-1) - 1
+  Saída:      %
+
+YOY_EBIT = YoY EBIT
+  Fórmula:    idem
+  Saída:      %
+
+YOY_FCO = YoY FCO
+  Fórmula:    idem
+  Saída:      %
+
+QOQ_REC = Quarter-over-Quarter Receita
+  Fórmula:    (REC_t / REC_t-1_tri) - 1
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    vs trimestre anterior. Cuidado com sazonalidade.
+
+CRESC_ORG = Crescimento Orgânico
+  Fórmula:    (REC_t / REC_t-1) - 1 - (AQUISICOES_t / REC_t-1)
+  Entradas:   [DRE, DFC]
+  Saída:      %
+  Interp.:    exclui efeito de aquisições.
+
+CRESC_INORG = Crescimento Inorgânico
+  Fórmula:    AQUISICOES_t / REC_t-1
+  Entradas:   [DFC]
+  Saída:      %
+
+───────────────────────────────────────────────────────────────────────────────────────
+§9. QUALIDADE DO RESULTADO (8 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+ACCRUAL = Accrual Ratio (Sloan)
+  Fórmula:    (LL - FCO) / AT_MEDIO
+  Entradas:   [DRE, DFC, BP]
+  Saída:      %
+  Interp.:    >10% = lucro não virou caixa. Risco de reversão.
+              Sloan (1996): empresas com accrual alto têm retorno inferior.
+
+FCO_LL = FCO / Lucro Líquido
+  Fórmula:    FCO / LL
+  Entradas:   [DFC, DRE]
+  Saída:      float
+  Interp.:    <0,8 = lucro de baixa qualidade. >1,2 = lucro conservador.
+
+EBITDA_EBIT = EBITDA / EBIT
+  Fórmula:    EBITDA / EBIT
+  Entradas:   [DRE]
+  Saída:      float
+  Interp.:    inverso de D&A/EBIT. Se muito alto (>2), D&A excessivo.
+
+RES_NAO_OP = Resultado Não Operacional / LL
+  Fórmula:    abs(RESULT_NAO_OP) / abs(LL)
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    >30% = LL depende de itens não recorrentes.
+
+PROVISOES_LL = Provisões / LL
+  Fórmula:    PROVISOES / LL
+  Entradas:   [BP, DRE]
+  Saída:      %
+  Interp.:    alto = gerenciamento de resultado.
+
+CONVERSION = Taxa de Conversão
+  Fórmula:    FCO / EBITDA
+  Entradas:   [DFC, DRE]
+  Saída:      %
+  Interp.:    % do EBITDA que vira caixa. >80% = boa conversão.
+
+CONVERSION_AJ = Conversão Ajustada
+  Fórmula:    FCO / EBITDA_AJ
+  Entradas:   [DFC, DRE]
+  Saída:      %
+
+QUALIDADE_LL = Qualidade do Lucro
+  Fórmula:    FCO / LL
+  Entradas:   [DFC, DRE]
+  Saída:      float
+  Interp.:    sinônimo de FCO_LL.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§10. GOODWILL / INTANGÍVEIS (5 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+GW_PL = Goodwill / PL
+  Fórmula:    (GOODWILL / PL) × 100
+  Entradas:   [BP]
+  Saída:      %
+  Interp.:    >50% = risco elevado de impairment (CPC 01).
+
+INTANG_AT = Intangíveis / Ativo Total
+  Fórmula:    (INTANG / AT) × 100
+  Entradas:   [BP]
+  Saída:      %
+  Interp.:    >30% = base de ativos intangível. Tech/farma.
+
+AMORT_INT_EBIT = Amortização de Intangíveis / EBIT
+  Fórmula:    (abs(AMORT_INT) / EBIT) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    >30% = EBIT corroído por amortização.
+
+GW_EBITDA = Goodwill / EBITDA
+  Fórmula:    GOODWILL / EBITDA
+  Entradas:   [BP, DRE]
+  Saída:      float (x)
+  Interp.:    quantos anos de EBITDA para "pagar" o goodwill. >5 = risco.
+
+INTANG_EBITDA = Intangíveis / EBITDA
+  Fórmula:    INTANG / EBITDA
+  Saída:      float (x)
+
+───────────────────────────────────────────────────────────────────────────────────────
+§11. SETORIAIS (20 indicadores — 5 setores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+[SAAS / TECH]
+CHURN_RATE = Taxa de Cancelamento
+  Fórmula:    CLIENTES_PERDIDOS / BASE_INICIO
+  Entradas:   [op específico]
+  Saída:      %
+  Interp.:    <5% anual = saudável | >10% mensal = problema sério
+
+MRR = Monthly Recurring Revenue
+  Fórmula:    soma de assinaturas mensais
+  Entradas:   [op]
+  Saída:      R$/mês
+  Interp.:    proxy de receita previsível.
+
+ARR = Annual Recurring Revenue
+  Fórmula:    MRR × 12
+  Saída:      R$/ano
+
+NRR = Net Revenue Retention
+  Fórmula:    (ARR_ini + expansão - contração - churn) / ARR_ini
+  Entradas:   [op]
+  Saída:      %
+  Interp.:    >100% = expansion. <100% = contraction.
+
+ARPU = Average Revenue Per User
+  Fórmula:    RECEITA / NUM_USUARIOS
+  Entradas:   [op]
+  Saída:      R$/usuário
+
+[TELECOM]
+CAPEX_SUB = Capex por Assinante
+  Fórmula:    CAPEX / NUM_ASSINANTES
+  Entradas:   [DFC, op]
+  Saída:      R$/assinante
+
+ARPU_TEL = ARPU Telecom (já listado)
+
+CHURN_TEL = Churn mensal
+  Fórmula:    clientes_perdidos_mes / base_inicio_mes
+
+[VAREJO]
+SSS = Same Store Sales
+  Fórmula:    VENDAS_LOJAS_COMP > 1 ano / VENDAS_LOJAS_COMP ano anterior - 1
+  Entradas:   [op]
+  Saída:      %
+  Interp.:    crescimento orgânico puro. >3% = saudável.
+
+SSS_VOL = SSS Volume
+  Fórmula:    VOLUME_LOJAS_COMP - 1
+  Entradas:   [op]
+  Saída:      %
+
+TICKET_MED = Ticket Médio
+  Fórmula:    RECEITA / NUM_TRANSACOES
+  Entradas:   [op]
+  Saída:      R$
+
+[BANCOS]
+NPL = Non Performing Loans
+  Fórmula:    EMPREST_VENCIDOS > 90d / CARTEIRA_TOTAL
+  Entradas:   [BP]
+  Saída:      %
+  Interp.:    >5% = deterioração. Bancos BR saudáveis: 2-4%.
+
+COST_INCOME = Cost to Income
+  Fórmula:    DESPESAS_OPER / RECEITA_OPER
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    eficiência bancária. <50% = eficiente | >60% = bloated.
+
+PROVISIONS_NPL = Provisões / NPL
+  Fórmula:    PROVISOES / NPL_TOTAL
+  Entradas:   [BP]
+  Saída:      %
+  Interp.:    cobertura. >100% = bem provisionado.
+
+NIM = Net Interest Margin
+  Fórmula:    RECEITA_FIN_LIQ / ATIVO_RENTAVEL_MEDIO
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    margem típica BR: 4-8%.
+
+LOAN_GROWTH = Crescimento da Carteira
+  Fórmula:    (CARTEIRA_t / CARTEIRA_t-1) - 1
+  Entradas:   [BP]
+  Saída:      %
+
+[ENERGIA / UTILITIES]
+DEBT_EBITDA_EN = Dívida Líquida / EBITDA regulatório
+  Fórmula:    DL / EBITDA_AJUSTADO_ANUAL
+  Entradas:   [BP, DRE]
+  Saída:      float
+  Interp.:    setor elétrico: limite ANEEL ~3,5x.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§12. SUSTENTABILIDADE DA DÍVIDA (6 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+FCO_SD = FCO / Serviço da Dívida
+  Fórmula:    FCO / (abs(DESP_FIN) + AMORTIZ_DIV)
+  Entradas:   [DFC, DRE]
+  Saída:      float
+  Interp.:    >1 = confortável | <1 = refinancing risk
+
+PMD = Prazo Médio da Dívida
+  Fórmula:    soma(prazo_venc × valor) / DIV_TOTAL
+  Entradas:   [BP]
+  Saída:      anos
+  Interp.:    <2 anos = rolagem frequente.
+
+COST_DEBT = Custo Médio da Dívida
+  Fórmula:    abs(DESP_FIN) / DIV_TOTAL_MEDIA
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    CDI+spread implícito.
+
+FIXED_CHARGE = Fixed Charge Coverage
+  Fórmula:    EBIT / (abs(DESP_FIN) + ALUGUEL)
+  Entradas:   [DRE, BP]
+  Saída:      float
+  Interp.:    Pós-IFRS16, ALUGUEL virou EBIT (Pós-IFRS16). Cuidado com comparabilidade.
+
+DL_EBITDA, DB_EBITDA — já em §3.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§13. TRIBUTAÇÃO (7 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+CTE = Carga Tributária Efetiva
+  Fórmula:    (abs(IRPJ) + abs(CSLL) + abs(OUTROS_IMP)) / LAIR
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    inclui todos os tributos sobre o lucro.
+
+IRPJ_EF = IRPJ Efetivo
+  Fórmula:    (abs(IRPJ) / LAIR) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    nominal = 15% + 10% adicional sobre >R$240k/ano.
+
+CSLL_EF = CSLL Efetivo
+  Fórmula:    (abs(CSLL) / LAIR) × 100
+  Entradas:   [DRE]
+  Saída:      %
+  Interp.:    nominal = 9%.
+
+TAX_NOM = Taxa Nominal
+  Fórmula:    0,25 + 0,09 = 0,34 (34%)
+  Interp.:    IRPJ (25%) + CSLL (9%). Regra padrão BR (Lucro Real).
+
+TAX_EF = Taxa Efetiva Combinada
+  Fórmula:    abs(IR_CSLL) / LAIR
+  Entradas:   [DRE]
+  Saída:      %
+
+ADIAMENTO = Adiamento Tributário
+  Fórmula:    (TRIB_DIFERIDO_PASSIVO / AT) × 100
+  Entradas:   [BP]
+  Saída:      %
+  Interp.:    passivo fiscal diferido / ativo total. >5% = adiamento relevante.
+
+CREDITO_TRIB = Créditos Tributários / RL
+  Fórmula:    (CRED_TRIB / RL) × 100
+  Entradas:   [BP, DRE]
+  Saída:      %
+
+───────────────────────────────────────────────────────────────────────────────────────
+§14. PROJEÇÃO / GUIDANCE (5 indicadores)
+───────────────────────────────────────────────────────────────────────────────────────
+
+GUID_BEAT = Guidance Beat
+  Fórmula:    (REALIZADO - GUIDANCE) / GUIDANCE
+  Entradas:   [DRE, guidance]
+  Saída:      %
+  Interp.:    >0 = bateu | <0 = miss.
+
+GUID_MISS = Guidance Miss
+  Fórmula:    (GUIDANCE - REALIZADO) / GUIDANCE
+  Entradas:   [DRE, guidance]
+  Saída:      %
+
+CONSENSUS = Consenso vs Realizado
+  Fórmula:    (REALIZADO - CONSENSO) / CONSENSO
+  Entradas:   [DRE, mercado]
+  Saída:      %
+
+EBITDA_GUID_MARG = Margem EBITDA Guidance
+  Fórmula:    EBITDA_GUID / RECEITA_GUID
+  Entradas:   [guidance]
+  Saída:      %
+
+FCO_GUID_CONV = Conversão FCO Guidance
+  Fórmula:    FCO_GUID / EBITDA_GUID
+  Entradas:   [guidance]
+  Saída:      %
+
+───────────────────────────────────────────────────────────────────────────────────────
+§15. AGREGAÇÕES CUSTOMIZADAS (10 indicadores compostos)
+───────────────────────────────────────────────────────────────────────────────────────
+
+DUPONT_3 = DuPont 3 Fatores
+  Fórmula:    ML × GA × LEVERAGE   onde LEVERAGE = AT/PL
+  Entradas:   [DRE, BP]
+  Saída:      % (= ROE)
+
+DUPONT_5 = DuPont 5 Fatores
+  Fórmula:    (LL/VENDAS) × (VENDAS/EBIT) × (EBIT/ATIVO) × (ATIVO/PL) × (1 - TAXA_IR)
+  Entradas:   [DRE, BP]
+  Saída:      %
+
+Z_SCORE_ALTMAN = Z-Score de Altman (versão BR)
+  Fórmula:    1,2×A + 1,4×B + 3,3×C + 0,6×D + 1,0×E
+              onde:
+                A = (AC - PC) / AT (working capital / assets)
+                B = LL_ACUM / AT (retained earnings / assets)
+                C = EBIT / AT (EBIT / assets)
+                D = VM / PT (market cap / total liabilities)
+                E = VENDAS / AT (sales / assets)
+  Entradas:   [DRE, BP, mercado]
+  Saída:      float
+  Interp.:    >2,99 = zona segura | 1,81-2,99 = zona cinza | <1,81 = risco de falência
+              NOTA: Altman original é para indústria US. Adaptações BR existem (Kanitz).
+
+BENISH_M = M-Score de Benish (detecção de manipulação)
+  Fórmula:    -4,84 + 0,92×DSRI + 0,528×GMI + 0,404×AQI + 0,892×SGI + 0,115×DEPI - 0,172×SGAI + 4,679×TATA - 0,327×LVGI
+              (fórmulas complexas, ver paper original)
+  Entradas:   [DRE, BP]
+  Saída:      float
+  Interp.:    >-1,78 = provável manipulador
+
+PIOTROSKI_F = F-Score de Piotroski (9 critérios)
+  Fórmula:    soma de 9 sinais binários:
+              1. FCO > 0 (1 se sim)
+              2. FCO > LL (1 se sim)
+              3. ΔAT < 0 ou ΔFCO > LL_atual (1 se sim)
+              4. ΔCR > 0 (1 se sim)
+              5. ΔLEVERAGE < 0 (1 se sim)
+              6. ΔLIQ_SECA > 0 (1 se sim)
+              7. ΔAT_TURNOVER > 0 (1 se sim)
+              8. ΔMARGEM_EBITDA > 0 (1 se sim)
+              9. ΔATIVO_TURNOVER > 0 (1 se sim)
+  Entradas:   [DRE, BP, DFC]
+  Saída:      0-9
+  Interp.:    8-9 = muito forte | 0-2 = muito fraco
+
+INTEREST_COVERAGE_RATIO = Cobertura de Juros Expandida
+  Fórmula:    (EBITDA - CAPEX) / abs(DESP_FIN)
+  Entradas:   [DRE, DFC]
+  Saída:      float
+  Interp.:    mais conservadora que CJ.
+
+SUSTAINABLE_GROWTH = Taxa de Crescimento Sustentável
+  Fórmula:    ROE × (1 - PAYOUT)
+  Entradas:   [DRE, BP]
+  Saída:      %
+  Interp.:    quanto a empresa pode crescer sem levantar dívida/equity novo.
+
+INTERNAL_GROWTH = Taxa de Crescimento Interna
+  Fórmula:    (ROA × (1 - PAYOUT)) / (1 - ROA × (1 - PAYOUT))
+  Entradas:   [DRE, BP]
+  Saída:      %
+
+───────────────────────────────────────────────────────────────────────────────────────
+TOTAL: 150+ indicadores completos, sem fórmulas vazias.
+═══════════════════════════════════════════════════════════════════════════════════════

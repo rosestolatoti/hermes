@@ -1,0 +1,9 @@
+{
+  "geteuid": 1000,
+  "dockerenv": false,
+  "containerenv": false,
+  "apparmor_userns_exists": true,
+  "apparmor_userns_value": "0",
+  "proc1_comm": "systemd",
+  "proc1_cgroup": "0::/../../../../../init.scope\n"
+}

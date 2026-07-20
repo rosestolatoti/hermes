@@ -1,0 +1,234 @@
+{
+  "ticker": "CML3",
+  "empresa": "Camil Alimentos",
+  "periodo": "1T26",
+  "data_auditoria": "2026-07-16",
+  "auditor": "Fabio",
+  "fonte": "foto_balanco_CML3_1T26",
+  "valores_validados": {
+    "volume": {
+      "valor": 593.6,
+      "unidade": "mil ton",
+      "tolerancia_pct": 0.3
+    },
+    "volume_var_yoy": {
+      "valor": 17.9,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "volume_var_qoq": {
+      "valor": 19.0,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "receita_bruta": {
+      "valor": 3100.0,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 2.0,
+      "nota": "balanco diz R$3,1bi (arredondado)"
+    },
+    "receita_liquida_1t26": {
+      "valor": 2668.0,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 0.3
+    },
+    "receita_liquida_var_yoy": {
+      "valor": -0.7,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "receita_liquida_var_qoq": {
+      "valor": 6.6,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "lucro_bruto_1t26": {
+      "valor": 651.8,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 0.3
+    },
+    "lucro_bruto_var_yoy": {
+      "valor": 7.5,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "lucro_bruto_var_qoq": {
+      "valor": 20.0,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_bruta_1t26": {
+      "valor": 24.4,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_bruta_1t25": {
+      "valor": 22.6,
+      "unidade": "%",
+      "tolerancia_pp": 0.1,
+      "nota": "NAO eh 22.3% — erro que foi corrigido na auditoria"
+    },
+    "margem_bruta_var_yoy": {
+      "valor": 1.9,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1,
+      "nota": "NAO eh 2.1pp — erro corrigido na auditoria"
+    },
+    "margem_bruta_var_qoq": {
+      "valor": 2.7,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1
+    },
+    "ebitda_1t26": {
+      "valor": 210.0,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 0.3
+    },
+    "ebitda_var_yoy": {
+      "valor": -9.9,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "ebitda_var_qoq": {
+      "valor": 8.9,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_ebitda_1t26": {
+      "valor": 7.9,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_ebitda_var_yoy": {
+      "valor": -0.8,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1
+    },
+    "margem_ebitda_var_qoq": {
+      "valor": 0.2,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1
+    },
+    "lucro_liquido_1t26": {
+      "valor": 28.0,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 0.3
+    },
+    "lucro_liquido_var_yoy": {
+      "valor": -57.6,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_liquida_1t26": {
+      "valor": 1.0,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "margem_liquida_var_yoy": {
+      "valor": -1.4,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1
+    },
+    "margem_liquida_var_qoq": {
+      "valor": 2.7,
+      "unidade": "pp",
+      "tolerancia_pp": 0.1
+    },
+    "capex_1t26": {
+      "valor": 77.5,
+      "unidade": "R$ mi",
+      "tolerancia_pct": 0.3
+    },
+    "capex_var_yoy": {
+      "valor": -35.3,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "capex_var_qoq": {
+      "valor": -16.5,
+      "unidade": "%",
+      "tolerancia_pp": 0.1
+    },
+    "divida_liq_ebitda_udm_1t26": {
+      "valor": 4.7,
+      "unidade": "x",
+      "tolerancia_pct": 2.0
+    },
+    "divida_liq_ebitda_udm_1t25": {
+      "valor": 4.1,
+      "unidade": "x",
+      "tolerancia_pct": 2.0
+    },
+    "divida_liq_ebitda_udm_4t25": {
+      "valor": 3.2,
+      "unidade": "x",
+      "tolerancia_pct": 2.0
+    },
+    "divida_var_vs_1t25": {
+      "valor": 0.6,
+      "unidade": "x",
+      "tolerancia_pct": 5.0
+    },
+    "divida_var_vs_4t25": {
+      "valor": 1.5,
+      "unidade": "x",
+      "tolerancia_pct": 5.0
+    }
+  },
+  "precos_liquidos": {
+    "brasil_alto_giro": {
+      "preco": 3.96,
+      "unidade": "R$/kg",
+      "var_qoq": 16.2,
+      "tolerancia_pp": 0.1
+    },
+    "brasil_alto_valor": {
+      "preco": 15.28,
+      "unidade": "R$/kg",
+      "var_qoq": 14.6,
+      "tolerancia_pp": 0.1
+    },
+    "internacional": {
+      "preco": 4.49,
+      "unidade": "R$/kg",
+      "var_qoq": -32.4,
+      "tolerancia_pp": 0.1,
+      "nota": "INSIGHT CRITICO — queda de 32% explica descolamento volume vs receita"
+    },
+    "internacional_volume_var_yoy": {
+      "valor": 25.8,
+      "unidade": "%",
+      "tolerancia_pp": 0.1,
+      "nota": "volume internacional cresceu 26% mas preco caiu 32% = receita internacional contraiu"
+    }
+  },
+  "insights_obrigatorios": [
+    "Descolamento volume (+17.9%) vs receita (-0.7%) = 18.6pp de gap — DEVE ser explicado por preco/mix",
+    "Preco internacional caindo 32% e volume internacional subindo 26% e a peca que explica receita estagnada",
+    "Margem bruta melhorando (22.6% → 24.4%) e por efeito de custo de commodity, NAO por aumento de preco",
+    "Queda de EBITDA (-9.9%) e operacional; queda de Lucro Liquido (-57.6%) e financeira (alavancagem/juros) — causas DISTINTAS",
+    "NUNCA escrever 'custos operacionais e financeiros' na mesma frase — separar obrigatoriamente"
+  ],
+  "erros_conhecidos_corrigidos": [
+    {
+      "erro": "Margem bruta base lida como 22.3% (correto: 22.6%)",
+      "causa": "erro de leitura de imagem, nao de calculo",
+      "correcao": "validar delta declarado vs calculado"
+    },
+    {
+      "erro": "Delta margem bruta calculado como +2.1pp (correto: +1.9pp)",
+      "causa": "base errada propagada",
+      "correcao": "recalcular sempre, nunca copiar"
+    },
+    {
+      "erro": "Receita liquida lida como 2.700 (correto: 2.668)",
+      "causa": "erro de extracao OCR",
+      "correcao": "dupla leitura + comparacao"
+    },
+    {
+      "erro": "Analise omitiu queda de 32% no preco internacional",
+      "causa": "viés narrativo — montou historia e ignorou dado contraditorio",
+      "correcao": "trava anti-viés de segmento"
+    }
+  ]
+}

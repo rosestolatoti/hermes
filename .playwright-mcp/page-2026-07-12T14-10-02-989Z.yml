@@ -1,0 +1,14 @@
+- generic [ref=f13e2]:
+  - separator [ref=f13e3]
+  - iframe [ref=f13e8]:
+    - generic [ref=f14e2]:
+      - generic [ref=f14e3]:
+        - checkbox "Não sou um robô" [ref=f14e7]
+        - generic [ref=f14e9]: Não sou um robô
+      - generic [ref=f14e12]: reCAPTCHA
+  - separator [ref=f13e9]
+  - generic [ref=f13e10]:
+    - text: Sobre esta página Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações.
+    - link "Por que isso aconteceu?" [ref=f13e11] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f13e12]: "Endereço IP: 2804:14d:b483:9db7:6dbb:c77d:be69:cc2cHora: 2026-07-12T14:10:01ZURL: https://www.google.com/search?q=python+pandas+vs+excel+performance+benchmark+rows+seconds+data+analysis&sei=OKBTaqroK5Oh1sQP3bC64As"

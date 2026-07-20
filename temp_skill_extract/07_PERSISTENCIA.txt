@@ -1,0 +1,396 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+PERSISTÊNCIA — Schema JSON, Paths, Versionamento
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Tudo que esta skill processa é SALVO em JSON. Permite:
+  ✓ Cruzar DRE/BP/DFC de períodos diferentes automaticamente
+  ✓ Comparar mesma empresa em múltiplos trimestres
+  ✓ Manter histórico de indicadores calculados
+  ✓ Cruzar empresas diferentes (cross)
+  ✓ Lembrar preferências do usuário
+
+───────────────────────────────────────────────────────────────────────────────────────
+ESTRUTURA DE DIRETÓRIOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+~/.hermes/finance/
+│
+├── data/
+│   ├── _index.json              ← lista de empresas salvas (atualizado a cada save)
+│   ├── ASAI3.json               ← uma empresa = um arquivo
+│   ├── RENNER.json
+│   ├── AMBEV.json
+│   └── ...
+│
+├── charts/
+│   ├── ASAI3/
+│   │   ├── 1T26/
+│   │   │   ├── waterfall_ebitda.png
+│   │   │   ├── heatmap_correlacao.png
+│   │   │   └── ...
+│   │   ├── 4T25/
+│   │   └── ...
+│   ├── RENNER/
+│   └── ...
+│
+├── exports/
+│   ├── ASAI3_analise_1T26.xlsx  ← planilhas vivas geradas via /exportar
+│   └── ...
+│
+├── memory/
+│   ├── user_preferences.json    ← preferências persistentes
+│   ├── state_{user_id}.json     ← estado da FSM (recuperação de crash)
+│   └── conversation_log.jsonl   ← log de análises (auditoria)
+│
+└── scripts/                     ← código Python auxiliar (criado pelo skill)
+    ├── parsers/
+    │   ├── dre_parser.py
+    │   ├── bp_parser.py
+    │   └── dfc_parser.py
+    ├── validador.py
+    ├── indicadores.py
+    └── estatistica.py
+
+───────────────────────────────────────────────────────────────────────────────────────
+SCHEMA JSON — EMPRESA
+───────────────────────────────────────────────────────────────────────────────────────
+
+ARQUIVO: ~/.hermes/finance/data/{TICKER}.json
+
+```json
+{
+  "schema_version": "3.0",
+  "empresa": {
+    "nome": "ASSAI ATACADISTA",
+    "nome_curto": "Assaí",
+    "ticker": "ASAI3",
+    "cnpj": "06.057.223/0001-71",
+    "setor": "Atacarejo",
+    "subsetor": "Atacado de autosserviço",
+    "auditor": "PwC",
+    "auditoria_ressalvas": false,
+    "primeira_salva": "2026-07-08T10:40:00-03:00",
+    "ultima_atualizacao": "2026-07-08T11:25:00-03:00"
+  },
+  "metadata": {
+    "unidade_padrao": "R$ Milhões",
+    "moeda": "BRL",
+    "ifrs16_adotado": true,
+    "wacc_usado": 0.12,
+    "ultimo_grafico": ["waterfall", "linha", "pizza"],
+    "fonte_padrao": "Release trimestral B3"
+  },
+  "documentos": {
+    "1T26": {
+      "data_publicacao": "2026-05-08",
+      "data_extracao": "2026-07-08T10:40:00-03:00",
+      "tipo_principal": "DRE",
+      "unidade": "R$ Milhões",
+      "periodo_comparavel": "1T25",
+      "fonte": "https://ri.assai.com.br/release/1T26.pdf",
+      "DRE": {
+        "receita_bruta": 20637,
+        "receita_liquida": 18638,
+        "cmv": 15087,
+        "depreciacao_logistica": 28,
+        "lucro_bruto": 3523,
+        "despesas_vendas": 1534,
+        "despesas_administrativas": 214,
+        "resultado_equivalencia_patrimonial": 16,
+        "outras_despesas_operacionais": 41,
+        "depreciacao_amortizacao": 435,
+        "ebit": 1315,
+        "ebitda_publicado": 1778,
+        "ebitda_ajustado": 1819,
+        "receitas_financeiras": 74,
+        "despesas_financeiras": 944,
+        "resultado_financeiro_liquido": 870,
+        "lair": 445,
+        "irpj_csll": 125,
+        "lucro_liquido": 320,
+        "jcp": 0,
+        "dividendos_propostos": 80
+      },
+      "BP": null,
+      "DFC": null,
+      "notas_explicativas": {
+        "credito_pis_cofins_nao_recorrente": 41,
+        "expansao_lojas_no_periodo": 12
+      }
+    },
+    "4T25": {
+      "data_publicacao": "2026-03-08",
+      "DRE": {
+        "receita_liquida": 19250,
+        "lucro_bruto": 3450,
+        "ebitda_ajustado": 1700,
+        "lucro_liquido": 240,
+        ...
+      },
+      "BP": { ... },
+      "DFC": { ... }
+    }
+  },
+  "historico_indicadores": {
+    "1T26": {
+      "margem_bruta": 18.9,
+      "margem_ebitda": 9.54,
+      "margem_ebitda_ajustada": 9.76,
+      "margem_ebit": 7.06,
+      "margem_liquida": 1.72,
+      "cobertura_juros": 1.39,
+      "taxa_ir_efetiva": 28.09,
+      "crescimento_receita_yoy": 0.46,
+      "crescimento_ll_yoy": 173.5,
+      "crescimento_ebitda_yoy": 29.78,
+      "completude": "DRE_only",
+      "calculado_em": "2026-07-08T11:25:00-03:00"
+    },
+    "4T25": {
+      "margem_bruta": 17.93,
+      "margem_ebitda_ajustada": 8.83,
+      ...
+    }
+  },
+  "analises_anteriores": [
+    {
+      "data": "2026-07-08T11:25:00-03:00",
+      "tipo": "DRE_only",
+      "escopo": "1T26 vs 1T25 (YoY)",
+      "resumo": "Margem EBITDA expandiu 2,2 p.p. com receita estável.",
+      "alertas": ["Cobertura juros 1,39x (apertada)"],
+      "score_saude": 7  // 0-10
+    }
+  ],
+  "insights_acumulados": [
+    {
+      "data": "2026-07-08T11:25:00-03:00",
+      "categoria": "positiva",
+      "texto": "Margem EBITDA em expansão estrutural há 4 trimestres consecutivos."
+    },
+    {
+      "data": "2026-05-15",
+      "categoria": "atencao",
+      "texto": "Cobertura de juros deteriorou: 1,8x → 1,5x → 1,4x."
+    }
+  ]
+}
+```
+
+───────────────────────────────────────────────────────────────────────────────────────
+SCHEMA JSON — _index.json
+───────────────────────────────────────────────────────────────────────────────────────
+
+ARQUIVO: ~/.hermes/finance/data/_index.json
+
+```json
+{
+  "schema_version": "3.0",
+  "ultima_atualizacao": "2026-07-08T11:25:00-03:00",
+  "total_empresas": 5,
+  "empresas": [
+    {
+      "ticker": "ASAI3",
+      "nome": "ASSAI ATACADISTA",
+      "setor": "Atacarejo",
+      "periodos_disponiveis": ["1T26", "4T25", "3T25"],
+      "ultima_atualizacao": "2026-07-08"
+    },
+    {
+      "ticker": "RENNER",
+      "nome": "LOJAS RENNER",
+      "setor": "Varejo",
+      "periodos_disponiveis": ["2T25"],
+      "ultima_atualizacao": "2026-06-15"
+    }
+  ]
+}
+```
+
+───────────────────────────────────────────────────────────────────────────────────────
+SCHEMA JSON — user_preferences.json
+───────────────────────────────────────────────────────────────────────────────────────
+
+ARQUIVO: ~/.hermes/finance/memory/user_preferences.json
+
+```json
+{
+  "schema_version": "3.0",
+  "user_id": "fabricio_whatsapp",
+  "preferencias": {
+    "escopo_padrao": null,
+    "_comentario_escopo": "null = sempre perguntar. 'b' = pular pergunta e ir direto pra YoY.",
+    "wacc_padrao": 0.12,
+    "_comentario_wacc": "12% é o default razoável para Brasil. Usuário pode customizar por empresa.",
+    "detalhamento": "completo",
+    "_opcoes_detalhamento": ["resumido", "completo", "executivo"],
+    "graficos_ativos": ["waterfall", "heatmap", "boxplot", "linha", "treemap"],
+    "auto_salvar": true,
+    "auto_estatistica": false,
+    "_comentario_estatistica": "false = só roda estatística quando pedir ou tem outliers. true = roda sempre.",
+    "idioma": "pt-BR",
+    "fuso_horario": "America/Sao_Paulo",
+    "preferencias_visualizacao": {
+      "paleta_cores": "default",
+      "_opcoes_paleta": ["default", "colorblind", "monocromatica", "setor"],
+      "max_graficos_por_analise": 5,
+      "incluir_tabela_indicadores": true,
+      "incluir_xlsx": "sob_demanda"
+    }
+  },
+  "historico_comandos": [
+    {"data": "2026-07-08", "comando": "analisar", "ticker": "ASAI3"},
+    {"data": "2026-07-08", "comando": "/cruzar", "tickers": ["ASAI3", "RENNER"]}
+  ]
+}
+```
+
+───────────────────────────────────────────────────────────────────────────────────────
+OPERAÇÕES DE SALVAMENTO
+───────────────────────────────────────────────────────────────────────────────────────
+
+[PASSO 1: VERIFICAR EXISTÊNCIA]
+```python
+import os, json
+ARQUIVO_EMPRESA = f"~/.hermes/finance/data/{ticker}.json".replace("~", os.path.expanduser("~"))
+if os.path.exists(ARQUIVO_EMPRESA):
+    with open(ARQUIVO_EMPRESA, 'r') as f:
+        dados = json.load(f)
+else:
+    # criar do zero
+    dados = {
+        "schema_version": "3.0",
+        "empresa": {"ticker": ticker, "nome": None, "setor": None, ...},
+        "documentos": {},
+        "historico_indicadores": {},
+        ...
+    }
+```
+
+[PASSO 2: ATUALIZAR DOCUMENTO]
+```python
+dados["documentos"][periodo] = {
+    "data_publicacao": data_pub,
+    "DRE": dre_extraido,
+    "BP": bp_extraido or dados["documentos"].get(periodo, {}).get("BP"),
+    "DFC": dfc_extraido or dados["documentos"].get(periodo, {}).get("DFC"),
+    ...
+}
+```
+
+[PASSO 3: ATUALIZAR HISTÓRICO DE INDICADORES]
+```python
+dados["historico_indicadores"][periodo] = indicadores_calculados
+```
+
+[PASSO 4: ATUALIZAR METADATA]
+```python
+dados["empresa"]["ultima_atualizacao"] = datetime.now().isoformat()
+dados["metadata"]["ultimo_grafico"] = graficos_usados
+```
+
+[PASSO 5: SALVAR]
+```python
+with open(ARQUIVO_EMPRESA, 'w', encoding='utf-8') as f:
+    json.dump(dados, f, indent=2, ensure_ascii=False)
+```
+
+[PASSO 6: ATUALIZAR _index.json]
+```python
+INDICE = "~/.hermes/finance/data/_index.json".replace("~", os.path.expanduser("~"))
+with open(INDICE, 'r') as f:
+    indice = json.load(f)
+# adicionar/atualizar entrada da empresa
+entrada = {
+    "ticker": ticker,
+    "nome": dados["empresa"]["nome"],
+    "setor": dados["empresa"]["setor"],
+    "periodos_disponiveis": list(dados["documentos"].keys()),
+    "ultima_atualizacao": dados["empresa"]["ultima_atualizacao"]
+}
+# remover entrada antiga se existir
+indice["empresas"] = [e for e in indice["empresas"] if e["ticker"] != ticker]
+indice["empresas"].append(entrada)
+indice["total_empresas"] = len(indice["empresas"])
+indice["ultima_atualizacao"] = datetime.now().isoformat()
+with open(INDICE, 'w', encoding='utf-8') as f:
+    json.dump(indice, f, indent=2, ensure_ascii=False)
+```
+
+───────────────────────────────────────────────────────────────────────────────────────
+REGRAS DE INTEGRIDADE DO SAVE
+───────────────────────────────────────────────────────────────────────────────────────
+
+1. NUNCA sobrescrever dados existentes com dados piores (missing).
+   Se o OCR falhou em extrair uma linha, MANTER a versão anterior (se houver).
+
+2. SEMPRE incrementar `schema_version` se mudar a estrutura.
+
+3. SEMPRE atualizar `ultima_atualizacao` (ISO 8601 com timezone).
+
+4. SEMPRE validar JSON antes de salvar (json.dumps não pode falhar).
+
+5. SEMPRE atualizar `_index.json` em paralelo (atomic write: temp file + rename).
+
+6. NUNCA expor dados sensíveis (CNPJ pode ser armazenado, mas não exibir).
+
+7. SEMPRE fazer backup antes de migration de schema:
+   `cp arquivo.json arquivo.json.bak.{timestamp}`
+
+───────────────────────────────────────────────────────────────────────────────────────
+VERSIONAMENTO E MIGRAÇÃO
+───────────────────────────────────────────────────────────────────────────────────────
+
+Quando schema_version muda:
+1. Detectar versão antiga no load.
+2. Rodar função de migração:
+   ```python
+   def migrar_v2_para_v3(dados_v2):
+       # adicionar campos novos com defaults
+       dados_v3 = dados_v2.copy()
+       dados_v3["schema_version"] = "3.0"
+       if "insights_acumulados" not in dados_v3:
+           dados_v3["insights_acumulados"] = []
+       if "metadata" not in dados_v3:
+           dados_v3["metadata"] = {
+               "unidade_padrao": "R$ Milhões",
+               "moeda": "BRL",
+               "wacc_usado": 0.12
+           }
+       return dados_v3
+   ```
+3. Backup do arquivo original.
+4. Salvar novo arquivo.
+5. Logar migração em `conversation_log.jsonl`.
+
+───────────────────────────────────────────────────────────────────────────────────────
+LOG DE AUDITORIA
+───────────────────────────────────────────────────────────────────────────────────────
+
+ARQUIVO: ~/.hermes/finance/memory/conversation_log.jsonl
+
+CADA LINHA = UM EVENTO (formato JSONL):
+```jsonl
+{"ts": "2026-07-08T10:40:00-03:00", "user": "fabricio", "evento": "analisar", "ticker": "ASAI3", "periodo": "1T26", "status": "sucesso"}
+{"ts": "2026-07-08T10:42:00-03:00", "user": "fabricio", "evento": "calcular", "indicadores": ["margem_ebitda", "roe"], "valores": [9.54, null]}
+{"ts": "2026-07-08T10:45:00-03:00", "user": "fabricio", "evento": "grafico", "tipo": "waterfall", "arquivo": "waterfall_ebitda.png"}
+{"ts": "2026-07-08T11:00:00-03:00", "user": "fabricio", "evento": "erro", "tipo": "validacao", "mensagem": "EBITDA != EBIT + D&A"}
+```
+
+USO DO LOG:
+  - Auditoria: "o que a skill disse ao usuário em cada momento?"
+  - Debug: "por que essa análise deu resultado X?"
+  - Melhoria: "quais indicadores o usuário mais pede?"
+
+───────────────────────────────────────────────────────────────────────────────────────
+LIMITE DE TAMANHO
+───────────────────────────────────────────────────────────────────────────────────────
+
+Cada arquivo de empresa pode crescer indefinidamente. Mitigações:
+  - Compactar DRE/BP/DFC antigo (após 2 anos) → remover casas decimais desnecessárias
+  - Ou: dividir em arquivos por ano
+    ASAI3_2025.json, ASAI3_2026.json
+  - Limite prático: ~500 KB por arquivo (suficiente para 20 trimestres completos)
+
+FIM DA PERSISTÊNCIA.
+═══════════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,228 @@
+- generic [active] [ref=f8e1]:
+  - link "Ir para o conteúdo" [ref=f8e2] [cursor=pointer]:
+    - /url: "#bodyContent"
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - navigation "Site" [ref=f8e6]:
+        - generic "Menu principal" [ref=f8e7]:
+          - button "Menu principal" [ref=f8e8] [cursor=pointer]
+      - link [ref=f8e12] [cursor=pointer]:
+        - /url: /wiki/Wikip%C3%A9dia:P%C3%A1gina_principal
+        - img "Wikipédia" [ref=f8e15]
+    - generic [ref=f8e16]:
+      - search [ref=f8e17]:
+        - link "Busca" [ref=f8e18] [cursor=pointer]:
+          - /url: /wiki/Especial:Pesquisar
+      - navigation "Ferramentas pessoais" [ref=f8e21]:
+        - generic [ref=f8e22]:
+          - navigation "Aparência" [ref=f8e23]:
+            - generic "Alterar a aparência do tamanho do tipo de letra, a largura, e a cor da página" [ref=f8e24]:
+              - button "Aparência" [ref=f8e25] [cursor=pointer]
+              - generic [ref=f8e26]: Aparência
+          - list [ref=f8e31]:
+            - listitem [ref=f8e32]:
+              - link "Doar" [ref=f8e33] [cursor=pointer]:
+                - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=pt.wikipedia.org&uselang=pt
+            - listitem [ref=f8e34]:
+              - link "Criar conta" [ref=f8e35] [cursor=pointer]:
+                - /url: /w/index.php?title=Especial:Criar_conta&returnto=Produto+digital
+            - listitem [ref=f8e36]:
+              - link "Iniciar sessão" [ref=f8e37] [cursor=pointer]:
+                - /url: /w/index.php?title=Especial:Entrar&returnto=Produto+digital
+  - generic [ref=f8e39]:
+    - main [ref=f8e41]:
+      - generic [ref=f8e42]:
+        - heading "Produto digital" [level=1] [ref=f8e43]
+        - generic [ref=f8e45]:
+          - button "Adicionar idiomas" [ref=f8e46] [cursor=pointer]
+          - generic [ref=f8e47]: Adicionar idiomas
+      - generic [ref=f8e51]:
+        - navigation "Espaços nominais" [ref=f8e53]:
+          - list [ref=f8e56]:
+            - listitem [ref=f8e57]:
+              - link "Artigo" [ref=f8e58] [cursor=pointer]:
+                - /url: /w/index.php?title=Produto_digital&action=edit&redlink=1
+            - listitem [ref=f8e60]:
+              - link "Discussão" [ref=f8e61] [cursor=pointer]:
+                - /url: /w/index.php?title=Discuss%C3%A3o:Produto_digital&action=edit&redlink=1
+        - generic [ref=f8e63]:
+          - navigation "Visualizações" [ref=f8e64]:
+            - list [ref=f8e67]:
+              - listitem [ref=f8e68]:
+                - link "Editar" [ref=f8e69] [cursor=pointer]:
+                  - /url: https://pt.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Produto_digital
+          - navigation "Ferramentas de página" [ref=f8e70]:
+            - generic [ref=f8e71]:
+              - button "Ferramentas" [ref=f8e72] [cursor=pointer]
+              - generic [ref=f8e73]: Ferramentas
+      - generic "Produto digital" [ref=f8e76]:
+        - generic [ref=f8e80]:
+          - generic [ref=f8e81]:
+            - text: Procure por Produto digital em um dos
+            - link "projetos irmãos" [ref=f8e82] [cursor=pointer]:
+              - /url: /wiki/Especial:Lista_de_wikis_da_Wikimedia
+            - text: "da Wikipédia:"
+            - table [ref=f8e83]:
+              - rowgroup [ref=f8e84]:
+                - row [ref=f8e85]:
+                  - cell [ref=f8e86]:
+                    - img "Wikcionário" [ref=f8e89]
+                  - cell [ref=f8e90]:
+                    - link "Wikicionário" [ref=f8e91] [cursor=pointer]:
+                      - /url: https://pt.wiktionary.org/wiki/Especial:Busca/Produto_digital
+                    - text: (dicionário livre)
+                - row [ref=f8e92]:
+                  - cell [ref=f8e93]:
+                    - img "Wikilivros" [ref=f8e96]
+                  - cell [ref=f8e97]:
+                    - link "Wikilivros" [ref=f8e98] [cursor=pointer]:
+                      - /url: https://pt.wikibooks.org/wiki/Especial:Busca/Produto_digital
+                    - text: (livros didáticos)
+                - row [ref=f8e99]:
+                  - cell [ref=f8e100]:
+                    - img "Wikiquote" [ref=f8e103]
+                  - cell [ref=f8e104]:
+                    - link "Wikiquote" [ref=f8e105] [cursor=pointer]:
+                      - /url: https://pt.wikiquote.org/wiki/Especial:Busca/Produto_digital
+                    - text: (citações)
+                - row [ref=f8e106]:
+                  - cell [ref=f8e107]:
+                    - img "Wikisource" [ref=f8e110]
+                  - cell [ref=f8e111]:
+                    - link "Wikisource" [ref=f8e112] [cursor=pointer]:
+                      - /url: https://pt.wikisource.org/wiki/Especial:Busca/Produto_digital
+                    - text: (biblioteca livre)
+                - row [ref=f8e113]:
+                  - cell [ref=f8e114]:
+                    - img "Wikiversidade" [ref=f8e117]
+                  - cell [ref=f8e118]:
+                    - link "Wikiversidade" [ref=f8e119] [cursor=pointer]:
+                      - /url: https://pt.wikiversity.org/wiki/Especial:BuscaProduto_digital
+                    - text: (fontes de aprendizado livres)
+                - row [ref=f8e120]:
+                  - cell [ref=f8e121]:
+                    - img "Commons" [ref=f8e124]
+                  - cell [ref=f8e125]:
+                    - link "Commons" [ref=f8e126] [cursor=pointer]:
+                      - /url: https://commons.wikimedia.org/wiki/Special:Search/Produto_digital
+                    - text: (imagens e media)
+                - row [ref=f8e127]:
+                  - cell [ref=f8e128]:
+                    - img "Wikinotícias" [ref=f8e131]
+                  - cell [ref=f8e132]:
+                    - link "Wikinotícias" [ref=f8e133] [cursor=pointer]:
+                      - /url: https://pt.wikinews.org/wiki/Especial:Busca/Produto_digital
+                    - text: (fonte de notícias livre)
+                - row [ref=f8e134]:
+                  - cell [ref=f8e135]:
+                    - img "Wikivoyage" [ref=f8e138]
+                  - cell [ref=f8e139]:
+                    - link "Wikivoyage" [ref=f8e140] [cursor=pointer]:
+                      - /url: https://pt.wikivoyage.org/wiki/Special:Search/Produto_digital
+                    - text: (guia de viagem)
+                - row [ref=f8e141]:
+                  - cell [ref=f8e142]:
+                    - img "Wikidata" [ref=f8e145]
+                  - cell [ref=f8e146]:
+                    - link "Wikidata" [ref=f8e147] [cursor=pointer]:
+                      - /url: https://www.wikidata.org/wiki/Special:Search/Produto_digital
+                    - text: (base de dados)
+                - row [ref=f8e148]:
+                  - cell [ref=f8e149]:
+                    - img "Wikispecies" [ref=f8e152]
+                  - cell [ref=f8e153]:
+                    - link "Wikispecies" [ref=f8e154] [cursor=pointer]:
+                      - /url: https://species.wikimedia.org/wiki/Special:Search/Produto_digital
+                    - text: (directório de espécies)
+          - paragraph [ref=f8e155]:
+            - text: A Wikipédia não possui um artigo com este nome exato. Por favor,
+            - link "procure por Produto digital na Wikipédia" [ref=f8e156] [cursor=pointer]:
+              - /url: /wiki/Especial:Pesquisar/Produto_digital
+            - text: para buscar por títulos alternativos.
+          - list [ref=f8e157]:
+            - listitem [ref=f8e158]:
+              - text: Lembre-se que para criar ou editar esta página, é necessário
+              - link "iniciar sessão" [ref=f8e160] [cursor=pointer]:
+                - /url: https://pt.wikipedia.org/w/index.php?title=Especial:Entrar&returnto=Produto_digital&returntoquery=action%3Dedit
+              - text: .
+            - listitem [ref=f8e161]:
+              - link "Procure por \"Produto digital\"" [ref=f8e162] [cursor=pointer]:
+                - /url: /wiki/Especial:Pesquisar/Produto_digital
+              - text: em artigos existentes.
+            - listitem [ref=f8e163]:
+              - link "Procure por páginas na Wikipédia que tenham ligação para este título" [ref=f8e164] [cursor=pointer]:
+                - /url: /wiki/Especial:P%C3%A1ginas_afluentes/Produto_digital
+              - text: .
+          - generic [ref=f8e165]:
+            - separator [ref=f8e166]
+            - paragraph [ref=f8e167]: "Outras razões pelas quais esta mensagem pode aparecer:"
+            - list [ref=f8e168]:
+              - listitem [ref=f8e169]:
+                - text: Se uma página foi recentemente criada aqui, isso pode não ser ainda visível por causa de um atraso na atualização da base de dados; espere alguns minutos e tente a função
+                - link "purge" [ref=f8e170] [cursor=pointer]:
+                  - /url: https://pt.wikipedia.org/w/index.php?title=Produto_digital&action=purge
+                - text: .
+              - listitem [ref=f8e171]:
+                - text: Os títulos na Wikipédia são
+                - link "sensíveis ao uso de maiúscula" [ref=f8e173] [cursor=pointer]:
+                  - /url: /wiki/Case-sensitive
+                - text: exceto para o primeiro caractere; por favor, tente formas alternativas e considere adicionar um
+                - link "redirecionamento" [ref=f8e174] [cursor=pointer]:
+                  - /url: /wiki/Ajuda:Guia_de_edi%C3%A7%C3%A3o/Redirecionar_p%C3%A1ginas
+                - text: para o nome correto.
+              - listitem [ref=f8e175]:
+                - text: Se a página foi apagada, procure ver no
+                - link "regist(r)o de eliminação" [ref=f8e177] [cursor=pointer]:
+                  - /url: https://pt.wikipedia.org/w/index.php?title=Especial:Log/delete&page=Produto_digital
+                - text: ", e veja \""
+                - link "Por que a página foi eliminada?" [ref=f8e178] [cursor=pointer]:
+                  - /url: /wiki/Wikip%C3%A9dia:Por_que_a_p%C3%A1gina_foi_eliminada%3F
+                - text: "\"."
+              - listitem [ref=f8e179]:
+                - text: Se houve edições prejudiciais na página, procure ver no
+                - link "regist(r)o do filtro de edições" [ref=f8e181] [cursor=pointer]:
+                  - /url: https://pt.wikipedia.org/w/index.php?title=Especial:Registro_de_abusos&wpSearchTitle=Produto_digital
+                - text: ", e veja"
+                - link "quais filtros estão em uso" [ref=f8e182] [cursor=pointer]:
+                  - /url: /wiki/Wikip%C3%A9dia:Filtro_de_edi%C3%A7%C3%B5es
+                - text: .
+    - contentinfo [ref=f8e184]:
+      - list:
+        - listitem [ref=f8e185]:
+          - link "Política de privacidade" [ref=f8e186] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy/pt-br
+        - listitem [ref=f8e187]:
+          - link "Sobre a Wikipédia" [ref=f8e188] [cursor=pointer]:
+            - /url: /wiki/Wikip%C3%A9dia:Sobre_a_Wikip%C3%A9dia
+        - listitem [ref=f8e189]:
+          - link "Avisos gerais" [ref=f8e190] [cursor=pointer]:
+            - /url: /wiki/Wikip%C3%A9dia:Isen%C3%A7%C3%A3o_de_responsabilidade_geral
+        - listitem [ref=f8e191]:
+          - link "Contactos Legais e Segurança" [ref=f8e192] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+        - listitem [ref=f8e193]:
+          - link "Código de Conduta" [ref=f8e194] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+        - listitem [ref=f8e195]:
+          - link "Desenvolvedores" [ref=f8e196] [cursor=pointer]:
+            - /url: https://developer.wikimedia.org
+        - listitem [ref=f8e197]:
+          - link "Estatísticas" [ref=f8e198] [cursor=pointer]:
+            - /url: https://stats.wikimedia.org/#/pt.wikipedia.org
+        - listitem [ref=f8e199]:
+          - link "Declaração sobre cookies" [ref=f8e200] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+        - listitem [ref=f8e201]:
+          - link "Versão móvel" [ref=f8e202] [cursor=pointer]:
+            - /url: //pt.wikipedia.org/w/index.php?title=Produto_digital&mobileaction=toggle_view_mobile
+      - list [ref=f8e203]:
+        - listitem [ref=f8e204]:
+          - link [ref=f8e205] [cursor=pointer]:
+            - /url: https://www.wikimedia.org/
+            - img "Wikimedia Foundation" [ref=f8e207]
+        - listitem [ref=f8e208]:
+          - link [ref=f8e209] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/
+            - img "Powered by MediaWiki" [ref=f8e211]
+  - generic [ref=f8e212]:
+    - list

@@ -2007,6 +2007,7 @@ def _run_browser_command(
     args: List[str] = None,
     timeout: Optional[int] = None,
     _engine_override: Optional[str] = None,
+    _sandbox_retry: bool = False,
 ) -> Dict[str, Any]:
     """
     Run an agent-browser CLI command using our pre-created Browserbase session.
@@ -2018,8 +2019,10 @@ def _run_browser_command(
         timeout: Command timeout in seconds.  ``None`` reads
                  ``browser.command_timeout`` from config (default 30s).
         _engine_override: Force a specific engine for this call only.  Used
-                          internally by the Lightpanda fallback to retry with
-                          Chrome without touching global state.
+                         internally by the Lightpanda fallback to retry with
+                         Chrome without touching global state.
+        _sandbox_retry: Internal guard to avoid infinite retry loops when
+                        re-running with ``--no-sandbox`` after a launch failure.
 
     Returns:
         Parsed JSON response from agent-browser
@@ -2144,6 +2147,7 @@ def _run_browser_command(
         # Honour either the legacy AGENT_BROWSER_CHROME_FLAGS (never consumed by
         # agent-browser itself, but documented in older notes) or the real
         # AGENT_BROWSER_ARGS — if the user pre-sets either, don't overwrite it.
+        _debug_injected_nosandbox = False
         if (
             "AGENT_BROWSER_ARGS" not in browser_env
             and "AGENT_BROWSER_CHROME_FLAGS" not in browser_env
@@ -2169,6 +2173,49 @@ def _run_browser_command(
                 browser_env["AGENT_BROWSER_ARGS"] = (
                     "--no-sandbox,--disable-dev-shm-usage"
                 )
+                _debug_injected_nosandbox = True
+
+        # #region debug-point A:sandbox-decision
+        try:
+            import json as _dbg_json, urllib.request as _dbg_request
+            _dbg_p = "/home/fabiorjvr/.hermes/.dbg/browser-step5-fail.env"
+            _dbg_u, _dbg_s = "http://127.0.0.1:7777/event", "browser-step5-fail"
+            try:
+                with open(_dbg_p, encoding="utf-8") as _dbg_f:
+                    _dbg_c = _dbg_f.read()
+                _dbg_u = next((l.split("=", 1)[1] for l in _dbg_c.splitlines() if l.startswith("DEBUG_SERVER_URL=")), _dbg_u)
+                _dbg_s = next((l.split("=", 1)[1] for l in _dbg_c.splitlines() if l.startswith("DEBUG_SESSION_ID=")), _dbg_s)
+            except Exception:
+                pass
+            _dbg_apparmor = "/proc/sys/kernel/apparmor_restrict_unprivileged_userns"
+            _dbg_payload = {
+                "sessionId": _dbg_s,
+                "runId": "pre-fix",
+                "hypothesisId": "A",
+                "location": "tools/browser_tool.py:_run_browser_command:sandbox-decision",
+                "msg": "[DEBUG] sandbox decision evaluated",
+                "data": {
+                    "task_id": task_id,
+                    "command": command,
+                    "geteuid": os.geteuid() if hasattr(os, "geteuid") else None,
+                    "running_in_docker": _running_in_docker(),
+                    "dockerenv_exists": os.path.exists("/.dockerenv"),
+                    "apparmor_userns_exists": os.path.exists(_dbg_apparmor),
+                    "apparmor_userns_value": Path(_dbg_apparmor).read_text(encoding="utf-8").strip() if os.path.exists(_dbg_apparmor) else None,
+                    "agent_browser_args": browser_env.get("AGENT_BROWSER_ARGS"),
+                    "agent_browser_chrome_flags": browser_env.get("AGENT_BROWSER_CHROME_FLAGS"),
+                    "injected_nosandbox": _debug_injected_nosandbox,
+                },
+            }
+            _dbg_req = _dbg_request.Request(
+                _dbg_u,
+                data=_dbg_json.dumps(_dbg_payload).encode(),
+                headers={"Content-Type": "application/json"},
+            )
+            _dbg_request.urlopen(_dbg_req, timeout=1).read()
+        except Exception:
+            pass
+        # #endregion
 
         # Use temp files for stdout/stderr instead of pipes.
         # agent-browser starts a background daemon that inherits file
@@ -2301,6 +2348,77 @@ def _run_browser_command(
     except Exception as e:
         logger.warning("browser '%s' exception: %s", command, e, exc_info=True)
         result = {"success": False, "error": str(e)}
+
+    # #region debug-point A:command-result
+    if not result.get("success"):
+        try:
+            import json as _dbg_json, urllib.request as _dbg_request
+            _dbg_p = "/home/fabiorjvr/.hermes/.dbg/browser-step5-fail.env"
+            _dbg_u, _dbg_s = "http://127.0.0.1:7777/event", "browser-step5-fail"
+            try:
+                with open(_dbg_p, encoding="utf-8") as _dbg_f:
+                    _dbg_c = _dbg_f.read()
+                _dbg_u = next((l.split("=", 1)[1] for l in _dbg_c.splitlines() if l.startswith("DEBUG_SERVER_URL=")), _dbg_u)
+                _dbg_s = next((l.split("=", 1)[1] for l in _dbg_c.splitlines() if l.startswith("DEBUG_SESSION_ID=")), _dbg_s)
+            except Exception:
+                pass
+            _dbg_payload = {
+                "sessionId": _dbg_s,
+                "runId": "pre-fix",
+                "hypothesisId": "A",
+                "location": "tools/browser_tool.py:_run_browser_command:command-result",
+                "msg": "[DEBUG] browser command failed",
+                "data": {
+                    "task_id": task_id,
+                    "command": command,
+                    "error": str(result.get("error", ""))[:1200],
+                },
+            }
+            _dbg_req = _dbg_request.Request(
+                _dbg_u,
+                data=_dbg_json.dumps(_dbg_payload).encode(),
+                headers={"Content-Type": "application/json"},
+            )
+            _dbg_request.urlopen(_dbg_req, timeout=1).read()
+        except Exception:
+            pass
+    # #endregion
+
+    # Some sandboxed Linux environments do not look like Docker/AppArmor cases
+    # up front, but Chrome still exits immediately and explicitly asks for
+    # ``--no-sandbox``. Retry once without overriding user-supplied flags.
+    error_text = str(result.get("error", ""))
+    if (
+        not result.get("success")
+        and not _sandbox_retry
+        and "AGENT_BROWSER_ARGS" not in os.environ
+        and "AGENT_BROWSER_CHROME_FLAGS" not in os.environ
+        and (
+            '--args "--no-sandbox"' in error_text
+            or "The SUID sandbox helper binary was found, but is not configured correctly" in error_text
+            or "No usable sandbox!" in error_text
+        )
+    ):
+        logger.info(
+            "browser '%s': retrying with --no-sandbox after launch failure",
+            command,
+        )
+        _old_browser_args = os.environ.get("AGENT_BROWSER_ARGS")
+        try:
+            os.environ["AGENT_BROWSER_ARGS"] = "--no-sandbox,--disable-dev-shm-usage"
+            return _run_browser_command(
+                task_id,
+                command,
+                args=args,
+                timeout=timeout,
+                _engine_override=_engine_override,
+                _sandbox_retry=True,
+            )
+        finally:
+            if _old_browser_args is None:
+                os.environ.pop("AGENT_BROWSER_ARGS", None)
+            else:
+                os.environ["AGENT_BROWSER_ARGS"] = _old_browser_args
 
     # --- Lightpanda automatic Chrome fallback ---
     # If engine is lightpanda and the result looks broken, retry with Chrome.

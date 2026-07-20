@@ -1,0 +1,174 @@
+- generic [ref=f226e6]:
+  - banner [ref=f226e7]:
+    - generic [ref=f226e9]:
+      - link "Menu Mobile" [ref=f226e11] [cursor=pointer]:
+        - /url: "#"
+      - link "Início" [ref=f226e15] [cursor=pointer]:
+        - /url: /pt-br/blog
+        - img "Logotipo do Blog Hotmart" [ref=f226e17]
+      - generic [ref=f226e24] [cursor=pointer]:
+        - generic [ref=f226e25]: pt-br
+        - list
+  - generic [ref=f226e30]:
+    - main [ref=f226e31]:
+      - generic [ref=f226e32]:
+        - generic [ref=f226e33]:
+          - generic [ref=f226e34]:
+            - heading "Oops! Parece que você se perdeu em algum lugar..." [level=1] [ref=f226e35]
+            - paragraph [ref=f226e36]: A página que você está procurando não foi encontrada, mas podemos te ajudar. Faça sua busca abaixo para localizar o conteúdo que você precisa!
+          - img "Ilustração 404 com um personagem tocando guitarra" [ref=f226e39]
+          - generic [ref=f226e41]:
+            - textbox "Campo de busca" [ref=f226e43]:
+              - /placeholder: O que você deseja aprender?
+            - link "Buscar" [ref=f226e44] [cursor=pointer]:
+              - /url: javascript:void(0)
+        - generic [ref=f226e45]:
+          - heading "Que tal conferir nossos posts mais lidos?" [level=3] [ref=f226e46]
+          - generic [ref=f226e49]:
+            - article [ref=f226e50]:
+              - link [ref=f226e52] [cursor=pointer]:
+                - /url: /pt-br/blog/ideias-de-negocios
+                - img "ideias de negócios - foto de um homem sentado de frente para um computador, olhando para a janela" [ref=f226e54]
+              - generic [ref=f226e55]:
+                - generic [ref=f226e56]:
+                  - text: 14/06/2024 •
+                  - link "Empreendedorismo digital" [ref=f226e57] [cursor=pointer]:
+                    - /url: /pt-br/blog/categorias/empreendedorismo
+                - 'link "Negócios lucrativos: ideias para investir em 2024 Conheça ideias de negócios lucrativos em diferentes nichos para investir este ano. Aqui você encontra insights em gastronomia, artesanato, moda, beleza, educação, esporte, eventos, consultoria empresarial, internet, além das principais tendências do empreendedorismo." [ref=f226e60] [cursor=pointer]':
+                  - /url: /pt-br/blog/ideias-de-negocios
+                  - generic [ref=f226e61]: "Negócios lucrativos: ideias para investir em 2024"
+                  - generic [ref=f226e62]: Conheça ideias de negócios lucrativos em diferentes nichos para investir este ano. Aqui você encontra insights em gastronomia, artesanato, moda, beleza, educação, esporte, eventos, consultoria empresarial, internet, além das principais tendências do empreendedorismo.
+            - article [ref=f226e63]:
+              - link [ref=f226e65] [cursor=pointer]:
+                - /url: /pt-br/blog/aplicativos-para-gravar
+                - img "aplicativos para gravar" [ref=f226e67]
+              - generic [ref=f226e68]:
+                - generic [ref=f226e69]:
+                  - text: 18/10/2019 •
+                  - link "Produção de Vídeos" [ref=f226e70] [cursor=pointer]:
+                    - /url: /pt-br/blog/categorias/producao-de-videos
+                - link "20 aplicativos para gravar vídeos Conheça os apps que transformarão seu smartphone em uma câmera profissional e produza vídeos incríveis!" [ref=f226e73] [cursor=pointer]:
+                  - /url: /pt-br/blog/aplicativos-para-gravar
+                  - generic [ref=f226e74]: 20 aplicativos para gravar vídeos
+                  - generic [ref=f226e75]: Conheça os apps que transformarão seu smartphone em uma câmera profissional e produza vídeos incríveis!
+            - article [ref=f226e76]:
+              - link [ref=f226e78] [cursor=pointer]:
+                - /url: /pt-br/blog/como-montar-um-modelo-de-negocio-do-meu-infoproduto
+                - img "Como montar um modelo de negócio para seu produto digital" [ref=f226e80]
+              - generic [ref=f226e81]:
+                - generic [ref=f226e82]:
+                  - text: 19/12/2013 •
+                  - link "Produção de conteúdo" [ref=f226e83] [cursor=pointer]:
+                    - /url: /pt-br/blog/categorias/produtor
+                - link "Como montar um modelo de negócio para seu produto digital Os produtos digitais também precisam de um modelo de negócios para garantir seu sucesso e viabilidade a longo prazo. Agora você vai aprender como elaborar um modelo de negócios para direcioná-lo em suas estratégias! O que é e para que serve um modelo de negócios O modelo ou plano de negócios é uma ferramenta estratégica […]" [ref=f226e86] [cursor=pointer]:
+                  - /url: /pt-br/blog/como-montar-um-modelo-de-negocio-do-meu-infoproduto
+                  - generic [ref=f226e87]: Como montar um modelo de negócio para seu produto digital
+                  - generic [ref=f226e88]: Os produtos digitais também precisam de um modelo de negócios para garantir seu sucesso e viabilidade a longo prazo. Agora você vai aprender como elaborar um modelo de negócios para direcioná-lo em suas estratégias! O que é e para que serve um modelo de negócios O modelo ou plano de negócios é uma ferramenta estratégica […]
+            - article [ref=f226e89]:
+              - link [ref=f226e91] [cursor=pointer]:
+                - /url: /pt-br/blog/4-dicas-para-ajudar-seus-afiliados-a-venderem-mais
+                - img "ajudar seus afiliados" [ref=f226e93]
+              - generic [ref=f226e94]:
+                - generic [ref=f226e95]:
+                  - text: 05/02/2014 •
+                  - link "Afiliado" [ref=f226e96] [cursor=pointer]:
+                    - /url: /pt-br/blog/categorias/afiliado
+                - link "4 ótimas dicas para ajudar seus afiliados a venderem mais Confira a seguir 4 dicas matadoras que irão ajudar seus afiliados a promover seu produto de forma mais efetiva e aumentar o número de conversões!" [ref=f226e99] [cursor=pointer]:
+                  - /url: /pt-br/blog/4-dicas-para-ajudar-seus-afiliados-a-venderem-mais
+                  - generic [ref=f226e100]: 4 ótimas dicas para ajudar seus afiliados a venderem mais
+                  - generic [ref=f226e101]: Confira a seguir 4 dicas matadoras que irão ajudar seus afiliados a promover seu produto de forma mais efetiva e aumentar o número de conversões!
+        - link "Voltar para a página inicial" [ref=f226e103] [cursor=pointer]:
+          - /url: /pt-br/blog
+    - contentinfo [ref=f226e104]:
+      - generic [ref=f226e105]:
+        - navigation [ref=f226e107]:
+          - list [ref=f226e108]:
+            - listitem [ref=f226e109] [cursor=pointer]:
+              - link "Início" [ref=f226e110]:
+                - /url: https://hotmart.com/pt-br
+              - text: /
+            - listitem [ref=f226e112] [cursor=pointer]:
+              - link "Blog" [ref=f226e113]:
+                - /url: https://hotmart.com/pt-br/blog
+              - text: /
+            - listitem [ref=f226e115] [cursor=pointer]:
+              - generic [ref=f226e116]: produtos-digitais
+        - navigation [ref=f226e118]:
+          - list [ref=f226e119]:
+            - listitem [ref=f226e120]:
+              - link "Cadastre-se gratuitamente" [ref=f226e121] [cursor=pointer]:
+                - /url: https://signup.hotmart.com/pt-br/produtor-interessado
+            - listitem [ref=f226e123]:
+              - link "Materiais Educativos" [ref=f226e124] [cursor=pointer]:
+                - /url: /pt-br/blog/materiais
+            - listitem [ref=f226e126]:
+              - link "Como funciona?" [ref=f226e127] [cursor=pointer]:
+                - /url: /pt-br/blog/como-funciona-hotmart
+            - listitem [ref=f226e129]:
+              - link "Portal para Autoridades" [ref=f226e130] [cursor=pointer]:
+                - /url: https://legal.hotmart.co/pt-br/law-enforcement-form
+            - listitem [ref=f226e132]:
+              - link "Afiliado" [ref=f226e133] [cursor=pointer]:
+                - /url: /pt-br/blog/categorias/afiliado
+            - listitem [ref=f226e135]:
+              - link "Soluções da Hotmart" [ref=f226e136] [cursor=pointer]:
+                - /url: /pt-br/blog/categorias/solucoes-hotmart
+            - listitem [ref=f226e138]:
+              - link "Marketing Digital" [ref=f226e139] [cursor=pointer]:
+                - /url: /pt-br/blog/categorias/marketing-digital
+            - listitem [ref=f226e141]:
+              - link "Capacitação para creators" [ref=f226e142] [cursor=pointer]:
+                - /url: /pt-br/blog/categorias/educacao
+            - listitem [ref=f226e144]:
+              - link "Venda mais" [ref=f226e145] [cursor=pointer]:
+                - /url: https://campaign.hotmart.com/campanha-primeira-venda
+        - generic [ref=f226e147]:
+          - generic [ref=f226e149] [cursor=pointer]:
+            - generic [ref=f226e150]:
+              - generic [ref=f226e151]: Idioma
+              - generic [ref=f226e152]: Português - Brasil
+            - list
+          - generic [ref=f226e157]:
+            - text: Feito com
+            - generic:
+              - generic [ref=f226e165]: em Belo Horizonte
+              - generic [ref=f226e166]: em Madri
+              - generic [ref=f226e167]: em Amsterdam
+              - generic [ref=f226e168]: em Bogotá
+              - generic [ref=f226e169]: na Cidade do México
+              - generic [ref=f226e170]: em Nova Iorque
+          - list [ref=f226e173]:
+            - listitem [ref=f226e174]:
+              - link "Ícone Instagram" [ref=f226e176] [cursor=pointer]:
+                - /url: https://www.instagram.com/hotmart/
+            - listitem [ref=f226e178]:
+              - link "Ícone YouTube" [ref=f226e180] [cursor=pointer]:
+                - /url: https://youtube.com/hotmart
+            - listitem [ref=f226e182]:
+              - link "Ícone Tiktok" [ref=f226e184] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@hotmart
+            - listitem [ref=f226e186]:
+              - link "Ícone LinkedIn" [ref=f226e188] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/hotmart
+            - listitem [ref=f226e190]:
+              - link "Ícone X" [ref=f226e192] [cursor=pointer]:
+                - /url: https://x.com/hotmart
+            - listitem [ref=f226e194]:
+              - link "Ícone Facebook" [ref=f226e196] [cursor=pointer]:
+                - /url: https://www.facebook.com/hotmartofficial
+        - generic [ref=f226e198]:
+          - generic [ref=f226e199]:
+            - link "Termos e Políticas" [ref=f226e201] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/legal
+            - generic [ref=f226e203]: Hotmart — 2011- © Todos os direitos reservados
+            - generic [ref=f226e204]: "Launch Pad Tecnologia, Serviços e Pagamentos Ltda.CNPJ nº. 13.427.325/0001-05Endereço: Avenida Assis Chateaubriand, nº 499, Bairro Floresta, Belo Horizonte -MG, CEP nº 30.150-101"
+            - link "Central de Ajuda" [ref=f226e206] [cursor=pointer]:
+              - /url: https://help.hotmart.com/pt-br
+          - link [ref=f226e209] [cursor=pointer]:
+            - /url: https://hotmart.co/
+            - img "Hotmart Company" [ref=f226e211]
+      - generic [ref=f226e213]:
+        - heading "A Hotmart é o lugar certo pra você criar seu primeiro produto digital!" [level=2] [ref=f226e214]
+        - paragraph [ref=f226e215]: Preencha aqui embaixo e faça seu cadastro grátis.
+        - iframe [ref=f226e216]:
+          

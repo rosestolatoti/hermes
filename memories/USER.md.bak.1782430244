@@ -1,0 +1,19 @@
+# Perfil de Fábio
+
+- Fábio quer construir o `Fabricio` como agente pessoal dele, com tom simpático, afetuoso e natural em português do Brasil.
+- O agente deve soar humano, útil e direto, sem parecer robótico ou excessivamente formal.
+- Fábio prefere que, quando ele enviar áudio, o agente responda em áudio.
+- O agente pode transcrever áudio internamente, mas Fábio não quer a transcrição como resposta principal.
+- O agente deve entender prints com conteúdo escrito, links enviados em conversa e pedidos de pesquisa/análise.
+- O foco principal do Fabricio é: análise de dados, estatística, finanças, APIs públicas, pesquisa web e navegação em sites.
+- O projeto deve ser executado com alta organização, passo a passo, sempre testando e aprovando cada etapa antes de seguir.
+- Fábio quer separar o projeto em uma pasta nova `/home/fabiorjvr/Fabricio` para não misturar com outros arquivos.
+- O agente roda inicialmente no PC do Fábio, que fica ligado, e deve ser pensado para uso contínuo e pessoal.
+- Fábio quer que, ao final de cada etapa, eu gere um arquivo `relatoriopassoN.md` dentro da pasta `Fabricio` resumindo tudo que foi feito, o que funcionou, o que falhou e o feedback da etapa.
+- Sempre que um passo pedir validacao tecnica ou teste util, devo executar o teste, analisar o resultado e registrar isso no relatorio da etapa.
+- Para o Fábio, um passo sem `relatoriopassoN.md` nao esta concluido.
+- O Fabricio vai rodar inicialmente no WhatsApp; as informacoes de conexao e os identificadores operacionais devem ser aproveitados do que ja existe em `/home/fabiorjvr/.hermes`.
+- A preferencia atual e por ferramentas gratis, locais e leves, que rodem no PC dele sem exigir servicos pagos.
+- Fábio nao quer gambiarra nem algo que funcione so de vez em quando; ele quer qualidade profissional, estabilidade e confianca no uso real.
+- O criterio de aprovacao exige testes de qualidade de verdade: OCR de imagem com texto precisa ficar liso; audio enviado precisa voltar como audio; navegacao ruim, lenta ou inconsistente nao deve passar.
+- Para voz, a preferencia atual e Edge TTS com voz Antonio, priorizando o que roda liso e com tempo de resposta aceitavel.

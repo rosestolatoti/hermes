@@ -1,0 +1,637 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: javascript:void(0)
+    - banner [ref=e7]:
+      - generic [ref=e9]:
+        - button "All Microsoft expand to see list of Microsoft products and services" [ref=e10] [cursor=pointer]: 
+        - text: 
+        - link "Microsoft" [ref=e11] [cursor=pointer]:
+          - /url: https://www.microsoft.com
+        - text:  
+        - button "Support" [ref=e15] [cursor=pointer]: Support 
+        - text:    
+        - generic [ref=e16]:
+          - generic:       
+          - search:
+            - button "Search for help" [ref=e18] [cursor=pointer]: 
+          - link "Sign in to your account" [ref=e21] [cursor=pointer]:
+            - /url: https://support.microsoft.com/en-us/authentication/signin?ru=https%3A%2F%2Fsupport.microsoft.com%2Fen-US%2FExcel%2Fexcel-specifications-and-limits
+  - main [ref=e28]:
+    - heading "Excel specifications and limits" [level=1] [ref=e29]
+    - region "L_AppliesTo_RoleDescription" [ref=e30]:
+      - group [ref=e32]:
+        - generic "Applies To" [ref=e33] [cursor=pointer]
+        - text: ", , , ,"
+    - generic [ref=e34]:
+      - heading "Worksheet and workbook specifications and limits" [level=2] [ref=e35]
+      - table [ref=e36]:
+        - rowgroup [ref=e37]:
+          - row [ref=e38]:
+            - columnheader [ref=e39]:
+              - strong [ref=e40]: Feature
+            - columnheader [ref=e41]:
+              - strong [ref=e42]: Maximum limit
+        - rowgroup [ref=e43]:
+          - row [ref=e44]:
+            - cell "Open workbooks" [ref=e45]
+            - cell "Limited by available memory and system resources" [ref=e46]
+          - row [ref=e47]:
+            - cell "Total number of rows and columns on a worksheet" [ref=e48]
+            - cell "1,048,576 rows by 16,384 columns" [ref=e49]
+          - row [ref=e50]:
+            - cell "Column width" [ref=e51]
+            - cell "255 characters" [ref=e52]
+          - row [ref=e53]:
+            - cell "Row height" [ref=e54]
+            - cell "409 points" [ref=e55]
+          - row [ref=e56]:
+            - cell "Page breaks" [ref=e57]
+            - cell "1,026 horizontal and vertical" [ref=e58]
+          - row [ref=e59]:
+            - cell "Total number of characters that a cell can contain" [ref=e60]
+            - cell "32,767 characters" [ref=e61]
+          - row [ref=e62]:
+            - cell "Characters in a header or footer" [ref=e63]
+            - cell "255" [ref=e64]
+          - row [ref=e65]:
+            - cell "Maximum number of line feeds per cell" [ref=e66]
+            - cell "253" [ref=e67]
+          - row [ref=e68]:
+            - cell "Sheets in a workbook" [ref=e69]
+            - cell "Limited by available memory (default is 1 sheet)" [ref=e70]
+          - row [ref=e71]:
+            - cell "Colors in a workbook" [ref=e72]
+            - cell "16 million colors (32 bit with full access to 24 bit color spectrum)" [ref=e73]
+          - row [ref=e74]:
+            - cell "Named views in a workbook" [ref=e75]
+            - cell "Limited by available memory" [ref=e76]
+          - row [ref=e77]:
+            - cell "Unique cell formats/cell styles" [ref=e78]
+            - cell "65,490" [ref=e79]
+          - row [ref=e80]:
+            - cell "Fill styles" [ref=e81]
+            - cell "256" [ref=e82]
+          - row [ref=e83]:
+            - cell "Line weight and styles" [ref=e84]
+            - cell "256" [ref=e85]
+          - row [ref=e86]:
+            - cell "Unique font types" [ref=e87]
+            - cell "1,024 global fonts available for use; 512 per workbook" [ref=e88]
+          - row [ref=e89]:
+            - cell "Number formats in a workbook" [ref=e90]
+            - cell "Between 200 and 250, depending on the language version of Excel that you have installed" [ref=e91]
+          - row [ref=e92]:
+            - cell "Names in a workbook" [ref=e93]
+            - cell "Limited by available memory" [ref=e94]
+          - row [ref=e95]:
+            - cell "Windows in a workbook" [ref=e96]
+            - cell "Limited by available memory" [ref=e97]
+          - row [ref=e98]:
+            - cell "Hyperlinks in a worksheet" [ref=e99]
+            - cell "65,530" [ref=e100]
+          - row [ref=e101]:
+            - cell "Panes in a window" [ref=e102]
+            - cell "4" [ref=e103]
+          - row [ref=e104]:
+            - cell "Linked sheets" [ref=e105]
+            - cell "Limited by available memory" [ref=e106]
+          - row [ref=e107]:
+            - cell "Scenarios" [ref=e108]
+            - cell "Limited by available memory; a summary report shows only the first 251 scenarios" [ref=e109]
+          - row [ref=e110]:
+            - cell "Changing cells in a scenario" [ref=e111]
+            - cell "32" [ref=e112]
+          - row [ref=e113]:
+            - cell "Adjustable cells in Solver" [ref=e114]
+            - cell "200" [ref=e115]
+          - row [ref=e116]:
+            - cell "Custom functions" [ref=e117]
+            - cell "Limited by available memory" [ref=e118]
+          - row [ref=e119]:
+            - cell "Zoom range" [ref=e120]
+            - cell "10 percent to 400 percent" [ref=e121]
+          - row [ref=e122]:
+            - cell "Reports" [ref=e123]
+            - cell "Limited by available memory" [ref=e124]
+          - row [ref=e125]:
+            - cell "Sort references" [ref=e126]
+            - cell "64 in a single sort; unlimited when using sequential sorts" [ref=e127]
+          - row [ref=e128]:
+            - cell "Undo levels" [ref=e129]
+            - cell "100" [ref=e130]
+          - row [ref=e131]:
+            - cell "Fields in a data form" [ref=e132]
+            - cell "32" [ref=e133]
+          - row [ref=e134]:
+            - cell "Workbook parameters" [ref=e135]
+            - cell "255 parameters per workbook" [ref=e136]
+          - row [ref=e137]:
+            - cell "Items displayed in filter drop-down lists" [ref=e138]
+            - cell "10,000" [ref=e139]
+          - row [ref=e140]:
+            - cell "Noncontiguous cells that can be selected" [ref=e141]
+            - cell "2,147,483,648 cells" [ref=e142]
+          - row [ref=e143]:
+            - cell "Maximum limits of memory storage and file size for Data Model workbooks" [ref=e144]
+            - cell [ref=e145]:
+              - text: 32-bit environment is subject to 2 gigabytes (GB) of virtual address space, shared by Excel, the workbook, and add-ins that run in the same process. A data model's share of the address space might run up to 500 – 700 megabytes (MB) but could be less if other data models and add-ins are loaded.64-bit environment imposes no hard limits on file size. Workbook size is limited only by available memory and system resources.Beginning with Excel 2016, Large Address Aware functionality lets 32-bit Excel consume twice the memory when users work on a 64-bit Windows operating system. For more information, see
+              - link "Large Address Aware capability change for Excel" [ref=e146] [cursor=pointer]:
+                - /url: /en-us/kb/3160741
+              - text: .
+              - strong [ref=e147]: "Note:"
+              - text: Adding tables to the Data Model increases the file size. If you don't plan to create complex Data Model relationships using many data sources and data types in your workbook, uncheck the
+              - strong [ref=e148]: Add this data to the Data Model
+              - text: box when you import or create tables, pivot tables, or data connections. For more information, see
+              - link "Data Model specification and limits" [ref=e149] [cursor=pointer]:
+                - /url: data-model-specification-and-limits
+              - text: .
+          - row [ref=e150]:
+            - cell "Processor Cores" [ref=e151]
+            - cell "64" [ref=e152]
+          - row [ref=e153]:
+            - cell "File name length" [ref=e154]
+            - cell "218 characters - This includes the file path. For example, C:\\Username\\Documents\\FileName.xlsx." [ref=e155]
+      - heading "Calculation specifications and limits" [level=2] [ref=e156]
+      - table [ref=e157]:
+        - rowgroup [ref=e158]:
+          - row [ref=e159]:
+            - columnheader [ref=e160]:
+              - strong [ref=e161]: Feature
+            - columnheader [ref=e162]:
+              - strong [ref=e163]: Maximum limit
+        - rowgroup [ref=e164]:
+          - row [ref=e165]:
+            - cell "Number precision" [ref=e166]
+            - cell "15 digits" [ref=e167]
+          - row [ref=e168]:
+            - cell "Smallest allowed negative number" [ref=e169]
+            - cell "-2.2251E-308" [ref=e170]
+          - row [ref=e171]:
+            - cell "Smallest allowed positive number" [ref=e172]
+            - cell "2.2251E-308" [ref=e173]
+          - row [ref=e174]:
+            - cell "Largest allowed positive number" [ref=e175]
+            - cell "9.99999999999999E+307" [ref=e176]
+          - row [ref=e177]:
+            - cell "Largest allowed negative number" [ref=e178]
+            - cell "-9.99999999999999E+307" [ref=e179]
+          - row [ref=e180]:
+            - cell "Largest allowed positive number via formula" [ref=e181]
+            - cell "1.7976931348623158e+308" [ref=e182]
+          - row [ref=e183]:
+            - cell "Largest allowed negative number via formula" [ref=e184]
+            - cell "-1.7976931348623158e+308" [ref=e185]
+          - row [ref=e186]:
+            - cell "Length of formula contents" [ref=e187]
+            - cell "8,192 characters" [ref=e188]
+          - row [ref=e189]:
+            - cell "Internal length of formula" [ref=e190]
+            - cell "16,384 bytes" [ref=e191]
+          - row [ref=e192]:
+            - cell "Iterations" [ref=e193]
+            - cell "32,767" [ref=e194]
+          - row [ref=e195]:
+            - cell "Worksheet arrays" [ref=e196]
+            - cell "Limited by available memory" [ref=e197]
+          - row [ref=e198]:
+            - cell "Selected ranges" [ref=e199]
+            - cell "2,048" [ref=e200]
+          - row [ref=e201]:
+            - cell "Arguments in a function" [ref=e202]
+            - cell "255" [ref=e203]
+          - row [ref=e204]:
+            - cell "Nested levels of functions" [ref=e205]
+            - cell "64" [ref=e206]
+          - row [ref=e207]:
+            - cell "User defined function categories" [ref=e208]
+            - cell "255" [ref=e209]
+          - row [ref=e210]:
+            - cell "Number of available worksheet functions" [ref=e211]
+            - cell "341" [ref=e212]
+          - row [ref=e213]:
+            - cell "Size of the operand stack" [ref=e214]
+            - cell "1,024" [ref=e215]
+          - row [ref=e216]:
+            - cell "Cross-worksheet dependency" [ref=e217]
+            - cell "64,000 worksheets that can refer to other sheets" [ref=e218]
+          - row [ref=e219]:
+            - cell "Cross-worksheet array formula dependency" [ref=e220]
+            - cell "Limited by available memory" [ref=e221]
+          - row [ref=e222]:
+            - cell "Area dependency" [ref=e223]
+            - cell "Limited by available memory" [ref=e224]
+          - row [ref=e225]:
+            - cell "Area dependency per worksheet" [ref=e226]
+            - cell "Limited by available memory" [ref=e227]
+          - row [ref=e228]:
+            - cell "Dependency on a single cell" [ref=e229]
+            - cell "4 billion formulas that can depend on a single cell" [ref=e230]
+          - row [ref=e231]:
+            - cell "Linked cell content length from closed workbooks" [ref=e232]
+            - cell "32,767" [ref=e233]
+          - row [ref=e234]:
+            - cell "Earliest date allowed for calculation" [ref=e235]
+            - cell "January 1, 1900 (January 1, 1904, if 1904 date system is used)" [ref=e236]
+          - row [ref=e237]:
+            - cell "Latest date allowed for calculation" [ref=e238]
+            - cell "December 31, 9999" [ref=e239]
+          - row [ref=e240]:
+            - cell "Largest amount of time that can be entered" [ref=e241]
+            - cell "9999:59:59" [ref=e242]
+      - heading "Charting specifications and limits" [level=2] [ref=e243]
+      - table [ref=e244]:
+        - rowgroup [ref=e245]:
+          - row [ref=e246]:
+            - columnheader [ref=e247]:
+              - strong [ref=e248]: Feature
+            - columnheader [ref=e249]:
+              - strong [ref=e250]: Maximum limit
+        - rowgroup [ref=e251]:
+          - row [ref=e252]:
+            - cell "Charts linked to a worksheet" [ref=e253]
+            - cell "Limited by available memory" [ref=e254]
+          - row [ref=e255]:
+            - cell "Worksheets referred to by a chart" [ref=e256]
+            - cell "255" [ref=e257]
+          - row [ref=e258]:
+            - cell "Data series in one chart" [ref=e259]
+            - cell "255" [ref=e260]
+          - row [ref=e261]:
+            - cell "Data points in a data series for 2-D charts" [ref=e262]
+            - cell "Limited by available memory" [ref=e263]
+          - row [ref=e264]:
+            - cell "Data points in a data series for 3-D charts" [ref=e265]
+            - cell "Limited by available memory" [ref=e266]
+          - row [ref=e267]:
+            - cell "Data points for all data series in one chart" [ref=e268]
+            - cell "Limited by available memory" [ref=e269]
+      - heading "PivotTable and PivotChart report specifications and limits" [level=2] [ref=e270]
+      - table [ref=e271]:
+        - rowgroup [ref=e272]:
+          - row [ref=e273]:
+            - columnheader [ref=e274]:
+              - strong [ref=e275]: Feature
+            - columnheader [ref=e276]:
+              - strong [ref=e277]: Maximum limit
+        - rowgroup [ref=e278]:
+          - row [ref=e279]:
+            - cell "PivotTable reports on a sheet" [ref=e280]
+            - cell "Limited by available memory" [ref=e281]
+          - row [ref=e282]:
+            - cell "Unique items per field" [ref=e283]
+            - cell "1,048,576" [ref=e284]
+          - row [ref=e285]:
+            - cell "Row or column fields in a PivotTable report" [ref=e286]
+            - cell "Limited by available memory" [ref=e287]
+          - row [ref=e288]:
+            - cell "Report filters in a PivotTable report" [ref=e289]
+            - cell "256 (may be limited by available memory)" [ref=e290]
+          - row [ref=e291]:
+            - cell "Value fields in a PivotTable report" [ref=e292]
+            - cell "256" [ref=e293]
+          - row [ref=e294]:
+            - cell "Calculated item formulas in a PivotTable report" [ref=e295]
+            - cell "Limited by available memory" [ref=e296]
+          - row [ref=e297]:
+            - cell "Report filters in a PivotChart report" [ref=e298]
+            - cell "256 (may be limited by available memory)" [ref=e299]
+          - row [ref=e300]:
+            - cell "Value fields in a PivotChart report" [ref=e301]
+            - cell "256" [ref=e302]
+          - row [ref=e303]:
+            - cell "Calculated item formulas in a PivotChart report" [ref=e304]
+            - cell "Limited by available memory" [ref=e305]
+          - row [ref=e306]:
+            - cell "Length of the MDX name for a PivotTable item" [ref=e307]
+            - cell "32,767" [ref=e308]
+          - row [ref=e309]:
+            - cell "Length for a relational PivotTable string" [ref=e310]
+            - cell "32,767" [ref=e311]
+          - row [ref=e312]:
+            - cell "Items displayed in filter drop-down lists" [ref=e313]
+            - cell "10,000" [ref=e314]
+      - heading "Workbooks with the \"Allow changes by more than one user...\" setting enabled" [level=2] [ref=e315]
+      - paragraph [ref=e316]:
+        - text: If the
+        - strong [ref=e317]: Allow changes by more than one user...
+        - text: setting is on for a workbook, then the following information applies. This setting is accessible by clicking the
+        - strong [ref=e318]: Review
+        - text: tab >
+        - strong [ref=e319]: Share Workbook
+        - text: . Note that in newer versions of Excel, the
+        - strong [ref=e320]: Share Workbook
+        - text: button has been hidden. To unhide it, click
+        - strong [ref=e321]: File
+        - text: ">"
+        - strong [ref=e322]: Options
+        - text: ">"
+        - strong [ref=e323]: Quick Access Toolbar
+        - text: . Open the list under
+        - strong [ref=e324]: Choose commands from
+        - text: and select
+        - strong [ref=e325]: All Commands
+        - text: . Scroll down that list until you see
+        - strong [ref=e326]: Share Workbook (Legacy)
+        - text: . Select that item and click
+        - strong [ref=e327]: Add
+        - text: . Click
+        - strong [ref=e328]: OK
+        - text: . The
+        - strong [ref=e329]: Share Workbook
+        - text: button is now at the top of the Excel window.
+      - table [ref=e330]:
+        - rowgroup [ref=e331]:
+          - row [ref=e332]:
+            - columnheader [ref=e333]:
+              - strong [ref=e334]: Feature
+            - columnheader [ref=e335]:
+              - strong [ref=e336]: Maximum limit
+        - rowgroup [ref=e337]:
+          - row [ref=e338]:
+            - cell "Users who can open the file at the same time" [ref=e339]
+            - cell "256" [ref=e340]
+          - row [ref=e341]:
+            - cell "Personal views in the workbook" [ref=e342]
+            - cell "Limited by available memory" [ref=e343]
+          - row [ref=e344]:
+            - cell "Days that change history is maintained" [ref=e345]
+            - cell "32,767 (default is 30 days)" [ref=e346]
+          - row [ref=e347]:
+            - cell "Workbooks that can be merged at one time" [ref=e348]
+            - cell "Limited by available memory" [ref=e349]
+          - row [ref=e350]:
+            - cell "Cells that can be highlighted" [ref=e351]
+            - cell "32,767" [ref=e352]
+          - row [ref=e353]:
+            - cell "Colors used to identify changes made by different users when change highlighting is turned on" [ref=e354]
+            - cell "32 (each user is identified by a separate color; changes made by the current user are highlighted with navy blue)" [ref=e355]
+          - row [ref=e356]:
+            - cell "Excel tables in the workbook" [ref=e357]
+            - cell [ref=e358]:
+              - text: 0 (zero)
+              - strong [ref=e359]: "Note:"
+              - text: A workbook that contains one or more Excel tables can't have the
+              - strong [ref=e360]: Allow changes by more than one user...
+              - text: setting enabled.
+      - paragraph [ref=e361]:
+        - link "Top of Page" [ref=e362] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e369]:
+    - region "L_Feedback_RoleDescription" [ref=e371]:
+      - heading "Was this information helpful?" [level=2] [ref=e372]
+      - group "Was this information helpful?" [ref=e373]:
+        - button "Yes" [ref=e374] [cursor=pointer]
+        - button "No" [ref=e375] [cursor=pointer]
+    - text: 
+  - contentinfo [ref=e379]:
+    - navigation "Footer Resource links" [ref=e380]:
+      - generic [ref=e381]:
+        - generic [ref=e382]:
+          - heading "What's new" [level=2] [ref=e383]
+          - list [ref=e384]:
+            - listitem [ref=e385]:
+              - link "Surface Pro What's new" [ref=e386] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-pro
+                - text: Surface Pro
+            - listitem [ref=e387]:
+              - link "Surface Laptop What's new" [ref=e388] [cursor=pointer]:
+                - /url: https://www.microsoft.com/surface/devices/surface-laptop
+                - text: Surface Laptop
+            - listitem [ref=e389]:
+              - link "Surface Laptop Ultra What's new" [ref=e390] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra
+                - text: Surface Laptop Ultra
+            - listitem [ref=e391]:
+              - link "Surface RTX Spark Dev Box What's new" [ref=e392] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox
+                - text: Surface RTX Spark Dev Box
+            - listitem [ref=e393]:
+              - link "Copilot for organizations What's new" [ref=e394] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations
+                - text: Copilot for organizations
+            - listitem [ref=e395]:
+              - link "Copilot for personal use What's new" [ref=e396] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?form=MY02PT&OCID=GE_web_Copilot_Free_868g3t5nj
+                - text: Copilot for personal use
+            - listitem [ref=e397]:
+              - link "Explore Microsoft products What's new" [ref=e398] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-products-and-apps
+                - text: Explore Microsoft products
+            - listitem [ref=e399]:
+              - link "Windows 11 apps What's new" [ref=e400] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps
+                - text: Windows 11 apps
+        - generic [ref=e401]:
+          - heading "Microsoft Store" [level=2] [ref=e402]
+          - list [ref=e403]:
+            - listitem [ref=e404]:
+              - link "Account profile Microsoft Store" [ref=e405] [cursor=pointer]:
+                - /url: https://account.microsoft.com/
+                - text: Account profile
+            - listitem [ref=e406]:
+              - link "Download Center Microsoft Store" [ref=e407] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/download
+                - text: Download Center
+            - listitem [ref=e408]:
+              - link "Microsoft Store support Microsoft Store" [ref=e409] [cursor=pointer]:
+                - /url: https://go.microsoft.com/fwlink/?linkid=2139749
+                - text: Microsoft Store support
+            - listitem [ref=e410]:
+              - link "Returns Microsoft Store" [ref=e411] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/returns
+                - text: Returns
+            - listitem [ref=e412]:
+              - link "Order tracking Microsoft Store" [ref=e413] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/order-tracking
+                - text: Order tracking
+            - listitem [ref=e414]:
+              - link "Certified Refurbished Microsoft Store" [ref=e415] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/certified-refurbished-products
+                - text: Certified Refurbished
+            - listitem [ref=e416]:
+              - link "Microsoft Store Promise Microsoft Store" [ref=e417] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store_7102020
+                - text: Microsoft Store Promise
+            - listitem [ref=e418]:
+              - link "Flexible Payments Microsoft Store" [ref=e419] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc
+                - text: Flexible Payments
+        - generic [ref=e420]:
+          - heading "Education" [level=2] [ref=e421]
+          - list [ref=e422]:
+            - listitem [ref=e423]:
+              - link "Microsoft in education Education" [ref=e424] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education
+                - text: Microsoft in education
+            - listitem [ref=e425]:
+              - link "Devices for education Education" [ref=e426] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/devices/overview
+                - text: Devices for education
+            - listitem [ref=e427]:
+              - link "Microsoft Teams for Education Education" [ref=e428] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/teams
+                - text: Microsoft Teams for Education
+            - listitem [ref=e429]:
+              - link "Microsoft 365 Education Education" [ref=e430] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/products/microsoft-365
+                - text: Microsoft 365 Education
+            - listitem [ref=e431]:
+              - link "How to buy for your school Education" [ref=e432] [cursor=pointer]:
+                - /url: https://www.microsoft.com/education/how-to-buy
+                - text: How to buy for your school
+            - listitem [ref=e433]:
+              - link "Educator training and development Education" [ref=e434] [cursor=pointer]:
+                - /url: https://education.microsoft.com/
+                - text: Educator training and development
+            - listitem [ref=e435]:
+              - link "Deals for students and parents Education" [ref=e436] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/education
+                - text: Deals for students and parents
+            - listitem [ref=e437]:
+              - link "AI for education Education" [ref=e438] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/education/ai-in-education
+                - text: AI for education
+      - generic [ref=e439]:
+        - generic [ref=e440]:
+          - heading "Business" [level=2] [ref=e441]
+          - list [ref=e442]:
+            - listitem [ref=e443]:
+              - link "Microsoft AI Business" [ref=e444] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI
+                - text: Microsoft AI
+            - listitem [ref=e445]:
+              - link "Microsoft Security Business" [ref=e446] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/security
+                - text: Microsoft Security
+            - listitem [ref=e447]:
+              - link "Dynamics 365 Business" [ref=e448] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/dynamics-365
+                - text: Dynamics 365
+            - listitem [ref=e449]:
+              - link "Microsoft 365 Business" [ref=e450] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365/business
+                - text: Microsoft 365
+            - listitem [ref=e451]:
+              - link "Microsoft Power Platform Business" [ref=e452] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/power-platform
+                - text: Microsoft Power Platform
+            - listitem [ref=e453]:
+              - link "Microsoft Teams Business" [ref=e454] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-teams/group-chat-software
+                - text: Microsoft Teams
+            - listitem [ref=e455]:
+              - link "Microsoft 365 Copilot Business" [ref=e456] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot
+                - text: Microsoft 365 Copilot
+            - listitem [ref=e457]:
+              - link "Small Business Business" [ref=e458] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore
+                - text: Small Business
+        - generic [ref=e459]:
+          - heading "Developer & IT" [level=2] [ref=e460]
+          - list [ref=e461]:
+            - listitem [ref=e462]:
+              - link "Azure Developer & IT" [ref=e463] [cursor=pointer]:
+                - /url: https://azure.microsoft.com/en-us/
+                - text: Azure
+            - listitem [ref=e464]:
+              - link "Microsoft Developer Developer & IT" [ref=e465] [cursor=pointer]:
+                - /url: https://developer.microsoft.com/en-us/
+                - text: Microsoft Developer
+            - listitem [ref=e466]:
+              - link "Microsoft Learn Developer & IT" [ref=e467] [cursor=pointer]:
+                - /url: https://learn.microsoft.com/
+                - text: Microsoft Learn
+            - listitem [ref=e468]:
+              - link "Support for AI marketplace apps Developer & IT" [ref=e469] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98
+                - text: Support for AI marketplace apps
+            - listitem [ref=e470]:
+              - link "Microsoft Tech Community Developer & IT" [ref=e471] [cursor=pointer]:
+                - /url: https://techcommunity.microsoft.com/
+                - text: Microsoft Tech Community
+            - listitem [ref=e472]:
+              - link "Microsoft Marketplace Developer & IT" [ref=e473] [cursor=pointer]:
+                - /url: https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98
+                - text: Microsoft Marketplace
+            - listitem [ref=e474]:
+              - link "Software companies Developer & IT" [ref=e475] [cursor=pointer]:
+                - /url: https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98
+                - text: Software companies
+            - listitem [ref=e476]:
+              - link "Visual Studio Developer & IT" [ref=e477] [cursor=pointer]:
+                - /url: https://visualstudio.microsoft.com/
+                - text: Visual Studio
+        - generic [ref=e478]:
+          - heading "Company" [level=2] [ref=e479]
+          - list [ref=e480]:
+            - listitem [ref=e481]:
+              - link "Careers Company" [ref=e482] [cursor=pointer]:
+                - /url: https://careers.microsoft.com/
+                - text: Careers
+            - listitem [ref=e483]:
+              - link "About Microsoft Company" [ref=e484] [cursor=pointer]:
+                - /url: https://www.microsoft.com/about
+                - text: About Microsoft
+            - listitem [ref=e485]:
+              - link "Company news Company" [ref=e486] [cursor=pointer]:
+                - /url: https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews
+                - text: Company news
+            - listitem [ref=e487]:
+              - link "Privacy at Microsoft Company" [ref=e488] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy
+                - text: Privacy at Microsoft
+            - listitem [ref=e489]:
+              - link "Investors Company" [ref=e490] [cursor=pointer]:
+                - /url: https://www.microsoft.com/investor/default.aspx
+                - text: Investors
+            - listitem [ref=e491]:
+              - link "Diversity and inclusion Company" [ref=e492] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity
+                - text: Diversity and inclusion
+            - listitem [ref=e493]:
+              - link "Accessibility Company" [ref=e494] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/accessibility
+                - text: Accessibility
+            - listitem [ref=e495]:
+              - link "Sustainability Company" [ref=e496] [cursor=pointer]:
+                - /url: https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability
+                - text: Sustainability
+    - generic [ref=e497]:
+      - link "Content Language Selector. Currently set to English (United States)" [ref=e498] [cursor=pointer]:
+        - /url: https://support.microsoft.com/en-us/worldwide
+        - text:  English (United States)
+      - link "Your Privacy Choices Opt-Out Icon Your Privacy Choices" [ref=e499] [cursor=pointer]:
+        - /url: https://aka.ms/yourcaliforniaprivacychoices
+        - img "Your Privacy Choices Opt-Out Icon" [ref=e500]
+        - generic [ref=e505]: Your Privacy Choices
+      - link "Consumer Health Privacy" [ref=e506] [cursor=pointer]:
+        - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+      - navigation "Microsoft corporate links" [ref=e508]:
+        - list [ref=e509]:
+          - listitem [ref=e510]:
+            - link "Sitemap" [ref=e511] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/sitemap1.aspx
+          - listitem [ref=e512]:
+            - link "Contact Microsoft" [ref=e513] [cursor=pointer]:
+              - /url: https://support.microsoft.com/contactus?ContactUsExperienceEntryPointAssetId=undefined
+          - listitem [ref=e514]:
+            - link "Privacy" [ref=e515] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+          - listitem [ref=e516]:
+            - link "Terms of use" [ref=e517] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?LinkID=206977
+          - listitem [ref=e518]:
+            - link "Trademarks" [ref=e519] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196228
+          - listitem [ref=e520]:
+            - link "Safety & eco" [ref=e521] [cursor=pointer]:
+              - /url: https://go.microsoft.com/fwlink/?linkid=2196227
+          - listitem [ref=e522]:
+            - link "Recycling" [ref=e523] [cursor=pointer]:
+              - /url: https://www.microsoft.com/en-us/legal/compliance/recycling
+          - listitem [ref=e524]:
+            - link "About our ads" [ref=e525] [cursor=pointer]:
+              - /url: https://choice.microsoft.com
+          - listitem [ref=e526]: © Microsoft 2026

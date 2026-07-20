@@ -1,0 +1,911 @@
+- generic [active] [ref=f65e1]:
+  - link "Skip to content" [ref=f65e2] [cursor=pointer]:
+    - /url: "#wp--skip-link--target"
+  - generic [ref=f65e3]:
+    - banner [ref=f65e4]:
+      - generic [ref=f65e7]:
+        - figure [ref=f65e8]:
+          - link "TechCrunch Mobile Logo" [ref=f65e9] [cursor=pointer]:
+            - /url: https://techcrunch.com
+        - generic [ref=f65e12]:
+          - button "Site Search Toggle" [ref=f65e14] [cursor=pointer]
+          - generic [ref=f65e16]:
+            - button "Mega Menu Toggle" [ref=f65e17] [cursor=pointer]
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - navigation:
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: /latest/
+                            - text: Latest
+                        - listitem:
+                          - link:
+                            - /url: /category/startups/
+                            - text: Startups
+                        - listitem:
+                          - link:
+                            - /url: /category/venture/
+                            - text: Venture
+                        - listitem:
+                          - link:
+                            - /url: /tag/apple/
+                            - text: Apple
+                        - listitem:
+                          - link:
+                            - /url: /category/security/
+                            - text: Security
+                        - listitem:
+                          - link:
+                            - /url: /category/artificial-intelligence/
+                            - text: AI
+                        - listitem:
+                          - link:
+                            - /url: /category/apps/
+                            - text: Apps
+                        - listitem:
+                          - link:
+                            - /url: https://techcrunch.com/events/techcrunch-disrupt/
+                            - text: Disrupt 2026
+                    - navigation:
+                      - list:
+                        - listitem:
+                          - link:
+                            - /url: /events/
+                            - text: Events
+                        - listitem:
+                          - link:
+                            - /url: /podcasts/
+                            - text: Podcasts
+                        - listitem:
+                          - link:
+                            - /url: /newsletters/
+                            - text: Newsletters
+                - generic:
+                  - generic:
+                    - heading [level=3]: Topics
+                    - generic:
+                      - generic:
+                        - paragraph:
+                          - link:
+                            - /url: /latest/
+                            - text: Latest
+                        - paragraph:
+                          - link:
+                            - /url: /category/artificial-intelligence/
+                            - text: AI
+                        - paragraph:
+                          - link:
+                            - /url: /tag/amazon/
+                            - text: Amazon
+                        - paragraph:
+                          - link:
+                            - /url: /category/apps/
+                            - text: Apps
+                        - paragraph:
+                          - link:
+                            - /url: /category/biotech-health/
+                            - text: Biotech & Health
+                        - paragraph:
+                          - link:
+                            - /url: /category/climate/
+                            - text: Climate
+                        - paragraph:
+                          - link:
+                            - /url: /tag/cloud-computing/
+                            - text: Cloud Computing
+                        - paragraph:
+                          - link:
+                            - /url: /category/commerce/
+                            - text: Commerce
+                        - paragraph:
+                          - link:
+                            - /url: /category/cryptocurrency/
+                            - text: Crypto
+                        - paragraph:
+                          - link:
+                            - /url: /category/enterprise/
+                            - text: Enterprise
+                        - paragraph:
+                          - link:
+                            - /url: /tag/evs/
+                            - text: EVs
+                        - paragraph:
+                          - link:
+                            - /url: /category/fintech/
+                            - text: Fintech
+                        - paragraph:
+                          - link:
+                            - /url: /category/fundraising/
+                            - text: Fundraising
+                        - paragraph:
+                          - link:
+                            - /url: /category/gadgets/
+                            - text: Gadgets
+                        - paragraph:
+                          - link:
+                            - /url: /category/gaming/
+                            - text: Gaming
+                        - paragraph:
+                          - link:
+                            - /url: /tag/google/
+                            - text: Google
+                        - paragraph:
+                          - link:
+                            - /url: /category/government-policy/
+                            - text: Government & Policy
+                      - generic:
+                        - paragraph:
+                          - link:
+                            - /url: /category/hardware/
+                            - text: Hardware
+                        - paragraph:
+                          - link:
+                            - /url: /tag/instagram/
+                            - text: Instagram
+                        - paragraph:
+                          - link:
+                            - /url: /tag/layoffs/
+                            - text: Layoffs
+                        - paragraph:
+                          - link:
+                            - /url: /category/media-entertainment/
+                            - text: Media & Entertainment
+                        - paragraph:
+                          - link:
+                            - /url: /tag/meta/
+                            - text: Meta
+                        - paragraph:
+                          - link:
+                            - /url: /tag/microsoft/
+                            - text: Microsoft
+                        - paragraph:
+                          - link:
+                            - /url: /category/privacy/
+                            - text: Privacy
+                        - paragraph:
+                          - link:
+                            - /url: /category/robotics/
+                            - text: Robotics
+                        - paragraph:
+                          - link:
+                            - /url: /category/security/
+                            - text: Security
+                        - paragraph:
+                          - link:
+                            - /url: /category/social/
+                            - text: Social
+                        - paragraph:
+                          - link:
+                            - /url: /category/space/
+                            - text: Space
+                        - paragraph:
+                          - link:
+                            - /url: /category/startups/
+                            - text: Startups
+                        - paragraph:
+                          - link:
+                            - /url: /tag/tiktok/
+                            - text: TikTok
+                        - paragraph:
+                          - link:
+                            - /url: /category/transportation/
+                            - text: Transportation
+                        - paragraph:
+                          - link:
+                            - /url: /category/venture/
+                            - text: Venture
+                  - generic:
+                    - heading [level=3]: More from TechCrunch
+                    - generic:
+                      - paragraph:
+                        - link:
+                          - /url: /about-techcrunch/
+                          - text: Staff
+                      - paragraph:
+                        - link:
+                          - /url: /events/
+                          - text: Events
+                      - paragraph:
+                        - link:
+                          - /url: /startup-battlefield/
+                          - text: Startup Battlefield
+                      - paragraph:
+                        - link:
+                          - /url: https://strictlyvc.com/
+                          - text: StrictlyVC
+                      - paragraph:
+                        - link:
+                          - /url: /newsletters/
+                          - text: Newsletters
+                      - paragraph:
+                        - link:
+                          - /url: /podcasts/
+                          - text: Podcasts
+                      - paragraph:
+                        - link:
+                          - /url: /video/
+                          - text: Videos
+                      - paragraph:
+                        - link:
+                          - /url: /sponsored/
+                          - text: Partner Content
+                      - paragraph:
+                        - link:
+                          - /url: /brand-studio/
+                          - text: TechCrunch Brand Studio
+                      - paragraph:
+                        - link:
+                          - /url: https://www.crunchboard.com/
+                          - text: Crunchboard
+                      - paragraph:
+                        - link:
+                          - /url: /contact-us/
+                          - text: Contact Us
+    - generic [ref=f65e19]:
+      - generic [ref=f65e20]: Advertisement
+      - generic: Advertisement
+    - main [ref=f65e22]:
+      - heading "AI agents" [level=1] [ref=f65e24]
+      - separator [ref=f65e25]
+      - generic [ref=f65e26]:
+        - generic [ref=f65e28]:
+          - button "Headlines Only" [ref=f65e31] [cursor=pointer]
+          - list [ref=f65e33]:
+            - listitem [ref=f65e34]:
+              - generic [ref=f65e36]:
+                - figure [ref=f65e37]:
+                  - img "Gemini icon" [ref=f65e38]
+                - generic [ref=f65e39]:
+                  - link "Apps" [ref=f65e41] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/apps/
+                  - heading [level=3] [ref=f65e42]:
+                    - link "Gemini Spark, Google’s agentic assistant, is now available on Mac" [ref=f65e43] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/
+                  - generic [ref=f65e44]:
+                    - list [ref=f65e45]:
+                      - listitem [ref=f65e46]:
+                        - link "Sarah Perez" [ref=f65e47] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/sarah-perez/
+                    - time [ref=f65e48]: "- Jul 1, 2026"
+            - listitem [ref=f65e49]:
+              - generic [ref=f65e51]:
+                - figure [ref=f65e52]:
+                  - img "The Claude app icon is displayed on a smartphone screen" [ref=f65e53]
+                - generic [ref=f65e54]:
+                  - link "AI" [ref=f65e56] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e57]:
+                    - link "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents" [ref=f65e58] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/
+                  - generic [ref=f65e59]:
+                    - list [ref=f65e60]:
+                      - listitem [ref=f65e61]:
+                        - link "Rebecca Bellan" [ref=f65e62] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/rebecca-bellan/
+                    - time [ref=f65e63]: "- Jun 30, 2026"
+            - iframe [ref=f65e67]:
+              - generic [ref=f90e3]:
+                - figure [ref=f90e5]:
+                  - img "The hidden bottleneck killing AI performance" [ref=f90e6]
+                - generic [ref=f90e7]:
+                  - paragraph [ref=f90e9]: Sponsored
+                  - heading [level=3] [ref=f90e10]:
+                    - link "The hidden bottleneck killing AI performance" [ref=f90e11] [cursor=pointer]:
+                      - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjssnY9OOX82tQMlrv16tGQoo_Y7uoyXDa2H6ORpvHJdFwwrEh4bBxHhFK7Lcm8gz7eJPsAM0nm-vKGqSM5AIsiLmZf3dhdCe4J66VLdQ0wc3G-3ZdVPZHmH4ccR2U7Idgv3sjTaNI0IGS7SNGAFc6_Hd-MvpiSxjfwi6sjzO0N0bTYOlXj34PRRgzi9EdzIKc0qxhhnsDAWrsxIkImMFiGVHnUAytPQyjbw3Y3T9B39iIpPAasEqo5x4f0VPj8vLcQ_l8nCJ8gHViKOY0LfO5DAcJJ9z5uQiVxo2y1E_Vh1jRJuNUX6L9lmYoi3nMxi5-ezvJdFeqcQYGf7fPlAVLDuuYAnF5bPuWtvaTNSY6DBCl_EVzUQDWsr7L6K1Y9-xyVhBym8rFRuPnH05V_mtXt2wpfmgoHtwzVn7pTpXLBa0WWTBrxHO_p0YSA7R4yfCqnGdgSll4xcxcSkQ&sai=AMfl-YSQ4BoxgJfmkJ092Q-sPk_VYEHwVxwKhmRPHT-wYcaFshNwdHg8WNO73fKMLk1Em7Ja8syHnTxvZT7WE_8RIefUh7tCY87HxrdivLWP-Be_bRcv0wYCAwFIIvgkSYy8tdONyhcHTwdWaZCbGJZgiqhFCv0HUbOzlt5Jz89xj84aVGRDafDEkYel_67ojXts9K6rhf-SHSFWIfNdwQCHCfi3j9QMfvaLCriwMUOdx0YbHu0PyrcoMT4EPN3zPbcOlrsfmT8-5nl8xC8a2o03zDs3WoFMtwsqE_-qSg_mXx_UKDaQUFDuVophC-dM6Xs2Vlol9bW1JDd8AJzvMOLlk4Ogu-t2Wv4dj6RE3mjbAknumkoOhliIiFU9gBQ6kQOIAv7RLE9XLNkQ8UE-LehTJy2vo5ENp8L1HuvfC-gOcboyNx_C&sig=Cg0ArKJSzLNn5SWOMZKUEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://techcrunch.com/sponsor/f5/your-gpus-arent-the-problem-ais-real-bottleneck-is-data-delivery/
+                  - generic [ref=f90e12]: Sponsored by F5
+            - listitem [ref=f65e68]:
+              - generic [ref=f65e70]:
+                - figure [ref=f65e71]:
+                  - img "Image of a screengrab of Notion Mail that includes a view of its auto-labeled folder." [ref=f65e72]
+                - generic [ref=f65e73]:
+                  - generic [ref=f65e74]: In Brief
+                  - heading [level=3] [ref=f65e76]:
+                    - link "Notion Mail shuts down amid agent takeover" [ref=f65e81] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/25/notion-mail-shuts-down-amid-agent-takeover/
+                  - generic [ref=f65e82]:
+                    - list [ref=f65e83]:
+                      - listitem [ref=f65e84]:
+                        - link "Ivan Mehta" [ref=f65e85] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ivan-mehta/
+                    - time [ref=f65e86]: "- Jun 25, 2026"
+            - listitem [ref=f65e87]:
+              - generic [ref=f65e89]:
+                - figure [ref=f65e90]
+                - generic [ref=f65e91]:
+                  - link "Apps" [ref=f65e93] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/apps/
+                  - heading [level=3] [ref=f65e94]:
+                    - link "Figma adds code layers, support for animations, more AI features in new update" [ref=f65e95] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/24/figma-adds-code-layers-support-for-animations-more-ai-features-in-new-update/
+                  - generic [ref=f65e96]:
+                    - list [ref=f65e97]:
+                      - listitem [ref=f65e98]:
+                        - link "Ivan Mehta" [ref=f65e99] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ivan-mehta/
+                    - time [ref=f65e100]: "- Jun 24, 2026"
+            - listitem [ref=f65e101]:
+              - generic [ref=f65e103]:
+                - figure [ref=f65e104]:
+                  - img "Fika Jobs team" [ref=f65e105]
+                - generic [ref=f65e106]:
+                  - link "Startups" [ref=f65e108] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/startups/
+                  - heading [level=3] [ref=f65e109]:
+                    - link "Fika Jobs raises $4M to build a video-first hiring platform where AI agents interview candidates" [ref=f65e110] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates/
+                  - generic [ref=f65e111]:
+                    - list [ref=f65e112]:
+                      - listitem [ref=f65e113]:
+                        - link "Lauren Forristal" [ref=f65e114] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/lauren-forristal/
+                    - time [ref=f65e115]: "- Jun 23, 2026"
+            - listitem [ref=f65e116]:
+              - generic [ref=f65e118]:
+                - figure [ref=f65e119]:
+                  - img "Tiffany Gluck, Partner at NEA" [ref=f65e120]
+                - generic [ref=f65e121]:
+                  - link "Venture" [ref=f65e123] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/venture/
+                  - heading [level=3] [ref=f65e124]:
+                    - link "NEA’s Tiffany Luck says enterprises are still figuring out their AI ROI" [ref=f65e128] [cursor=pointer]:
+                      - /url: https://techcrunch.com/video/neas-tiffany-luck-says-enterprises-are-still-figuring-out-their-ai-roi/
+                  - generic [ref=f65e129]:
+                    - list [ref=f65e130]:
+                      - listitem [ref=f65e131]:
+                        - link "Theresa Loconsolo" [ref=f65e132] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/theresa-loconsolo/
+                    - time [ref=f65e133]: "- Jun 17, 2026"
+                    - generic [ref=f65e134]: "- 33 min"
+            - listitem [ref=f65e135]:
+              - generic [ref=f65e137]:
+                - figure [ref=f65e138]
+                - generic [ref=f65e139]:
+                  - link "AI" [ref=f65e141] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e142]:
+                    - link "Malaysia’s AI agent-powered messaging app Respond.io raises $62.5M, eyes acquisitions" [ref=f65e143] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/15/malaysias-respond-io-raises-62-5m-eyes-acquisitions-in-north-america-and-europe/
+                  - generic [ref=f65e144]:
+                    - list [ref=f65e145]:
+                      - listitem [ref=f65e146]:
+                        - link "Kate Park" [ref=f65e147] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/kate-park/
+                    - time [ref=f65e148]: "- Jun 15, 2026"
+            - listitem [ref=f65e149]:
+              - generic [ref=f65e151]:
+                - figure [ref=f65e152]:
+                  - img "Close-up view of the logo at the entrance to the Salesforce office located at 111 West Illinois Street in Chicago, Illinois, January 2019." [ref=f65e153]
+                - generic [ref=f65e154]:
+                  - generic [ref=f65e155]: In Brief
+                  - heading [level=3] [ref=f65e157]:
+                    - link "Salesforce acquires AI customer service platform Fin for $3.6B" [ref=f65e162] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/15/salesforce-acquires-ai-customer-service-platform-fin-for-3-6b/
+                  - generic [ref=f65e163]:
+                    - list [ref=f65e164]:
+                      - listitem [ref=f65e165]:
+                        - link "Amanda Silberling" [ref=f65e166] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/amanda-silberling/
+                    - time [ref=f65e167]: "- Jun 15, 2026"
+            - listitem [ref=f65e168]:
+              - generic [ref=f65e170]:
+                - figure [ref=f65e171]:
+                  - img "NewCore co-founders" [ref=f65e172]
+                - generic [ref=f65e173]:
+                  - link "AI" [ref=f65e175] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e176]:
+                    - link "As AI agents become employees, NewCore emerges with $66M to give them identities" [ref=f65e177] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/15/ai-agents-are-becoming-employees-newcore-emerges-with-66m-to-give-them-identities/
+                  - generic [ref=f65e178]:
+                    - list [ref=f65e179]:
+                      - listitem [ref=f65e180]:
+                        - link "Jagmeet Singh" [ref=f65e181] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/jagmeet-singh/
+                    - time [ref=f65e182]: "- Jun 15, 2026"
+            - listitem [ref=f65e183]:
+              - generic [ref=f65e185]:
+                - figure [ref=f65e186]:
+                  - img "Coinbase's logo on a phone in front of crypto prices" [ref=f65e187]
+                - generic [ref=f65e188]:
+                  - link "Apps" [ref=f65e190] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/apps/
+                  - heading [level=3] [ref=f65e191]:
+                    - link "Coinbase’s new tool can help agents trade and pay for premium research" [ref=f65e192] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/11/coinbase-debuts-mcp-for-agent-trading/
+                  - generic [ref=f65e193]:
+                    - list [ref=f65e194]:
+                      - listitem [ref=f65e195]:
+                        - link "Ivan Mehta" [ref=f65e196] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ivan-mehta/
+                    - time [ref=f65e197]: "- Jun 11, 2026"
+            - listitem [ref=f65e198]:
+              - generic [ref=f65e200]:
+                - figure [ref=f65e201]:
+                  - img "Jedify founders" [ref=f65e202]
+                - generic [ref=f65e203]:
+                  - link "AI" [ref=f65e205] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e206]:
+                    - link "Jedify raises $24M to help companies arm AI agents with context on their business" [ref=f65e207] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/
+                  - generic [ref=f65e208]:
+                    - list [ref=f65e209]:
+                      - listitem [ref=f65e210]:
+                        - link "Ram Iyer" [ref=f65e211] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ram-iyer/
+                    - time [ref=f65e212]: "- Jun 10, 2026"
+            - listitem [ref=f65e213]:
+              - generic [ref=f65e215]:
+                - figure [ref=f65e216]:
+                  - img "Coralogix co-founders Yoni Farin and Ariel Assaraf" [ref=f65e217]
+                - generic [ref=f65e218]:
+                  - link "AI" [ref=f65e220] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e221]:
+                    - link "Coralogix raises $200M on bet that someone needs to watch the AI agents" [ref=f65e222] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/03/coralogix-raises-200m-in-race-to-build-the-monitoring-layer-for-ai-agents/
+                  - generic [ref=f65e223]:
+                    - list [ref=f65e224]:
+                      - listitem [ref=f65e225]:
+                        - link "Jagmeet Singh" [ref=f65e226] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/jagmeet-singh/
+                    - time [ref=f65e227]: "- Jun 3, 2026"
+            - listitem [ref=f65e228]:
+              - generic [ref=f65e230]:
+                - figure [ref=f65e231]:
+                  - img "A view of marionette puppet during Bob Baker Marionette Theater rehearsal of new show \"Choo Choo Revue\" at Bob Baker Marionette Theater" [ref=f65e232]
+                - generic [ref=f65e233]:
+                  - link "AI" [ref=f65e235] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e236]:
+                    - link "Microsoft offers devs a better way to control AI agent behavior" [ref=f65e237] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/06/02/microsoft-offers-devs-a-better-way-to-control-ai-agent-behavior/
+                  - generic [ref=f65e238]:
+                    - list [ref=f65e239]:
+                      - listitem [ref=f65e240]:
+                        - link "Ram Iyer" [ref=f65e241] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ram-iyer/
+                    - time [ref=f65e242]: "- Jun 2, 2026"
+            - listitem [ref=f65e243]:
+              - generic [ref=f65e245]:
+                - figure [ref=f65e246]
+                - generic [ref=f65e247]:
+                  - link "AI" [ref=f65e249] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e250]:
+                    - link "What happens when companies become too AI-pilled?" [ref=f65e254] [cursor=pointer]:
+                      - /url: https://techcrunch.com/video/what-happens-when-companies-become-too-ai-pilled/
+                  - generic [ref=f65e255]:
+                    - list [ref=f65e256]:
+                      - listitem [ref=f65e257]:
+                        - link "Theresa Loconsolo" [ref=f65e258] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/theresa-loconsolo/
+                    - time [ref=f65e259]: "- May 29, 2026"
+                    - generic [ref=f65e260]: "- 37 min"
+            - listitem [ref=f65e261]:
+              - generic [ref=f65e263]:
+                - figure [ref=f65e264]:
+                  - img "Cognition founder and CEO Scott Wu" [ref=f65e265]
+                - generic [ref=f65e266]:
+                  - link "Startups" [ref=f65e268] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/startups/
+                  - heading [level=3] [ref=f65e269]:
+                    - link "Cognition’s Scott Wu says AI coding agents shouldn’t replace humans" [ref=f65e270] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/29/cognitions-scott-wu-says-ai-coding-agents-shouldnt-replace-humans/
+                  - generic [ref=f65e271]:
+                    - list [ref=f65e272]:
+                      - listitem [ref=f65e273]:
+                        - link "Julie Bort" [ref=f65e274] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/julie-bort/
+                    - time [ref=f65e275]: "- May 29, 2026"
+            - listitem [ref=f65e276]:
+              - generic [ref=f65e279]:
+                - link "AI" [ref=f65e281] [cursor=pointer]:
+                  - /url: https://techcrunch.com/category/artificial-intelligence/
+                - heading [level=3] [ref=f65e282]:
+                  - link "Does your CEO have AI psychosis? Aaron Levie thinks most of them do." [ref=f65e287] [cursor=pointer]:
+                    - /url: https://techcrunch.com/podcast/does-your-ceo-have-ai-psychosis-aaron-levie-thinks-most-of-them-do/
+                - generic [ref=f65e288]:
+                  - list [ref=f65e289]:
+                    - listitem [ref=f65e290]:
+                      - link "Kirsten Korosec" [ref=f65e291] [cursor=pointer]:
+                        - /url: https://techcrunch.com/author/kirsten-korosec/
+                      - text: ","
+                    - listitem [ref=f65e292]:
+                      - link "Anthony Ha" [ref=f65e293] [cursor=pointer]:
+                        - /url: https://techcrunch.com/author/anthony-ha/
+                      - text: ","
+                    - listitem [ref=f65e294]:
+                      - link "Sean O'Kane" [ref=f65e295] [cursor=pointer]:
+                        - /url: https://techcrunch.com/author/sean-okane/
+                      - text: ","
+                    - listitem [ref=f65e296]:
+                      - link "Theresa Loconsolo" [ref=f65e297] [cursor=pointer]:
+                        - /url: https://techcrunch.com/author/theresa-loconsolo/
+                  - time [ref=f65e298]: "- May 29, 2026"
+            - listitem [ref=f65e299]:
+              - generic [ref=f65e301]:
+                - figure [ref=f65e302]:
+                  - img "A digitally generated image showing several AI chatbot assistants standing on a segmented or sliced floor surface, symbolizing the distributed and modular nature of artificial intelligence systems. This futuristic and conceptual design reflects the scalability, communication, and parallel functionality of AI-powered virtual assistants." [ref=f65e303]
+                - generic [ref=f65e304]:
+                  - link "AI" [ref=f65e306] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e307]:
+                    - link "The internet is being rebuilt for machines" [ref=f65e308] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/28/the-internet-is-being-rebuilt-for-machines/
+                  - generic [ref=f65e309]:
+                    - list [ref=f65e310]:
+                      - listitem [ref=f65e311]:
+                        - link "Rebecca Bellan" [ref=f65e312] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/rebecca-bellan/
+                    - time [ref=f65e313]: "- May 28, 2026"
+            - listitem [ref=f65e314]:
+              - generic [ref=f65e316]:
+                - figure [ref=f65e317]
+                - generic [ref=f65e318]:
+                  - link "Apps" [ref=f65e320] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/apps/
+                  - heading [level=3] [ref=f65e321]:
+                    - link "Sesame, the conversational AI startup from Oculus founders, launches its iOS app" [ref=f65e322] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/28/sesame-the-conversational-ai-startup-from-oculus-founders-launches-its-ios-app/
+                  - generic [ref=f65e323]:
+                    - list [ref=f65e324]:
+                      - listitem [ref=f65e325]:
+                        - link "Sarah Perez" [ref=f65e326] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/sarah-perez/
+                    - time [ref=f65e327]: "- May 28, 2026"
+            - listitem [ref=f65e328]:
+              - generic [ref=f65e330]:
+                - figure [ref=f65e331]
+                - generic [ref=f65e332]:
+                  - link "AI" [ref=f65e334] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e335]:
+                    - link "Your SEO strategy is optimized for a search engine that no longer exists." [ref=f65e340] [cursor=pointer]:
+                      - /url: https://techcrunch.com/podcast/your-seo-strategy-is-optimized-for-a-search-engine-that-no-longer-exists/
+                  - generic [ref=f65e341]:
+                    - list [ref=f65e342]:
+                      - listitem [ref=f65e343]:
+                        - link "Rebecca Bellan" [ref=f65e344] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/rebecca-bellan/
+                        - text: ","
+                      - listitem [ref=f65e345]:
+                        - link "Theresa Loconsolo" [ref=f65e346] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/theresa-loconsolo/
+                    - time [ref=f65e347]: "- May 27, 2026"
+            - listitem [ref=f65e348]:
+              - generic [ref=f65e350]:
+                - figure [ref=f65e351]
+                - generic [ref=f65e352]:
+                  - link "AI" [ref=f65e354] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e355]:
+                    - link "Robinhood now lets your AI agents trade stocks" [ref=f65e356] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/
+                  - generic [ref=f65e357]:
+                    - list [ref=f65e358]:
+                      - listitem [ref=f65e359]:
+                        - link "Ivan Mehta" [ref=f65e360] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ivan-mehta/
+                    - time [ref=f65e361]: "- May 27, 2026"
+            - listitem [ref=f65e362]:
+              - generic [ref=f65e364]:
+                - figure [ref=f65e365]:
+                  - img "A digitally generated image showing several AI chatbot assistants standing on a segmented or sliced floor surface, symbolizing the distributed and modular nature of artificial intelligence systems. This futuristic and conceptual design reflects the scalability, communication, and parallel functionality of AI-powered virtual assistants." [ref=f65e366]
+                - generic [ref=f65e367]:
+                  - link "AI" [ref=f65e369] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e370]:
+                    - link "Google is pitching an AI agent ecosystem to consumers who may not buy it" [ref=f65e371] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/21/google-is-pitching-an-ai-agent-ecosystem-to-consumers-who-may-not-buy-it/
+                  - generic [ref=f65e372]:
+                    - list [ref=f65e373]:
+                      - listitem [ref=f65e374]:
+                        - link "Sarah Perez" [ref=f65e375] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/sarah-perez/
+                    - time [ref=f65e376]: "- May 21, 2026"
+            - listitem [ref=f65e377]:
+              - generic [ref=f65e379]:
+                - figure [ref=f65e380]
+                - generic [ref=f65e381]:
+                  - link "Startups" [ref=f65e383] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/startups/
+                  - heading [level=3] [ref=f65e384]:
+                    - link "NanoClaw creator turns down $20M buyout offer, raises $12M seed instead" [ref=f65e385] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/20/nanoclaw-creator-turns-down-20m-buyout-offer-raises-12m-seed-instead/
+                  - generic [ref=f65e386]:
+                    - list [ref=f65e387]:
+                      - listitem [ref=f65e388]:
+                        - link "Julie Bort" [ref=f65e389] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/julie-bort/
+                    - time [ref=f65e390]: "- May 20, 2026"
+            - listitem [ref=f65e391]:
+              - generic [ref=f65e393]:
+                - figure [ref=f65e394]
+                - generic [ref=f65e395]:
+                  - link "AI" [ref=f65e397] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e398]:
+                    - link "How to use Google’s new AI agents to go beyond your standard searches" [ref=f65e399] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/19/how-to-use-googles-new-ai-agents-to-go-beyond-your-standard-searches/
+                  - generic [ref=f65e400]:
+                    - list [ref=f65e401]:
+                      - listitem [ref=f65e402]:
+                        - link "Lauren Forristal" [ref=f65e403] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/lauren-forristal/
+                    - time [ref=f65e404]: "- May 19, 2026"
+            - listitem [ref=f65e405]:
+              - generic [ref=f65e407]:
+                - figure [ref=f65e408]
+                - generic [ref=f65e409]:
+                  - link "AI" [ref=f65e411] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e412]:
+                    - link "Notion just turned its workspace into a hub for AI agents" [ref=f65e413] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/13/notion-just-turned-its-workspace-into-a-hub-for-ai-agents/
+                  - generic [ref=f65e414]:
+                    - list [ref=f65e415]:
+                      - listitem [ref=f65e416]:
+                        - link "Sarah Perez" [ref=f65e417] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/sarah-perez/
+                    - time [ref=f65e418]: "- May 13, 2026"
+            - listitem [ref=f65e419]:
+              - generic [ref=f65e421]:
+                - figure [ref=f65e422]:
+                  - img "Uli Barkai - Head of Growth (left) and Atai Barkai - CEO (right)" [ref=f65e423]
+                - generic [ref=f65e424]:
+                  - link "AI" [ref=f65e426] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e427]:
+                    - link "CopilotKit raises $27M to help devs deploy app-native AI agents" [ref=f65e428] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/05/copilotkit-raises-27m-to-help-devs-deploy-app-native-ai-agents/
+                  - generic [ref=f65e429]:
+                    - list [ref=f65e430]:
+                      - listitem [ref=f65e431]:
+                        - link "Ram Iyer" [ref=f65e432] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/ram-iyer/
+                    - time [ref=f65e433]: "- May 5, 2026"
+            - listitem [ref=f65e434]:
+              - generic [ref=f65e436]:
+                - figure [ref=f65e437]:
+                  - img "Co-CEO of Salesforce, Bret Taylor, speaks at the Vivatech show in Paris, France, June 15, 2022. (AP Photo/Thibault Camus)" [ref=f65e438]
+                - generic [ref=f65e439]:
+                  - link "Enterprise" [ref=f65e441] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/enterprise/
+                  - heading [level=3] [ref=f65e442]:
+                    - link "Sierra raises $950M as the race to own enterprise AI gets serious" [ref=f65e443] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/05/04/sierra-raises-950m-as-the-race-to-own-enterprise-ai-gets-serious/
+                  - generic [ref=f65e444]:
+                    - list [ref=f65e445]:
+                      - listitem [ref=f65e446]:
+                        - link "Connie Loizos" [ref=f65e447] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/connie-loizos/
+                    - time [ref=f65e448]: "- May 4, 2026"
+            - listitem [ref=f65e449]:
+              - generic [ref=f65e451]:
+                - figure [ref=f65e452]:
+                  - img "Stripe Link screen" [ref=f65e453]
+                - generic [ref=f65e454]:
+                  - link "Fintech" [ref=f65e456] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/fintech/
+                  - heading [level=3] [ref=f65e457]:
+                    - link "Stripe updates Link, a digital wallet that autonomous AI agents can use, too" [ref=f65e458] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/04/30/stripe-link-digital-wallet-ai-agents-shopping/
+                  - generic [ref=f65e459]:
+                    - list [ref=f65e460]:
+                      - listitem [ref=f65e461]:
+                        - link "Sarah Perez" [ref=f65e462] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/sarah-perez/
+                    - time [ref=f65e463]: "- Apr 30, 2026"
+            - listitem [ref=f65e464]:
+              - generic [ref=f65e466]:
+                - figure [ref=f65e467]:
+                  - img "Salesforce logo on Salesforce Tower in San Francisco" [ref=f65e468]
+                - generic [ref=f65e469]:
+                  - link "Enterprise" [ref=f65e471] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/enterprise/
+                  - heading [level=3] [ref=f65e472]:
+                    - link "Salesforce is crowdsourcing its AI roadmap — with customers" [ref=f65e473] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/04/30/salesforce-is-crowdsourcing-its-ai-roadmap-with-customers/
+                  - generic [ref=f65e474]:
+                    - list [ref=f65e475]:
+                      - listitem [ref=f65e476]:
+                        - link "Rebecca Szkutak" [ref=f65e477] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/rebecca-szkutak/
+                    - time [ref=f65e478]: "- Apr 30, 2026"
+            - listitem [ref=f65e479]:
+              - generic [ref=f65e481]:
+                - figure [ref=f65e482]:
+                  - img "The Google Cloud logo is illuminated on a large-scale Gobo-projection and back-lit OLED signage at the entrance of the Google Cloud Zone in Hall 2 during the Mobile World Congress in Barcelona, Spain." [ref=f65e483]
+                - generic [ref=f65e484]:
+                  - generic [ref=f65e485]: In Brief
+                  - heading [level=3] [ref=f65e487]:
+                    - link "Google makes an interesting choice with its new agent-building tool for enterprises" [ref=f65e492] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/04/22/google-makes-an-interesting-choice-with-its-new-agent-building-tool-for-enterprises/
+                  - generic [ref=f65e493]:
+                    - list [ref=f65e494]:
+                      - listitem [ref=f65e495]:
+                        - link "Julie Bort" [ref=f65e496] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/julie-bort/
+                    - time [ref=f65e497]: "- Apr 22, 2026"
+            - listitem [ref=f65e498]:
+              - generic [ref=f65e500]:
+                - figure [ref=f65e501]
+                - generic [ref=f65e502]:
+                  - link "AI" [ref=f65e504] [cursor=pointer]:
+                    - /url: https://techcrunch.com/category/artificial-intelligence/
+                  - heading [level=3] [ref=f65e505]:
+                    - link "AI research lab NeoCognition lands $40M seed to build agents that learn like humans" [ref=f65e506] [cursor=pointer]:
+                      - /url: https://techcrunch.com/2026/04/21/ai-research-lab-neocognition-lands-40m-seed-to-build-agents-that-learn-like-humans/
+                  - generic [ref=f65e507]:
+                    - list [ref=f65e508]:
+                      - listitem [ref=f65e509]:
+                        - link "Marina Temkin" [ref=f65e510] [cursor=pointer]:
+                          - /url: https://techcrunch.com/author/marina-temkin/
+                    - time [ref=f65e511]: "- Apr 21, 2026"
+          - navigation "Pagination" [ref=f65e512]:
+            - link "Next" [ref=f65e513] [cursor=pointer]:
+              - /url: https://techcrunch.com/tag/ai-agents/page/2/
+        - generic [ref=f65e519]:
+          - generic [ref=f65e520]: Advertisement
+          - generic [ref=f65e524]:
+            - img "Event Logo" [ref=f65e525]
+            - generic [ref=f65e526]:
+              - generic [ref=f65e527]: November 4
+              - generic [ref=f65e528]: Boston
+            - paragraph [ref=f65e529]:
+              - text: Last chance to save up to $190 on TechCrunch Founder Summit. Join 1,000+ founders and VCs at all stages for real-world scaling insights and connections that move the needle.
+              - strong [ref=f65e530]: Savings end June 26, 11:59 p.m. PT
+              - text: .
+            - link [ref=f65e533] [cursor=pointer]:
+              - /url: https://techcrunch.com/events/techcrunch-founder-summit-2026/?utm_source=tc&utm_medium=ad&utm_campaign=tcfoundersummit2026&utm_content=eb&promo=rightrail_eb&display=
+              - strong [ref=f65e534]: REGISTER NOW
+          - generic [ref=f65e537]:
+            - heading "Most Popular" [level=2] [ref=f65e539]
+            - list [ref=f65e544]:
+              - listitem [ref=f65e545]:
+                - generic [ref=f65e547]:
+                  - heading [level=3] [ref=f65e549]:
+                    - paragraph [ref=f65e550]:
+                      - link "Figma acquires team behind a vibe-coding app" [ref=f65e551] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/07/figma-acquires-team-behind-a-vibe-coding-app/
+                  - paragraph
+              - listitem [ref=f65e552]:
+                - generic [ref=f65e554]:
+                  - heading [level=3] [ref=f65e556]:
+                    - paragraph [ref=f65e557]:
+                      - link "If you use Google, you’re training its AI. Here’s how to opt out." [ref=f65e558] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/
+                  - paragraph
+              - listitem [ref=f65e559]:
+                - generic [ref=f65e561]:
+                  - heading [level=3] [ref=f65e563]:
+                    - paragraph [ref=f65e564]:
+                      - link "Reddit is using LLMs to solve a problem LLMs largely created" [ref=f65e565] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/06/reddit-is-using-llms-to-solve-a-problem-llms-largely-created/
+                  - paragraph
+              - listitem [ref=f65e566]:
+                - generic [ref=f65e568]:
+                  - heading [level=3] [ref=f65e570]:
+                    - paragraph [ref=f65e571]:
+                      - link "Amazon will stop accepting new customers for Mechanical Turk" [ref=f65e572] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/05/amazon-will-stop-accepting-new-customers-for-mechanical-turk/
+                  - paragraph
+              - listitem [ref=f65e573]:
+                - generic [ref=f65e575]:
+                  - heading [level=3] [ref=f65e577]:
+                    - paragraph [ref=f65e578]:
+                      - link "5 desk gadgets that can make your workday better" [ref=f65e579] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/05/5-desk-gadgets-that-can-make-your-workday-better/
+                  - paragraph
+              - listitem [ref=f65e580]:
+                - generic [ref=f65e582]:
+                  - heading [level=3] [ref=f65e584]:
+                    - paragraph [ref=f65e585]:
+                      - link "Almost 90 new unicorns have been minted so far this year — here they are" [ref=f65e586] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/05/almost-40-new-unicorns-have-been-minted-so-far-this-year-here-they-are/
+                  - paragraph
+              - listitem [ref=f65e587]:
+                - generic [ref=f65e589]:
+                  - heading [level=3] [ref=f65e591]:
+                    - paragraph [ref=f65e592]:
+                      - link "New Google commercial imagines a Declaration of Independence written with help from AI" [ref=f65e593] [cursor=pointer]:
+                        - /url: https://techcrunch.com/2026/07/04/new-google-commercial-imagines-a-declaration-of-independence-written-with-help-from-ai/
+                  - paragraph
+          - generic [ref=f65e594]: Advertisement
+    - contentinfo [ref=f65e597]:
+      - generic [ref=f65e598]:
+        - generic: Advertisement
+        - generic: Advertisement
+      - generic [ref=f65e599]:
+        - generic [ref=f65e600]:
+          - generic [ref=f65e601]:
+            - figure [ref=f65e602]:
+              - link [ref=f65e603] [cursor=pointer]:
+                - /url: https://techcrunch.com
+                - img "TechCrunch Logo" [ref=f65e604]
+            - list [ref=f65e605]:
+              - listitem [ref=f65e606]:
+                - link "X" [ref=f65e607] [cursor=pointer]:
+                  - /url: https://twitter.com/techcrunch
+              - listitem [ref=f65e611]:
+                - link "LinkedIn" [ref=f65e612] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/techcrunch
+              - listitem [ref=f65e616]:
+                - link "Facebook" [ref=f65e617] [cursor=pointer]:
+                  - /url: https://www.facebook.com/techcrunch
+              - listitem [ref=f65e621]:
+                - link "Instagram" [ref=f65e622] [cursor=pointer]:
+                  - /url: https://instagram.com/techcrunch
+              - listitem [ref=f65e626]:
+                - link "youTube" [ref=f65e627] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/techcrunch
+              - listitem [ref=f65e631]:
+                - link "Mastodon" [ref=f65e632] [cursor=pointer]:
+                  - /url: https://mstdn.social/@TechCrunch
+              - listitem [ref=f65e636]:
+                - link "Threads" [ref=f65e637] [cursor=pointer]:
+                  - /url: https://www.threads.net/@techcrunch
+              - listitem [ref=f65e641]:
+                - link "Bluesky" [ref=f65e642] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/techcrunch.com
+          - generic [ref=f65e647]:
+            - 'navigation "Footer – About: Col1" [ref=f65e649]':
+              - list [ref=f65e650]:
+                - listitem [ref=f65e651]:
+                  - link "TechCrunch" [ref=f65e652] [cursor=pointer]:
+                    - /url: https://techcrunch.com/
+                - listitem [ref=f65e653]:
+                  - link "Staff" [ref=f65e654] [cursor=pointer]:
+                    - /url: https://techcrunch.com/about-techcrunch/
+                - listitem [ref=f65e655]:
+                  - link "Contact Us" [ref=f65e656] [cursor=pointer]:
+                    - /url: https://techcrunch.com/contact-us/
+                - listitem [ref=f65e657]:
+                  - link "Advertise" [ref=f65e658] [cursor=pointer]:
+                    - /url: https://techcrunch.com/advertise/
+                - listitem [ref=f65e659]:
+                  - link "Crunchboard Jobs" [ref=f65e660] [cursor=pointer]:
+                    - /url: https://www.crunchboard.com/
+                - listitem [ref=f65e661]:
+                  - link "Site Map" [ref=f65e662] [cursor=pointer]:
+                    - /url: https://techcrunch.com/site-map/
+            - 'navigation "Footer – Legal: Col2" [ref=f65e664]':
+              - list [ref=f65e665]:
+                - listitem [ref=f65e666]:
+                  - link "Terms of Service" [ref=f65e667] [cursor=pointer]:
+                    - /url: https://techcrunch.com/terms-of-service/
+                - listitem [ref=f65e668]:
+                  - link "Privacy Policy" [ref=f65e669] [cursor=pointer]:
+                    - /url: https://techcrunch.com/privacy-policy/
+                - listitem [ref=f65e670]:
+                  - link "RSS Terms of Use" [ref=f65e671] [cursor=pointer]:
+                    - /url: https://techcrunch.com/rss-terms-of-use/
+            - 'navigation "Footer – Trending Topics: Col3" [ref=f65e673]':
+              - list [ref=f65e674]:
+                - listitem [ref=f65e675]:
+                  - link "SpaceX IPO" [ref=f65e676] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2026/06/16/spacex-is-public-everything-you-need-to-know-post-ipo/
+                - listitem [ref=f65e677]:
+                  - link "Anthropic" [ref=f65e678] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2026/06/17/anthropic-becomes-first-ai-startup-to-join-the-frontier-carbon-removal-coalition/
+                - listitem [ref=f65e679]:
+                  - link "Cursor" [ref=f65e680] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/
+                - listitem [ref=f65e681]:
+                  - link "Snap" [ref=f65e682] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2026/06/17/after-unveiling-ridiculously-expensive-ar-glasses-snaps-stock-takes-a-dive/
+                - listitem [ref=f65e683]:
+                  - link "Fable 5" [ref=f65e684] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2026/06/15/the-us-governments-anthropic-models-ban-was-never-about-an-ai-jailbreak/
+                - listitem [ref=f65e685]:
+                  - link "Tech Layoffs" [ref=f65e686] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2025/02/28/tech-layoffs-2024-list/
+                - listitem [ref=f65e687]:
+                  - link "ChatGPT" [ref=f65e688] [cursor=pointer]:
+                    - /url: https://techcrunch.com/2025/01/28/chatgpt-everything-to-know-about-the-ai-chatbot/
+        - paragraph [ref=f65e689]: © 2026 TechCrunch Media LLC.
+  - generic [ref=f65e690]: Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.

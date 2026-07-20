@@ -1,0 +1,151 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link [ref=f5e5] [cursor=pointer]:
+        - /url: /
+        - img "Kiwify" [ref=f5e6]
+      - button [ref=f5e7]
+    - generic [ref=f5e10]:
+      - generic [ref=f5e11]:
+        - link [ref=f5e12] [cursor=pointer]:
+          - /url: /
+          - img "Kiwify" [ref=f5e13]
+        - button [ref=f5e14]
+      - navigation [ref=f5e17]:
+        - list [ref=f5e18]:
+          - listitem [ref=f5e19]:
+            - link "Taxas" [ref=f5e20] [cursor=pointer]:
+              - /url: /#taxas
+          - listitem [ref=f5e21]:
+            - link "FAQ" [ref=f5e22] [cursor=pointer]:
+              - /url: /#faq
+          - listitem [ref=f5e23]:
+            - link "Ajuda" [ref=f5e24] [cursor=pointer]:
+              - /url: https://ajuda.kiwify.com.br
+          - listitem [ref=f5e25]:
+            - link "Sobre nós" [ref=f5e26] [cursor=pointer]:
+              - /url: /sobre-nos
+          - listitem [ref=f5e27]:
+            - link "Curso Kiwify" [ref=f5e28] [cursor=pointer]:
+              - /url: https://youtu.be/UIpxc2nn8QA?feature=shared
+          - listitem [ref=f5e29]:
+            - link "Login" [ref=f5e30] [cursor=pointer]:
+              - /url: https://dashboard.kiwify.com/login?lang=pt
+          - listitem [ref=f5e31]:
+            - link "Cadastrar agora" [ref=f5e32] [cursor=pointer]:
+              - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+      - contentinfo [ref=f5e33]:
+        - separator [ref=f5e34]
+        - generic [ref=f5e37]:
+          - link "instagram.com" [ref=f5e38] [cursor=pointer]:
+            - /url: https://www.instagram.com/kiwify
+          - link "youtube.com" [ref=f5e41] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/KiwifyBrasil
+          - link "tiktok.com" [ref=f5e44] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@kiwify.oficial
+          - link "facebook.com" [ref=f5e47] [cursor=pointer]:
+            - /url: https://facebook.com/kiwify.br
+  - main [ref=f5e50]:
+    - generic [ref=f5e52]:
+      - heading "404" [level=1] [ref=f5e53]
+      - code [ref=f5e55]: /faq
+      - heading "Página não encontrada." [level=2] [ref=f5e56]
+      - paragraph [ref=f5e57]: A página que você está procurando não existe.
+      - link "Voltar para a página inicial" [ref=f5e58] [cursor=pointer]:
+        - /url: /
+  - contentinfo [ref=f5e59]:
+    - generic [ref=f5e60]:
+      - article [ref=f5e61]:
+        - paragraph [ref=f5e63]: © 2026 Todos os direitos reservados
+        - generic [ref=f5e64]:
+          - paragraph [ref=f5e65]: Kiwify Tecnologia e Serviços Ltda.
+          - paragraph [ref=f5e66]: "CNPJ: 36.149.947/0001-06"
+          - paragraph [ref=f5e67]: Avenida do Estado Dalmo Vieira, nº 4.295, Sala 03, Parte A, Centro, Balneário Camboriú/SC
+          - paragraph [ref=f5e68]: "CEP: 88330-659"
+        - generic [ref=f5e69]:
+          - paragraph [ref=f5e70]: "Contato:"
+          - paragraph [ref=f5e71]:
+            - text: "Se você comprou um produto:"
+            - link "compradores@kiwify.com.br" [ref=f5e72] [cursor=pointer]:
+              - /url: mailto:compradores@kiwify.com.br
+          - paragraph [ref=f5e73]:
+            - text: "Se você é infoprodutor:"
+            - link "infoprodutores@kiwify.com.br" [ref=f5e74] [cursor=pointer]:
+              - /url: mailto:infoprodutores@kiwify.com.br
+      - article [ref=f5e75]:
+        - generic [ref=f5e76]:
+          - heading "Plataforma" [level=3] [ref=f5e77]
+          - navigation [ref=f5e78]:
+            - list [ref=f5e79]:
+              - listitem [ref=f5e80]:
+                - link "Taxas" [ref=f5e81] [cursor=pointer]:
+                  - /url: /#taxas
+              - listitem [ref=f5e82]:
+                - link "FAQ" [ref=f5e83] [cursor=pointer]:
+                  - /url: /#faq
+              - listitem [ref=f5e84]:
+                - link "Ajuda" [ref=f5e85] [cursor=pointer]:
+                  - /url: https://ajuda.kiwify.com.br
+              - listitem [ref=f5e86]:
+                - link "Curso Kiwify" [ref=f5e87] [cursor=pointer]:
+                  - /url: https://curso.kiwify.com.br/curso-kiwify/
+              - listitem [ref=f5e88]:
+                - link "Página de Status" [ref=f5e89] [cursor=pointer]:
+                  - /url: https://status.kiwify.com.br
+              - listitem [ref=f5e90]:
+                - link "Comunicações Oficiais de Autoridades" [ref=f5e91] [cursor=pointer]:
+                  - /url: /comunicacoes-oficiais-de-autoridades
+        - generic [ref=f5e92]:
+          - heading "A Empresa" [level=3] [ref=f5e93]
+          - navigation [ref=f5e94]:
+            - list [ref=f5e95]:
+              - listitem [ref=f5e96]:
+                - link "Contato" [ref=f5e97] [cursor=pointer]:
+                  - /url: /contato
+              - listitem [ref=f5e98]:
+                - link "Sobre nós" [ref=f5e99] [cursor=pointer]:
+                  - /url: /sobre-nos
+              - listitem [ref=f5e100]:
+                - link "Denúncias de Produto Proibido e Plágio/Pirataria" [ref=f5e101] [cursor=pointer]:
+                  - /url: /denuncias
+              - listitem [ref=f5e102]:
+                - link "Transparência Salarial" [ref=f5e103] [cursor=pointer]:
+                  - /url: /relatorio-de-transparencia-e-igualdade-salarial-2026
+              - listitem [ref=f5e104]:
+                - link "Canal de Denúncias (Linha Ética)" [ref=f5e105] [cursor=pointer]:
+                  - /url: https://www.contatoseguro.com.br/kiwify
+              - listitem [ref=f5e106]:
+                - link "Ouvidoria" [ref=f5e107] [cursor=pointer]:
+                  - /url: https://www.contatoseguro.com.br/ouvidoriakiwify
+        - generic [ref=f5e108]:
+          - heading "Legal" [level=3] [ref=f5e109]
+          - navigation [ref=f5e110]:
+            - list [ref=f5e111]:
+              - listitem [ref=f5e112]:
+                - link "Termos de uso" [ref=f5e113] [cursor=pointer]:
+                  - /url: /termos-de-uso
+              - listitem [ref=f5e114]:
+                - link "Termos de uso Kiwipay" [ref=f5e115] [cursor=pointer]:
+                  - /url: /termos-de-uso-kiwipay
+              - listitem [ref=f5e116]:
+                - link "Termos de licença de software" [ref=f5e117] [cursor=pointer]:
+                  - /url: /licenca-de-uso-de-software
+              - listitem [ref=f5e118]:
+                - link "Política de conteúdo" [ref=f5e119] [cursor=pointer]:
+                  - /url: /politica-de-conteudo
+              - listitem [ref=f5e120]:
+                - link "Política de privacidade" [ref=f5e121] [cursor=pointer]:
+                  - /url: /politica-de-privacidade
+    - separator [ref=f5e122]
+    - generic [ref=f5e124]:
+      - generic [ref=f5e125]:
+        - link "instagram.com" [ref=f5e126] [cursor=pointer]:
+          - /url: https://www.instagram.com/kiwify
+        - link "youtube.com" [ref=f5e129] [cursor=pointer]:
+          - /url: https://www.youtube.com/c/KiwifyBrasil
+        - link "tiktok.com" [ref=f5e132] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@kiwify.oficial
+        - link "facebook.com" [ref=f5e135] [cursor=pointer]:
+          - /url: https://facebook.com/kiwify.br
+      - figure [ref=f5e138]:
+        - img "Kiwify" [ref=f5e139]

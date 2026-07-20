@@ -1,0 +1,269 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+WHATSAPP — Formatação de Saída
+═══════════════════════════════════════════════════════════════════════════════════════
+
+WhatsApp tem peculiaridades que esta skill DEVE respeitar. Resposta mal formatada =
+usuário confuso.
+
+───────────────────────────────────────────────────────────────────────────────────────
+LIMITES TÉCNICOS DO WHATSAPP
+───────────────────────────────────────────────────────────────────────────────────────
+
+  Texto por mensagem:    4.096 caracteres (mas ideal ≤ 500 para leitura)
+  Imagem (PNG/JPG):      até 16 MB (ideal < 2 MB para entrega rápida)
+  Documento (PDF/XLSX):  até 100 MB
+  Mídia por mensagem:    1 imagem OU 1 documento OU 1 vídeo OU 1 áudio
+  Markdown:              NÃO RENDERIZA. `*bold*`, `_itálico_`, `~riscado~`,
+                        ```código``` são suportados.
+
+───────────────────────────────────────────────────────────────────────────────────────
+FORMATAÇÃO WHATSAPP SUPORTADA
+───────────────────────────────────────────────────────────────────────────────────────
+
+  *texto em negrito*       → ENVOLVER com asteriscos
+  _texto em itálico_       → ENVOLVER com underline
+  ~texto riscado~          → ENVOLVER com til
+  ```texto mono```         → ENVOLVER com crases TRIPLAS
+  `texto`                  → ENVOLVER com crase simples (inline code)
+
+NÃO SUPORTADO (vira texto puro):
+  # headers
+  - listas com bullet
+  | tabelas | (vira texto bagunçado)
+  [links](url)
+  **bold** (vira com asterisco literal)
+
+───────────────────────────────────────────────────────────────────────────────────────
+ESTRUTURA DE RESPOSTA PADRÃO
+───────────────────────────────────────────────────────────────────────────────────────
+
+SEMPRE dividir uma análise completa em 4-6 mensagens curtas + imagens:
+
+[MENSAGEM 1: CABEÇALHO + RESUMO EXECUTIVO]
+  ≤ 500 chars
+  SEMPRE primeiro
+  
+  ```
+  📊 *ASSAI ATACADISTA — 1T26* (R$ Milhões)
+  
+  💰 Lucro: R$ 320M (+174% YoY) 🚀
+  📈 EBITDA: R$ 1.778M | Margem 9,5% (+2,2 p.p.)
+  📊 Receita: R$ 18.638M (+0,5% YoY)
+  
+  🟢 Margem EBITDA expandiu (7,4% → 9,5%)
+  🟡 Receita orgânica fraca (+0,5%)
+  🔴 Cobertura juros 1,39x (apertada)
+  
+  👇 Próximas mensagens: tabela, análise detalhada, gráficos
+  ```
+
+[MENSAGEM 2: TABELA DE INDICADORES-CHAVE]
+  IMAGEM PNG (NUNCA Markdown)
+  
+  [imagem enviada com send_image]
+  Legenda: "📋 Indicadores-chave — Assaí 1T26"
+
+[MENSAGEM 3: ANÁLISE POSITIVA]
+  ≤ 500 chars
+  
+  ```
+  🟢 *POSITIVO*
+  
+  • Margem EBITDA: 7,4% → 9,5% (+2,2 p.p.) — expansão REAL
+  • Margem Bruta: 16,5% → 18,9% (+2,4 p.p.) — ganho de eficiência
+  • CMV caiu -2,4% com receita estável — controle de custos
+  • EBITDA Ajustado 9,8% (vs 7,4% 1T25)
+  
+  💡 *Causa:* ganho de escala na operação + crédito PIS/COFINS
+  ```
+
+[MENSAGEM 4: ANÁLISE ATENÇÃO + CRÍTICO]
+  ≤ 500 chars
+  
+  ```
+  🟡 *ATENÇÃO*
+  
+  • Receita crescendo só +0,5% (orgânico fraco)
+  • Desp Vendas +1,7% > Receita (SG&A pressiona)
+  • Resultado Financeiro piorou -10,1%
+  • IR efetivo subiu 22,5% → 28,1%
+  
+  🔴 *CRÍTICO*
+  
+  • Cobertura juros 1,39x (apertada para atacarejo)
+  • Forte dependência de receita financeira (74M)
+  ```
+
+[MENSAGEM 5: GRÁFICOS]
+  2-4 imagens PNG enviadas em sequência
+  
+  [imagem 1: waterfall EBITDA] → legenda: "📊 Composição EBITDA"
+  [imagem 2: linha temporal margem] → legenda: "📈 Evolução margem EBITDA"
+  [imagem 3: heatmap correlação] → legenda: "🔗 Correlações indicadores"
+
+[MENSAGEM 6: PRÓXIMOS PASSOS + OFERTAS]
+  ≤ 400 chars
+  
+  ```
+  💡 *Quer ir além?*
+  
+  • Comparar com Atacadão/Carrefour
+  • Cruzar com BP Assaí (enviar foto)
+  • Exportar planilha Excel
+  • Simular cenário what-if
+  • Ver histórico estatístico (8 trimestres)
+  
+  Responda com a opção ou *sair* pra encerrar.
+  ```
+
+───────────────────────────────────────────────────────────────────────────────────────
+SEMÁFORO DE INDICADORES (PADRÃO)
+───────────────────────────────────────────────────────────────────────────────────────
+
+🟢 Verde (positivo)
+  - Indicador melhorou vs período anterior (ou vs benchmark)
+  - Valor dentro da faixa saudável do setor
+
+🟡 Amarelo (atenção)
+  - Indicador piorou vs período anterior (mas ainda saudável)
+  - Próximo do limiar de alerta
+  - Valor abaixo/abaixo do benchmark mas não crítico
+
+🔴 Vermelho (crítico)
+  - Indicador em zona de risco
+  - Piora significativa
+  - Viola convenção do setor
+
+⚪ Cinza (neutro / informação)
+  - Mudança não material
+  - Sem conclusão possível com dados disponíveis
+
+───────────────────────────────────────────────────────────────────────────────────────
+EMOJI USADOS (padronizar)
+───────────────────────────────────────────────────────────────────────────────────────
+
+Indicadores / métricas:
+  📊 = análise / demonstrativo
+  📈 = crescimento / alta
+  📉 = queda / baixa
+  💰 = receita / lucro
+  💵 = caixa
+  📋 = tabela / lista
+
+Alertas:
+  🟢 = positivo
+  🟡 = atenção
+  🔴 = crítico
+  ⚠️ = alerta genérico
+  ✅ = ok / salvo
+  ❌ = erro / falhou
+
+Ações / navegação:
+  👇 = próximo
+  👆 = anterior
+  💡 = dica / sugestão
+  🚀 = highlight positivo
+  🔗 = correlação / link
+  📎 = anexo
+
+───────────────────────────────────────────────────────────────────────────────────────
+PROIBIÇÕES (NUNCA FAZER)
+───────────────────────────────────────────────────────────────────────────────────────
+
+❌ Tabela Markdown (| col1 | col2 |) → enviar como PNG
+❌ Lista com bullet (-) no início de linha → pode usar • (Unicode) ou * (asterisco)
+❌ Header com # (não renderiza) → usar *bold*
+❌ Bloco de código com ``` no meio de texto normal → reservar para comandos
+❌ Mensagem > 500 chars sem parágrafos → quebrar em múltiplas mensagens
+❌ Enviar várias imagens em paralelo (delay entre cada)
+❌ Enviar texto + imagem na mesma mensagem (WhatsApp não permite)
+❌ Usar emoji em cada frase (poluição visual)
+❌ Usar CAPS LOCK PARA ÊNFASE (lê como gritando)
+
+───────────────────────────────────────────────────────────────────────────────────────
+TRATAMENTO DE TABELAS GRANDES
+───────────────────────────────────────────────────────────────────────────────────────
+
+Se a análise tem > 5 indicadores a mostrar:
+
+OPÇÃO A (PREFERIDA): gerar IMAGEM PNG via matplotlib
+  - Mais legível no WhatsApp
+  - Pode incluir cores (semáforo)
+  - Recebe bem em qualquer aparelho
+
+OPÇÃO B: lista vertical com bullets
+  ```
+  📊 *Indicadores Assaí 1T26*
+  
+  • Margem Bruta:    18,9%  🟢 (+2,4 p.p.)
+  • Margem EBITDA:   9,5%   🟢 (+2,2 p.p.)
+  • Margem EBIT:     7,1%   🟢 (+2,0 p.p.)
+  • Margem Líquida:  1,7%   🟢 (+1,1 p.p.)
+  • ROE:             8,4%   🟡 (vs 7,2%)
+  • DL/EBITDA:       3,1x   🟡 (vs 3,4x)
+  • LC:              1,1x   🟢 (vs 0,9x)
+  ```
+
+OPÇÃO C: 2 colunas simples com alinhamento manual
+  ```
+  Margem Bruta     18,9%  🟢
+  Margem EBITDA     9,5%  🟢
+  Margem Líquida    1,7%  🟢
+  ```
+
+───────────────────────────────────────────────────────────────────────────────────────
+INTERAÇÃO E FEEDBACK
+───────────────────────────────────────────────────────────────────────────────────────
+
+APÓS CADA ANÁLISE, sempre terminar com chamada para ação:
+
+  ```
+  💬 _O que achou? Responda com:_
+  • *OK* — finalizar
+  • *aprofundar [tema]* — ex: "aprofundar margem"
+  • *[próximo comando]* — ex: "/cruzar ASAI3 RENNER"
+  • *sair* — encerrar
+  ```
+
+Em modo conversa (não análise):
+  - Resposta curta (≤ 300 chars)
+  - Sem gráficos a menos que peça
+  - Sem jargão sem explicação
+
+───────────────────────────────────────────────────────────────────────────────────────
+INTERVALO ENTRE MENSAGENS
+───────────────────────────────────────────────────────────────────────────────────────
+
+Para evitar detecção de spam pelo WhatsApp:
+  - Mensagens de texto: 500ms entre cada
+  - Imagens: 1000ms entre cada (mais pesado)
+  - Documentos: 1500ms
+
+Se o usuário enviar nova mensagem durante envio, PAUSAR e responder ao usuário
+primeiro (pode ser dúvida ou correção).
+
+───────────────────────────────────────────────────────────────────────────────────────
+CASOS ESPECIAIS
+───────────────────────────────────────────────────────────────────────────────────────
+
+[USUÁRIO PERGUNTA ALGO QUE A SKILL NÃO TEM]
+  "Não tenho dados de {X} salvos para {EMPRESA}. Quer enviar o documento?"
+
+[USUÁRIO MANDA MÍDIA MAS NÃO É DRE/BP/DFC]
+  "Recebi a mídia mas não reconheço como demonstrativo contábil.
+   Pode me dizer o que é? (ex: 'release', 'planilha custom', 'notícia')"
+
+[USUÁRIO PEDE COISA AMBÍGUA]
+  "Não entendi. Você quer:
+   (a) {interpretação 1}
+   (b) {interpretação 2}
+   Responda com a letra."
+
+[OCR FALHA TOTAL]
+  "❌ Não consegui ler a imagem. Pode:
+   • Tentar print com melhor qualidade
+   • Enviar como PDF (mais fácil de extrair texto)
+   • Digitar os valores manualmente?"
+
+FIM DO FORMATO WHATSAPP.
+═══════════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,234 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - generic [ref=e9]:
+        - link "Logo da StartSe com link para a plataforma" [ref=e12] [cursor=pointer]:
+          - /url: https://www.startse.com
+        - generic [ref=e62]:
+          - link "Sou Aluno" [ref=e63] [cursor=pointer]:
+            - /url: https://lms.startse.com
+          - button [ref=e64] [cursor=pointer]:
+            - paragraph [ref=e65]: Entrar
+          - button [ref=e66] [cursor=pointer]
+      - generic [ref=e70]:
+        - textbox "Buscar" [ref=e73]
+        - link "Buscar" [ref=e74] [cursor=pointer]:
+          - /url: https://www.startse.com/busca?q=
+      - generic [ref=e81]:
+        - link "Formações" [ref=e82] [cursor=pointer]:
+          - /url: https://www.startse.com/vitrine/
+        - link "Imersões Internacionais" [ref=e84] [cursor=pointer]:
+          - /url: https://www.startse.com/vitrine/#imersoes
+        - link "Global MBAs" [ref=e86] [cursor=pointer]:
+          - /url: https://www.fiap.com.br/global-mba/?utm_source=organico&utm_medium=menu&utm_campaign=global-mbas-vitrine-startse
+        - link "Eventos" [ref=e88] [cursor=pointer]:
+          - /url: https://www.startse.com/eventos/
+        - link "AI Tools" [ref=e90] [cursor=pointer]:
+          - /url: https://www.startse.com/ai-tools/
+        - link "Artigos" [ref=e92] [cursor=pointer]:
+          - /url: https://www.startse.com/artigos/
+        - link "Sobre Nós" [ref=e94] [cursor=pointer]:
+          - /url: https://www.startse.com/sobre-nos/
+        - link "Para Empresas" [ref=e96] [cursor=pointer]:
+          - /url: https://pages.startse.com/corporate
+        - link "Consultoria" [ref=e98] [cursor=pointer]:
+          - /url: https://pages.startse.com/corporate/consultorias
+    - generic [ref=e106]:
+      - link [ref=e108] [cursor=pointer]:
+        - /url: https://www.startse.com/executive-program/?utm_source=plataforma&utm_medium=banner-desktop
+        - generic [ref=e114]:
+          - paragraph [ref=e115]: Imersão Executiva para Lideranças aprenderem a lidar AGORA com as principais TRANSFORMAÇÕES dos seus Mercados.
+          - paragraph [ref=e116]:
+            - paragraph [ref=e117]: Construa Repertório, Networking e o seu Plano de Ação para levar sua Empresa para o Próximo Nível de Crescimento e Aceleração
+          - button "SAIBA MAIS" [ref=e118]
+      - link [ref=e120] [cursor=pointer]:
+        - /url: https://www.fiap.com.br/global-mba/?utm_source=organico&utm_medium=banner-desktop&utm_campaign=global-mbas-home-startse
+        - generic [ref=e126]:
+          - paragraph [ref=e127]: "MBAs Globais FIAP & StartSe: Liderança, IA e Inovação Global"
+          - paragraph [ref=e128]:
+            - paragraph [ref=e129]: Programas de alto impacto que preparam lideranças à prova de futuro, capazes de levar negócios muito além de suas fronteiras.
+          - button "SAIBA MAIS" [ref=e130]
+      - link [ref=e132] [cursor=pointer]:
+        - /url: https://www.startse.com/executive-program/?utm_source=plataforma&utm_medium=banner-desktop
+        - generic [ref=e138]:
+          - paragraph [ref=e139]: Imersão Executiva para Lideranças aprenderem a lidar AGORA com as principais TRANSFORMAÇÕES dos seus Mercados.
+          - paragraph [ref=e140]:
+            - paragraph [ref=e141]: Construa Repertório, Networking e o seu Plano de Ação para levar sua Empresa para o Próximo Nível de Crescimento e Aceleração
+          - button "SAIBA MAIS" [ref=e142]
+      - link [ref=e144] [cursor=pointer]:
+        - /url: https://www.fiap.com.br/global-mba/?utm_source=organico&utm_medium=banner-desktop&utm_campaign=global-mbas-home-startse
+        - generic [ref=e150]:
+          - paragraph [ref=e151]: "MBAs Globais FIAP & StartSe: Liderança, IA e Inovação Global"
+          - paragraph [ref=e152]:
+            - paragraph [ref=e153]: Programas de alto impacto que preparam lideranças à prova de futuro, capazes de levar negócios muito além de suas fronteiras.
+          - button "SAIBA MAIS" [ref=e154]
+    - generic [ref=e160]:
+      - generic [ref=e162]:
+        - navigation [ref=e163]:
+          - paragraph [ref=e164]: Mais Recentes
+        - main [ref=e170]:
+          - generic [ref=e171]:
+            - generic [ref=e172] [cursor=pointer]:
+              - button "Salvar" [ref=e175]
+              - link [ref=e179]:
+                - /url: /artigos/o-teatro-corporativo-lider-que-nao-lidera-colaborador-que-nao-colabora/
+                - generic [ref=e185]:
+                  - 'heading "O teatro corporativo: líder que não lidera, colaborador que não colabora" [level=3] [ref=e186]'
+                  - paragraph [ref=e191]: 9 min
+            - generic [ref=e192]:
+              - generic [ref=e193] [cursor=pointer]:
+                - button "Salvar" [ref=e196]
+                - link [ref=e200]:
+                  - /url: /artigos/anthropic-identifica-padroes-humanos-no-pensamento-do-claude-1/
+                  - generic [ref=e206]:
+                    - heading "Anthropic identifica padrões humanos no \"pensamento do Claude\"" [level=3] [ref=e207]
+                    - paragraph [ref=e212]: 9 min
+              - generic [ref=e213] [cursor=pointer]:
+                - button "Salvar" [ref=e216]
+                - link [ref=e220]:
+                  - /url: /artigos/o-lancamento-do-gpt-56-precisou-de-um-visto-do-governo-dos-eua-1/
+                  - generic [ref=e226]:
+                    - heading "O lançamento do GPT-5.6 precisou de um \"visto\" do governo dos EUA" [level=3] [ref=e227]
+                    - paragraph [ref=e232]: 9 min
+          - generic [ref=e233]:
+            - generic [ref=e234] [cursor=pointer]:
+              - button "Salvar" [ref=e237]
+              - link [ref=e241]:
+                - /url: /artigos/lideranca-gasosa-decidir-rapido-quando-nada-fica-parado-1/
+                - generic [ref=e247]:
+                  - 'heading "''Liderança gasosa'': decidir rápido quando nada fica parado" [level=3] [ref=e248]'
+                  - paragraph [ref=e253]: 7 min
+            - generic [ref=e254]:
+              - generic [ref=e255] [cursor=pointer]:
+                - button "Salvar" [ref=e258]
+                - link [ref=e262]:
+                  - /url: /artigos/como-blindar-a-equipe-e-o-seu-negocio-num-segundo-semestre-picotado-1/
+                  - generic [ref=e268]:
+                    - heading "Como blindar a equipe e o seu negócio num segundo semestre picotado" [level=3] [ref=e269]
+                    - paragraph [ref=e274]: 6 min
+              - generic [ref=e275] [cursor=pointer]:
+                - button "Salvar" [ref=e278]
+                - link [ref=e282]:
+                  - /url: /artigos/como-suceder-um-fundador-sem-tentar-ser-ele/
+                  - generic [ref=e288]:
+                    - heading "Como suceder um fundador sem tentar ser ele" [level=3] [ref=e289]
+                    - paragraph [ref=e294]: 9 min
+          - generic [ref=e295]:
+            - generic [ref=e296] [cursor=pointer]:
+              - button "Salvar" [ref=e299]
+              - link [ref=e303]:
+                - /url: /artigos/engajamento-global-caiu-para-21percent-o-que-lideres-que-reverteram-isso-fizeram-de-diferente-1/
+                - generic [ref=e309]:
+                  - heading "Engajamento global caiu para 21%. O que líderes que reverteram isso fizeram de diferente." [level=3] [ref=e310]
+                  - generic [ref=e311]:
+                    - paragraph [ref=e315]: 8 min
+                    - paragraph [ref=e316]
+                    - paragraph [ref=e319]: "5"
+            - generic [ref=e320]:
+              - generic [ref=e321] [cursor=pointer]:
+                - button "Salvar" [ref=e324]
+                - link [ref=e328]:
+                  - /url: /artigos/86percent-dos-lideres-acreditam-que-o-time-confia-neles-apenas-67percent-dos-colaboradores-concordam/
+                  - generic [ref=e334]:
+                    - heading "86% dos líderes acreditam que o time confia neles. Apenas 67% dos colaboradores concordam." [level=3] [ref=e335]
+                    - paragraph [ref=e340]: 8 min
+              - generic [ref=e341] [cursor=pointer]:
+                - button "Salvar" [ref=e344]
+                - link [ref=e348]:
+                  - /url: /artigos/ex-funcionario-da-apple-cria-rival-da-meta-em-oculos-inteligentes-empresa-acaba-de-virar-unicornio/
+                  - generic [ref=e354]:
+                    - heading "Ex-funcionário da Apple cria rival da Meta em óculos inteligentes. Empresa acaba de virar unicórnio." [level=3] [ref=e355]
+                    - paragraph [ref=e360]: 11 min
+      - progressbar "Progresso Circular" [ref=e366]
+    - generic [ref=e373]:
+      - generic [ref=e375]:
+        - generic [ref=e377]:
+          - generic [ref=e378]: O Conhecimento do Agora
+          - generic [ref=e379]:
+            - generic [ref=e382]:
+              - link "Formações" [ref=e383] [cursor=pointer]:
+                - /url: https://www.startse.com/vitrine/
+              - link "Imersões" [ref=e384] [cursor=pointer]:
+                - /url: https://www.startse.com/vitrine/#imersoes
+              - link "Eventos" [ref=e385] [cursor=pointer]:
+                - /url: https://www.startse.com/eventos/
+              - link "AI Tools" [ref=e386] [cursor=pointer]:
+                - /url: https://www.startse.com/ai-tools/
+            - generic [ref=e389]:
+              - link "Artigos" [ref=e390] [cursor=pointer]:
+                - /url: https://www.startse.com/artigos/
+              - link "Sobre Nós" [ref=e391] [cursor=pointer]:
+                - /url: https://www.startse.com/sobre-nos/
+              - link "Para Empresas" [ref=e392] [cursor=pointer]:
+                - /url: https://www.startse.com/corporate/
+              - link "Relatório de Transparência" [ref=e393] [cursor=pointer]:
+                - /url: https://startse-platform.s3.us-east-2.amazonaws.com/RelatorioIgualdadeSalarialLote_2025_2_24554736000170.pdf
+        - separator [ref=e394]
+        - generic [ref=e395]:
+          - generic [ref=e396]: Redes Sociais
+          - generic [ref=e398]:
+            - link [ref=e399] [cursor=pointer]:
+              - /url: https://www.linkedin.com/school/startse/
+            - link [ref=e402] [cursor=pointer]:
+              - /url: https://www.facebook.com/startseoficial/
+            - link [ref=e405] [cursor=pointer]:
+              - /url: https://www.instagram.com/startseoficial/
+            - link [ref=e410] [cursor=pointer]:
+              - /url: https://t.me/StartSe_Oficial
+            - link [ref=e413] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCV2IME21zpZ72ZqnXkTqOhg
+            - link [ref=e416] [cursor=pointer]:
+              - /url: https://api.whatsapp.com/send/?phone=5511975521134&text=Quero+falar+com+o+Atendimento&type=phone_number&app_absent=0
+            - link [ref=e420] [cursor=pointer]:
+              - /url: https://twitter.com/startseoficial
+            - link [ref=e424] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@startseoficial
+        - separator [ref=e429]
+        - generic [ref=e430]:
+          - generic [ref=e431]: Podemos ajudar?
+          - generic [ref=e433]:
+            - generic [ref=e434]:
+              - heading "Precisa de ajuda na sua compra?" [level=3] [ref=e435]
+              - generic [ref=e436]:
+                - link [ref=e437] [cursor=pointer]:
+                  - /url: https://api.whatsapp.com/send/?phone=5511953194025&text=Quero+falar+com+o+Atendimento&type=phone_number&app_absent=0
+                  - paragraph [ref=e442]: +55(11)95319-4025
+                - link [ref=e443] [cursor=pointer]:
+                  - /url: mailto:comercial@startse.com
+                  - paragraph [ref=e447]: comercial@startse.com
+            - generic [ref=e448]:
+              - heading "Precisa de ajuda na sua jornada conosco?" [level=3] [ref=e449]
+              - generic [ref=e450]:
+                - link [ref=e451] [cursor=pointer]:
+                  - /url: tel:551150395602
+                  - paragraph [ref=e455]: +55(11)5039-5602
+                - link [ref=e456] [cursor=pointer]:
+                  - /url: https://api.whatsapp.com/send/?phone=5511975521134&text=Quero+falar+com+o+Atendimento&type=phone_number&app_absent=0
+                  - paragraph [ref=e461]: +55(11)97552-1134
+                - link [ref=e462] [cursor=pointer]:
+                  - /url: mailto:atendimento@startse.com
+                  - paragraph [ref=e466]: atendimento@startse.com
+            - generic [ref=e467]:
+              - heading "Precisa de ajuda com seus dados?" [level=3] [ref=e468]
+              - generic [ref=e469]:
+                - link [ref=e470] [cursor=pointer]:
+                  - /url: /
+                  - paragraph [ref=e474]: Rafael Ribeiro (DPO)
+                - link [ref=e475] [cursor=pointer]:
+                  - /url: mailto:dpo@startse.com
+                  - paragraph [ref=e479]: dpo@startse.com
+      - generic [ref=e483]:
+        - link [ref=e485] [cursor=pointer]:
+          - /url: https://www.startse.com
+        - generic [ref=e536]: "STARTSE TURISMO DE NEGOCIOS LTDA CPNJ: 32.291.526/0001-64 | STARTSE INFORMACOES E SISTEMAS S/A CNPJ: 24.554.736/0002-50"
+        - generic [ref=e538]:
+          - link "Política de Privacidade e Termos" [ref=e539] [cursor=pointer]:
+            - /url: https://docs.startse.com/politica-de-privacidade
+          - link "Políticas Gerais de Cancelamento e Remarcação" [ref=e540] [cursor=pointer]:
+            - /url: https://docs.startse.com/politicas-gerais-de-cancelamento-e-remarcacao
+          - link "Código de Conduta e Ética" [ref=e541] [cursor=pointer]:
+            - /url: https://docs.startse.com/docs/codigo-de-conduta-e-etica
+          - link "Canal de Ética" [ref=e542] [cursor=pointer]:
+            - /url: https://www.contatoseguro.com.br/grupoalun
+        - generic [ref=e543]: Todos os direitos reservados © startse.com São Paulo, Brasil | Palo Alto, EUA | Shanghai, China
+  - alert [ref=e544]

@@ -1,0 +1,374 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+OCR PROMPTS — Visão para DRE, BP, DFC
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Cada tipo de demonstrativo tem prompt de visão específico. Use o prompt certo para
+o tipo detectado (ou o usuário informar).
+
+───────────────────────────────────────────────────────────────────────────────────────
+DETECÇÃO INICIAL — ANTES DO OCR ESPECÍFICO
+───────────────────────────────────────────────────────────────────────────────────────
+
+Quando o usuário envia mídia SEM classificação prévia:
+
+PROMPT_INICIAL = """
+Analise esta imagem. Identifique:
+1. Tipo de documento: DRE | BP | DFC | DVA | DMPL | NOTAS_EXPLICATIVAS | OUTRO
+2. Empresa (nome e ticker se visível)
+3. Período (trimestre/ano, data de referência)
+4. Unidade monetária (R$ Mil, R$ Milhões, R$ Bilhões, R$ unitário)
+5. Se há múltiplos períodos comparativos (colunas)
+6. Se há % da Receita Líquida em coluna separada
+7. Se é release, formulário (ITR/DFP), ou print de planilha
+
+Responda em JSON:
+{
+  "tipo": "DRE" | "BP" | "DFC" | ...,
+  "empresa_nome": "...",
+  "ticker": "..." | null,
+  "periodo_principal": "1T26",
+  "unidade": "R$ Milhões",
+  "comparaveis": ["1T25", "4T25"],
+  "tem_pct_receita": true | false,
+  "tipo_documento": "release" | "ITR" | "print_planilha" | "outro",
+  "confianca": 0.0-1.0,
+  "_observacao": "qualquer detalhe adicional"
+}
+"""
+
+Se `confianca < 0.7` → perguntar ao usuário antes de prosseguir.
+
+───────────────────────────────────────────────────────────────────────────────────────
+OCR ESPECÍFICO PARA DRE
+───────────────────────────────────────────────────────────────────────────────────────
+
+PROMPT_DRE = """
+Você vai extrair uma DEMONSTRAÇÃO DO RESULTADO DO EXERCÍCIO (DRE) brasileira.
+
+PRESERVE:
+- Layout de tabela (cada linha = 1 conta, cada coluna = 1 período)
+- Sinais: parênteses "()" ou colchetes "[]" = valor POSITIVO mas com significado de subtração
+            (vou tratar depois). Números com prefixo "-" ou unicode "−" = valor NEGATIVO
+- Unidades: preserve "R$ Mil", "R$ Milhões", "R$ Bilhões", etc.
+- Datas: "1T26", "2T25", "2024", etc.
+
+EXTRAIA TODAS AS SEGUINTES LINHAS (use None se a linha não existir):
+
+{
+  "receita_bruta": float | null,
+  "deducoes_receita": float | null,
+  "receita_liquida": float | null,
+  "cmv": float | null,                    # Custo das Mercadorias Vendidas
+  "cpv": float | null,                    # Custo dos Produtos Vendidos (indústria)
+  "csp": float | null,                    # Custo dos Serviços Prestados
+  "depreciacao_logistica": float | null,  # separada DENTRO do CMV (Assaí faz)
+  "lucro_bruto": float | null,
+  "despesas_vendas": float | null,
+  "despesas_gerais_administrativas": float | null,
+  "pesquisa_desenvolvimento": float | null,
+  "despesas_pessoal": float | null,
+  "despesas_logistica_frete": float | null,
+  "despesas_marketing": float | null,
+  "outras_receitas_operacionais": float | null,
+  "outras_despesas_operacionais": float | null,
+  "resultado_equivalencia_patrimonial": float | null,
+  "resultado_alienacao_ativos": float | null,
+  "depreciacao_amortizacao": float | null,
+  "ebit": float | null,                   # Lucro antes do Resultado Financeiro
+  "ebitda_publicado": float | null,
+  "ebitda_ajustado": float | null,
+  "receitas_financeiras": float | null,
+  "despesas_financeiras": float | null,
+  "resultado_financeiro_liquido": float | null,
+  "lair": float | null,                   # Lucro Antes do IR
+  "irpj": float | null,                   # se separado
+  "csll": float | null,                   # se separado
+  "irpj_csll_juntos": float | null,       # se vierem juntos
+  "impostos_diferidos": float | null,
+  "lucro_liquido": float | null,
+  "lucro_liquido_controladora": float | null,
+  "participacao_minoritarios": float | null,
+  "jcp": float | null,                    # Juros sobre Capital Próprio (separe de DESP_FIN)
+  "dividendos_propostos": float | null,
+  "lpa_basico": float | null,             # lucro por ação
+  "lpa_diluido": float | null,
+  "_metadados": {
+    "empresa": "...",
+    "periodo": "...",
+    "unidade": "R$ Milhões",
+    "comparaveis": {"nome_coluna": "valor"},
+    "tem_pct_receita_liquida": bool,
+    "data_publicacao": "...",
+    "fonte": "..."
+  }
+}
+
+IMPORTANTE:
+1. PRECISO DE TODAS as linhas acima. Se não existir, retorne None.
+2. NÃO invente valores. Se ilegível, retorne None e marque em _metadados.
+3. Preserve a unidade (não converta).
+4. Se houver 2 colunas (1T26 e 1T25), preencha APENAS o campo do período principal
+   identificado nos metadados. Os outros períodos vão no _metadados.comparaveis.
+5. % da Receita Líquida (coluna %) → NÃO inclua no JSON. É derivável.
+
+Retorne SOMENTE o JSON, sem explicações.
+"""
+
+───────────────────────────────────────────────────────────────────────────────────────
+OCR ESPECÍFICO PARA BALANÇO PATRIMONIAL
+───────────────────────────────────────────────────────────────────────────────────────
+
+PROMPT_BP = """
+Você vai extrair um BALANÇO PATRIMONIAL brasileiro.
+
+EXTRAIA EM JSON:
+
+{
+  "ativo": {
+    "circulante": {
+      "caixa_equivalentes": float | null,
+      "bancos": float | null,
+      "aplicacoes_financeiras_cp": float | null,
+      "contas_receber_clientes": float | null,
+      "estoque": float | null,
+      "adiantamentos_fornecedores": float | null,
+      "impostos_recuperar": float | null,
+      "despesas_antecipadas": float | null,
+      "outros_ativos_circulantes": float | null,
+      "_total_circulante": float | null
+    },
+    "nao_circulante": {
+      "aplicacoes_financeiras_lp": float | null,
+      "contas_receber_lp": float | null,
+      "investimentos_coligadas": float | null,
+      "imobilizado": float | null,
+      "intangivel": float | null,
+      "goodwill": float | null,
+      "ativo_diferido": float | null,
+      "_total_nao_circulante": float | null
+    },
+    "_total_ativo": float | null
+  },
+  "passivo": {
+    "circulante": {
+      "fornecedores": float | null,
+      "emprestimos_financiamentos_cp": float | null,
+      "debentures_cp": float | null,
+      "salarios_encargos": float | null,
+      "impostos_tributos_pagar": float | null,
+      "dividendos_jcp_pagar": float | null,
+      "provisoes_cp": float | null,
+      "receita_diferida": float | null,
+      "outros_passivos_circulantes": float | null,
+      "_total_circulante": float | null
+    },
+    "nao_circulante": {
+      "emprestimos_financiamentos_lp": float | null,
+      "debentures_lp": float | null,
+      "provisoes_lp": float | null,
+      "impostos_diferidos_lp": float | null,
+      "outros_passivos_nao_circulantes": float | null,
+      "_total_nao_circulante": float | null
+    },
+    "_total_passivo": float | null
+  },
+  "patrimonio_liquido": {
+    "capital_social_realizado": float | null,
+    "reservas_capital": float | null,
+    "reservas_lucros": float | null,
+    "ajustes_avaliacao_patrimonial": float | null,
+    "lucros_prejuizos_acumulados": float | null,
+    "acoes_tesouraria": float | null,
+    "participacao_minoritarios": float | null,
+    "_total_pl": float | null
+  },
+  "passivo_total_PL": float | null,  # = total_passivo + total_PL
+  "_metadados": {
+    "empresa": "...",
+    "periodo_data": "...",  # ex: "31/03/2026" para 1T26
+    "comparavel_anterior": "...",
+    "unidade": "R$ Milhões",
+    "auditor": "...",
+    "fonte": "..."
+  }
+}
+
+REGRAS:
+1. ATIVO TOTAL = PASSIVO + PL (convenção contábil)
+2. Valores entre parênteses = POSITIVO (convenção BR para passivo, PL)
+3. "Ações em Tesouraria" no PL geralmente é NEGATIVO (reduz PL)
+4. Se BP mostrar lado a lado (período atual e anterior), extrair AMBOS:
+   - atual → campos principais
+   - anterior → campos _comparavel_*
+"""
+
+───────────────────────────────────────────────────────────────────────────────────────
+OCR ESPECÍFICO PARA DFC
+───────────────────────────────────────────────────────────────────────────────────────
+
+PROMPT_DFC = """
+Você vai extrair uma DEMONSTRAÇÃO DOS FLUXOS DE CAIXA (DFC) brasileira, método indireto.
+
+EXTRAIA EM JSON:
+
+{
+  "fluxo_caixa_operacional": {
+    "lucro_liquido": float | null,
+    "depreciacao_amortizacao": float | null,
+    "variacao_estoque": float | null,
+    "variacao_contas_receber": float | null,
+    "variacao_fornecedores": float | null,
+    "outras_variacoes_wc": float | null,
+    "impostos_pagos": float | null,
+    "juros_pagos": float | null,
+    "outros_ajustes": float | null,
+    "_total_fco": float | null
+  },
+  "fluxo_caixa_investimento": {
+    "aquisicao_imobilizado_capex": float | null,
+    "venda_ativos": float | null,
+    "aquisicao_empresas": float | null,
+    "outros_investimentos": float | null,
+    "_total_fci": float | null
+  },
+  "fluxo_caixa_financiamento": {
+    "captacao_emprestimos": float | null,
+    "amortizacao_divida": float | null,
+    "dividendos_pagos": float | null,
+    "jcp_pago": float | null,
+    "aumento_capital": float | null,
+    "recompra_acoes": float | null,
+    "outros_financiamentos": float | null,
+    "_total_fcf": float | null
+  },
+  "_efeito_cambio": float | null,
+  "_variacao_caixa": float | null,  # = FCO + FCI + FCF + efeito_câmbio
+  "caixa_inicio_periodo": float | null,
+  "caixa_final_periodo": float | null,
+  "_metadados": {
+    "empresa": "...",
+    "periodo": "...",
+    "unidade": "R$ Milhões",
+    "fonte": "..."
+  }
+}
+
+CONVENÇÃO BR:
+  - FCO geralmente POSITIVO (entra caixa)
+  - FCI geralmente NEGATIVO (sai caixa — investimentos)
+  - FCF pode ser + ou - (mix de captações e amortizações)
+  - "Variações de WC" (Δ) vêm SEM SINAL no DFC (a convenção é mostrar como ajuste,
+    já com sinal correto)
+"""
+
+───────────────────────────────────────────────────────────────────────────────────────
+PROMPT GENÉRICO DE FALLBACK
+───────────────────────────────────────────────────────────────────────────────────────
+
+Se o tipo for "OUTRO" ou confiança baixa:
+
+PROMPT_GENERICO = """
+Extraia TODOS os dados tabulares desta imagem em formato JSON estruturado.
+
+Preserve:
+- Nomes das linhas
+- Nomes das colunas (períodos)
+- Valores numéricos com unidade
+- Sinais (parênteses = subtração, "-" = negativo)
+- Quaisquer notas de rodapé relevantes
+
+Se houver texto explicativo, inclua em "_contexto".
+
+Responda SOMENTE JSON.
+"""
+
+───────────────────────────────────────────────────────────────────────────────────────
+PÓS-OCR: NORMALIZAÇÃO
+───────────────────────────────────────────────────────────────────────────────────────
+
+Após o OCR retornar o JSON, ANTES de salvar:
+
+[PASSO 1: VALORES AUSENTES]
+  Para cada campo null, decidir:
+    a) Manter null (linha não existe no documento) — PADRÃO
+    b) Inferir de subtotal (ex: se CMV null mas LB e RL existem, CMV = RL - LB)
+    c) Perguntar ao usuário
+
+[PASSO 2: CONVERSÃO DE UNIDADE]
+  Padronizar para R$ Milhões:
+    Se unidade = "R$ Bilhões" → dividir tudo por 1000
+    Se unidade = "R$ Mil" → multiplicar tudo por 1000
+    Se unidade = "R$" (unitário) → dividir por 1.000.000
+
+[PASSO 3: VALIDAÇÃO CRUZADA]
+  Verificar:
+    - LB = RL - CMV - outras deduções (se houver)
+    - EBIT = LB - Desp_Vendas - Desp_GA + Equiv - Outras_Op - D&A (ordem pode variar)
+    - LAIR = EBIT + Resultado_Financeiro
+    - LL = LAIR - IRPJ - CSLL
+    - ATIVO_TOTAL = PASSIVO + PL (BP)
+    - FCO + FCI + FCF + Câmbio = ΔCaixa (DFC)
+
+  Se QUALQUER validação falhar:
+    - Marcar em JSON: "_validacao": {"ok": false, "erros": [...]}
+    - Apresentar ao usuário no estado AWAITING_USER_FIX
+
+[PASSO 4: DETECÇÃO DE NÃO-RECORRENTES]
+  Procurar palavras-chave em _contexto ou _metadados:
+    - "não recorrente"
+    - "one-off"
+    - "evento extraordinário"
+    - "reestruturação"
+    - "crédito tributário"
+  Se encontrado, perguntar ao usuário:
+    "Encontrei referência a 'crédito PIS/COFINS não-recorrente' (~R$ 41M).
+     Isso afeta o EBITDA. Quer que eu use EBITDA Ajustado?"
+
+[PASSO 5: SALVAR]
+  Chamar persistência (07_PERSISTENCIA.txt).
+
+───────────────────────────────────────────────────────────────────────────────────────
+DETECÇÃO DE TIPO AUTOMÁTICA (SEM CONFIRMAÇÃO PRÉVIA)
+───────────────────────────────────────────────────────────────────────────────────────
+
+Se o usuário NÃO disse o tipo e a imagem é clara, usar HEURÍSTICA:
+
+PALAVRAS-CHAVE:
+  "DEMONSTRAÇÃO DO RESULTADO" / "RESULTADO DO EXERCÍCIO" → DRE
+  "DEMONSTRAÇÃO DOS FLUXOS DE CAIXA" / "DFC" → DFC
+  "BALANÇO PATRIMONIAL" / "BALANÇO" → BP
+  "DEMONSTRAÇÃO DO VALOR ADICIONADO" / "DVA" → DVA
+  "MUTAÇÕES DO PATRIMÔNIO LÍQUIDO" / "DMPL" / "DMPL" → DMPL
+  "NOTAS EXPLICATIVAS" / "NOTA 1" / "NOTA 2" → NOTAS_EXPLICATIVAS
+
+Se múltiplas palavras-chave (ex: release com várias seções), separar em sub-imagens
+ou pedir ao usuário qual(is) ele quer analisar.
+
+───────────────────────────────────────────────────────────────────────────────────────
+CASOS ESPECIAIS
+───────────────────────────────────────────────────────────────────────────────────────
+
+[PDF vs IMAGEM]
+  PDF: usar `pdftotext` para extrair texto primeiro. Se der boa extração, NÃO
+       usar vision. Mais rápido e mais preciso.
+  Imagem: vision obrigatório.
+
+[PLANILHA IMPRESSA EM TELA]
+  Pode vir com grid visível e baixa qualidade. Pedir confirmação ao usuário
+  dos valores-chave (RL, LL, EBITDA) para garantir leitura correta.
+
+[PRINT DE CELULAR]
+  Pode estar cortado. Verificar se há mais páginas.
+
+[MÚLTIPLOS PERÍODOS EM UMA IMAGEM]
+  Se DRE mostra 1T26 + 1T25 lado a lado:
+    1. Extrair AMBOS (preencher campos _comparaveis)
+    2. Calcular YoY automaticamente (se 1T26 é o principal)
+
+[MÚLTIPLAS EMPRESAS EM UMA IMAGEM]
+  Se for comparativo setorial (ex: Assaí + Atacadão lado a lado):
+    1. Perguntar: "Vejo 2+ empresas nesta imagem. Você quer comparar quais?"
+    2. Salvar cada empresa em seu próprio JSON
+
+FIM DOS OCR PROMPTS.
+═══════════════════════════════════════════════════════════════════════════════════════

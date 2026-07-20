@@ -1,0 +1,14 @@
+- generic [ref=f11e2]:
+  - separator [ref=f11e3]
+  - iframe [ref=f11e8]:
+    - generic [ref=f12e2]:
+      - generic [ref=f12e3]:
+        - checkbox "Não sou um robô" [ref=f12e7]
+        - generic [ref=f12e9]: Não sou um robô
+      - generic [ref=f12e12]: reCAPTCHA
+  - separator [ref=f11e9]
+  - generic [ref=f11e10]:
+    - text: Sobre esta página Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações.
+    - link "Por que isso aconteceu?" [ref=f11e11] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f11e12]: "Endereço IP: 2804:14d:b483:9db7:b57b:2129:b9f1:52caHora: 2026-07-10T10:06:54ZURL: https://www.google.com/search?q=monetization+strategies+AI+agents+personal+apis+SaaS+consulting+2024+2025&sei=PsRQaqbLBsjf1sQPsIXMsQk"

@@ -288,12 +288,12 @@ If building inside a real repo, use the repo's package manager and component arc
 
 ## Deck Rules
 
+### Deck Rules
 For slide decks, use a fixed-size canvas and scale it to fit the viewport.
 
 Default slide size: 1920×1080, 16:9.
 
 Requirements:
-
 - keyboard navigation
 - visible slide count
 - localStorage persistence for current slide
@@ -306,6 +306,95 @@ Do not hand-wave a deck as markdown bullets. Create a designed artifact if asked
 Use 1–2 background colors max unless the brand system requires more.
 
 Keep slides sparse. If a slide feels empty, solve it with layout, rhythm, scale, or imagery placeholders, not filler text.
+
+### Instagram Post Rules
+For single Instagram posts (1080×1080px), use a fixed-size canvas with the following characteristics:
+
+**Content Structure:**
+- Hero headline (title) at display size with aggressive negative letter-spacing
+- Key statistic or claim as a large number with contrast color
+- Comparison or "before/after" as visual contrast
+- Technical code snippet (JetBrains Mono) for credibility
+- Clear CTA with gradient button
+- Footer with hashtags
+
+**Typography Rules:**
+- Primary: Inter (weights 400-900) with Google Fonts CDN
+- Code: JetBrains Mono (weights 400-600)
+- Headlines: 900 weight, tight tracking (-4px to -8px)
+- Body: 400 weight, relaxed tracking
+- Never mix more than 2 font families
+
+**Color Rules:**
+- Dark mode base: #0a0a0f or #1a1a2e
+- Accent 1: Orange electric (#FF6B35) for CTAs and highlights
+- Accent 2: Cyan (#00D4FF) for data and technical elements
+- Text: White (#ffffff) or near-white (#f5f5f5)
+- Never use pure black on dark backgrounds
+- Maintain WCAG AA+ contrast for body text (≥18:1 ratio)
+
+**Layout Rules:**
+- Fixed 1080×1080px canvas
+- Generous vertical rhythm (60-80px between sections)
+- 8px base spacing unit
+- Cards with 1px border rgba(255,255,255,0.1), 24px radius
+- Background decorative elements with blur (500px+) for depth
+- Subtle grid pattern (60px) for technical feel
+
+**Pitfalls:**
+- Do NOT attempt to capture screenshots automatically via Chrome/Playwright — frequent failures with timeout, connection refused, file:// protocol
+- Do NOT use proprietary fonts without CDN substitutes
+- Do NOT include API keys, tokens, or credentials in visual content
+- Do NOT overload a single post with more than 4 distinct messages
+- Do NOT use generic SaaS layouts — design for Instagram's scroll-first aesthetic
+
+**Output Workflow:**
+1. Generate self-contained HTML with embedded CSS
+2. Save to user-specified path (e.g., `/home/fabiorjvr/Fabricio/<topic>_instagram.html`)
+3. Inform user the file is ready for manual screenshot
+4. User opens in browser and captures 1080×1080px screenshot
+5. User posts directly or uses Buffer/Later for scheduling
+
+**Example Template:**
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instagram Post</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a0f;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
+    }
+    .instagram-post {
+      width: 1080px;
+      height: 1080px;
+      background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0a0a0f 100%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 80px 100px;
+      color: white;
+    }
+    /* ... design system ... */
+  </style>
+</head>
+<body>
+  <div class="instagram-post">
+    <!-- ... content ... -->
+  </div>
+</body>
+</html>
+```
 
 ## Prototype Rules
 
@@ -581,7 +670,7 @@ You are running in CLI/API mode, not hosted Claude Design. Ignore references to 
 ```
 
 ## Pitfalls
-
+## Pitfalls
 - Do not paste hosted tool schemas into a skill. They cause fake tool calls.
 - Do not point the skill at a giant external prompt as required runtime context. That creates drift.
 - Do not strip the design doctrine while removing tool plumbing.
@@ -589,3 +678,44 @@ You are running in CLI/API mode, not hosted Claude Design. Ignore references to 
 - Do not under-ask for high-fidelity work with no brand context.
 - Do not produce generic SaaS layouts and call them designed.
 - Do not claim browser verification unless it actually happened.
+
+### Instagram Post Creation (Specific Workflow)
+
+When the user wants an Instagram post (especially for marketing/creator content), use this specialized workflow:
+
+**Format Requirements:**
+- Fixed size: 1080x1080px (square 1:1 for feed)
+- No responsive behavior needed — design for fixed viewport
+- Single static image (not carousel)
+
+**Design System for Instagram Posts:**
+- **Fonts:** Inter (headings) + JetBrains Mono (code/data) — clean, modern, professional
+- **Background:** Dark (#0a0a0f) with gradient or subtle grid
+- **Accent colors:** Electric orange (#FF6B35) + Cyan (#00D4FF) — high contrast, attention-grabbing
+- **Harmony:** 2-3 fonts max, generous whitespace, grid-based layout
+- **Typography hierarchy:**
+  - Title: 80-120px, weight 900, tight letter-spacing
+  - Stats: 48-72px, weight 800, large numbers
+  - Body: 16-20px, weight 400-600
+  - Code: 14-16px, monospace
+
+**Content Structure (for persuasive/marketing posts):**
+1. **Hook (top):** Polêmico/confrontational headline (e.g., "Seu Excel é um dinossauro")
+2. **Stats Grid:** 2-4 key metrics in card layout
+3. **Comparison:** Before/After (Excel vs Pandas, etc.)
+4. **Proof:** Code snippet or visual proof
+5. **CTA:** Clear call-to-action at bottom
+
+**Technical Implementation:**
+- Serve HTML via HTTP server for preview:
+  ```bash
+  python3 -m http.server 8080 --directory /path/to/output
+  ```
+- User takes screenshot and crops (no need for automated screenshot capture)
+- Use Playwright MCP for preview only if HTTP server is accessible
+- **Pitfall:** Playwright MCP blocks file:// protocol — must use HTTP server workaround
+
+**Integration with Marketing Skills:**
+- Load `influenciador-digital-brasil` for persuasive copy, hooks, and CTA best practices
+- Load `analista-financeiro-brasil` for technical depth and data credibility
+- Combine technical rigor with marketing triggers (curiosity, scarcity, FOMO, social proof)

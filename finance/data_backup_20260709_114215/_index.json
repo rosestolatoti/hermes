@@ -1,0 +1,26 @@
+{
+  "schema_version": "3.0",
+  "empresas": [
+    {
+      "ticker": "TESTE123",
+      "nome": "Novo Nome de Teste",
+      "setor": "Tecnologia",
+      "periodos_disponiveis": [
+        "1T26"
+      ],
+      "ultima_atualizacao": "2026-07-08T11:55:55.202537"
+    },
+    {
+      "ticker": "TEST3",
+      "nome": "Test Company S.A.",
+      "setor": "Varejo",
+      "periodos_disponiveis": [
+        "1T25",
+        "1T26"
+      ],
+      "ultima_atualizacao": "2026-07-08T16:44:56.750864"
+    }
+  ],
+  "total_empresas": 2,
+  "ultima_atualizacao": "2026-07-08T16:44:56.751504"
+}

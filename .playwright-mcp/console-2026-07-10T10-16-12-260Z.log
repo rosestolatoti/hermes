@@ -1,0 +1,24 @@
+[    2135ms] [WARNING] Hotjar not launching due to suspicious userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/145.0.0.0 Safari/537.36 @ https://static.hotjar.com/c/hotjar-2361001.js?sv=6:2
+[    2362ms] [WARNING] [GPT] PubAdsService.enableLazyLoad is deprecated, use googletag.setConfig({lazyLoad: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606300101/pubads_impl.js:18
+[    2365ms] [LOG] {area: Array(1)} @ :0
+[    2373ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606300101/pubads_impl.js:18
+[    2375ms] [LOG] div-gpt-ad-rectangle/main/home-1783678574472 @ :2
+[    2375ms] [LOG] div-gpt-ad-rectangle/main/home-1783678574884 @ :2
+[    2376ms] [LOG] div-gpt-ad-rectangle/main/home-1783678574131 @ :2
+[    2377ms] [LOG] div-gpt-ad-rectangle/main/home-1783678574835 @ :2
+[    2377ms] [LOG] div-gpt-ad-rectangle/main/home-1783678574022 @ :2
+[    4716ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://iframe.fresh8.co/:0
+[    4723ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    4751ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    4758ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    4780ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[    4931ms] [ERROR] Failed to load resource: the server responded with a status of 451 () @ https://id.rlcdn.com/709996.gif:0
+[    5247ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ chrome-error://chromewebdata/:0
+[    5254ms] [ERROR] Refused to display 'https://go.aff.esportesdasorte.bet.br/' in a frame because it set 'X-Frame-Options' to 'sameorigin'. @ chrome-error://chromewebdata/:0
+[    5823ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://usersync.gumgum.com/usersync?b=sus&i=%%esc%%%%uid%%%%escend%%alDGccCo8YUAAISjMTUAAAAA:0
+[    6393ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202606300101/pubads_impl.js:18
+[    5823ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://usersync.gumgum.com/usersync?b=sus&i=%%esc%%%%uid%%%%escend%%alDGccCo8YUAAISjMTUAAAAA:0
+[    8572ms] [WARNING] The resource https://iframe.fresh8.co/ was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://iframe.fresh8.co/689da979f7cf1836eac56cb1/adtag?ref=https%3A%2F%2Fcanaltech.com.br%2F&ord=1023218125&clickUrl=https://adclick.g.doubleclick.net/pcs/click%253Fxai%253DAKAOjsvyvFIcOHFi_1QtrLBd3dW8oWL2n54T3duzjti2T4HzgMjZTsqVPbiXBN6IgB091oTJQKvA8w6EIWmvtHoCRCsBzP7VyghfW7hrOzgaoEl8n7qCqtmRi19phkFnTKTWWN1JZB7zO6pH0gNmoei1swyhjayr2piXHC1yFJ3CrX4UwhJ73eumfjzHOhJTN_MLc9ADtot81glOwPzLD14Ad5LBut5HKGs00AmYXPX7wJpey2OsNz0iZ_xiJLTdcxWAiHzXeCSzTuIOeqHApcuoJBCLIkAb_vyIGyVrJ1THodPfQ_6UV2WYG9UC1wh-YE48CqKe8zNkqVB6Uog40NxV43iDO5SaF7XX10VykdKSbV651uaSqGIUKdPxLmPq5rqrHdkgRLSCmqsgPxT1vRu-RiNOoZKQ5oPWMLY6Dyh7Tq7TQg%2526sai%253DAMfl-YQg5GYx7bdyml5H0L-g8XJsAVf9lXYOtEq14L1hFkuC5bKroVIuktaG7EwEbF3jc9QZwa9sHJnYKhtr5hkUpdskNF9c6fUYMgE9Or9TBrX8Huvezuq3l4qKmCPwaX_y-EYJk6YFV754G56Zl-0ZwigUcGCVZ-0PS344gPTPYOajxiHI70Vk1XVs3RAn4hcxfayJelXuoHc77UqYpa6JUYhHYy81dGeUwfIkkZ7YrpB8zdGPdGs8BPbNl-jmmcjJcKYOb5bp2KWJ6mHlVwRVbi1OEJ_8b7S0mMOSJ6RF_ohXtTkRBYR6WyqtpuWh81KNAtYWmMLMz4OEvCPvL1_Zu5gekYYxRvQwSiTVWK9ygWeIiHKnTHRy7WD040JhVpz5zFtGQPURre4jNz9-9rM8rK3a%2526sig%253DCg0ArKJSzHdKumkFVD8dEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253D&:0

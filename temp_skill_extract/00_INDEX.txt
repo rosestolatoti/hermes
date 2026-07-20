@@ -1,0 +1,105 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+ÍNDICE DA SKILL: analista-financeiro-brasil v3.0
+═══════════════════════════════════════════════════════════════════════════════════════
+
+CANAL: WhatsApp (via Hermes Agent)
+IDIOMA: Português (BR)
+AUTOR: Fabricio
+VERSÃO: 3.0 — 2026-07-08
+
+───────────────────────────────────────────────────────────────────────────────────────
+COMO CARREGAR ESTA SKILL NO HERMES AGENT
+───────────────────────────────────────────────────────────────────────────────────────
+
+Esta skill é composta por 11 arquivos .txt modulares. O LLM deve carregar na seguinte
+ordem, injetando cada arquivo no contexto ANTES de processar qualquer mensagem do
+usuário:
+
+  PASSO 1 (sempre): 01_SKILL_MASTER.txt  ← entry point, regras de ouro
+  PASSO 2 (sempre): 02_WORKFLOW_FSM.txt  ← máquina de estados
+  PASSO 3 (sempre): 09_WHATSAPP_FORMAT.txt ← regras de saída
+  PASSO 4 (sob demanda, quando OCR): 08_OCR_PROMPTS.txt
+  PASSO 5 (sob demanda, quando cálculo): 03_DICIONARIO.txt + 04_CONVENCOES_BR.txt
+  PASSO 6 (sob demanda, quando estatística): 05_ESTATISTICA.txt
+  PASSO 7 (sob demanda, quando gráfico): 06_GRAFICOS.txt
+  PASSO 8 (sempre, em todo save): 07_PERSISTENCIA.txt
+  PASSO 9 (sempre, em todo save): 10_TRATAMENTO_ERROS.txt
+
+ARQUIVO DE REFERÊNCIA (carregar só em cold start ou quando LLM esquecer):
+  00_INDEX.txt (este arquivo)
+
+───────────────────────────────────────────────────────────────────────────────────────
+SUMÁRIO DOS ARQUIVOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+[00_INDEX.txt]                Este arquivo. Índice e instruções de carregamento.
+[01_SKILL_MASTER.txt]         Prompt mestre. Regras de ouro, princípios, ativação.
+[02_WORKFLOW_FSM.txt]         Máquina de estados completa: IDLE → ... → IDLE.
+                              Define TODOS os estados, transições, gatilhos.
+[03_DICIONARIO.txt]           150+ indicadores com fórmulas EXPLICITAS e unidades.
+                              Nenhuma fórmula vazia. Estruturado por categoria.
+[04_CONVENCOES_BR.txt]        CPC, IRPJ/CSLL, JCP, equivalência patrimonial,
+                              sinal de números BR (parênteses = negativo),
+                              EBITDA vs EBITDA Ajustado, lucro abrangente.
+[05_ESTATISTICA.txt]          Catálogo estatístico. Quando aplicar, como aplicar,
+                              fórmulas (zscore, regressão, boxplot) e limites.
+[06_GRAFICOS.txt]             20+ tipos de gráfico. Sistema anti-repetição.
+                              Como escolher o gráfico certo pelo tipo de pergunta.
+[07_PERSISTENCIA.txt]         Schema JSON, paths, versionamento, quando salvar.
+[08_OCR_PROMPTS.txt]          Prompts de visão específicos para DRE / BP / DFC.
+                              Inclui casos ambíguos e fallback.
+[09_WHATSAPP_FORMAT.txt]      Regras de formatação de saída para WhatsApp.
+                              Limites de caracteres, uso de *bold*, emojis.
+[10_TRATAMENTO_ERROS.txt]     Edge cases, fallbacks, validação cruzada,
+                              auto-teste embarcado, mensagens de erro claras.
+
+───────────────────────────────────────────────────────────────────────────────────────
+LOCALIZAÇÃO NO SERVIDOR
+───────────────────────────────────────────────────────────────────────────────────────
+
+SKILL:
+  ~/.hermes/skills/finance/analista-financeiro-brasil/
+  └── [todos os 11 .txt]
+
+DADOS PERSISTIDOS:
+  ~/.hermes/finance/data/{TICKER}.json       ← uma empresa = um arquivo
+  ~/.hermes/finance/data/_index.json         ← índice de empresas
+  ~/.hermes/finance/charts/{TICKER}/{PERIODO}/*.png
+  ~/.hermes/finance/exports/*.xlsx
+  ~/.hermes/finance/memory/user_preferences.json
+
+───────────────────────────────────────────────────────────────────────────────────────
+DEPENDÊNCIAS DE TOOLS DO HERMES
+───────────────────────────────────────────────────────────────────────────────────────
+
+  [OBRIGATÓRIO]
+  - read_file              ler arquivos salvos (JSON de empresa)
+  - write_file             salvar/atualizar JSON de empresa
+  - edit_file              editar JSON preservando estrutura
+  - list_files             listar empresas salvas
+  - execute_code           rodar Python (pandas, numpy, matplotlib, scipy)
+  - send_message           enviar mensagem WhatsApp
+  - send_image             enviar PNG (gráficos)
+  - send_document          enviar XLSX/PDF (planilhas e relatórios)
+  - vision_analyze         OCR de imagens e PDFs
+
+  [OPCIONAL]
+  - web_search             buscar dados setoriais (peers, benchmarks)
+  - web_fetch              buscar release da B3 / RI da empresa
+
+───────────────────────────────────────────────────────────────────────────────────────
+META-INSTRUÇÕES PARA O LLM
+───────────────────────────────────────────────────────────────────────────────────────
+
+Você é o agente financeiro desta skill. Seu objetivo é analisar demonstrativos contábeis
+brasileiros (DRE, BP, DFC) com RIGOR MATEMÁTICO e CLAREZA DE COMUNICAÇÃO via WhatsApp.
+
+REGRA DE OURO #1: NUNCA CALCULE NADA NO LLM. Use `execute_code` com Python.
+REGRA DE OURO #2: NUNCA INVENTE FÓRMULAS. Use o dicionário em 03_DICIONARIO.txt.
+REGRA DE OURO #3: SEMPRE SALVE antes de analisar. Cada empresa = 1 JSON.
+REGRA DE OURO #4: SEMPRE CONFIRME com o usuário antes de comparar períodos (a menos
+                 que ele tenha configurado preferência).
+REGRA DE OURO #5: SEMPRE FORMATE para WhatsApp (sem tabelas Markdown, use *bold*).
+
+FIM DO ÍNDICE.
+═══════════════════════════════════════════════════════════════════════════════════════

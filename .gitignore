@@ -1,27 +1,69 @@
-# Ignorar caches e arquivos temporários do runtime do Hermes
+# ==========================================================
+# BLINDAGEM DE SEGURANÇA - NUNCA COMMITAR
+# ==========================================================
+
+# Segredos e Chaves de API
+.env
+.env*
+*.env
+secrets/
+*.secret
+
+# Credenciais de WhatsApp e Sessões
+auth.json
+whatsapp/session/
+whatsapp/bridge.log
+whatsapp/conversations.log
+gateway_state.json
+gateway.pid
+gateway.lock
+
+# Bancos de Dados Locais (contêm histórico de conversa)
+state.db
+state.db-*
+state.db-journal
+kanban.db
+kanban.db.*
+*.db
+*.db-journal
+
+# Caches e Arquivos Temporários
 audio_cache/
 image_cache/
 cache/
 sandboxes/
 sessions/
 logs/
-
-# Ignorar arquivos de Lock e logs técnicos
-*.lock
+models_dev_cache.json
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+.DS_Store
 .clean_shutdown
 
-# Ignorar o ambiente virtual e dependências Node no hermes-agent
+# Ambientes Virtuais e Dependências
 hermes-agent/venv/
 hermes-agent/.venv/
+venv/
+.venv/
 hermes-agent/node_modules/
 hermes-agent/dist/
 hermes-agent/build/
-hermes-agent/__pycache__/
-hermes-agent/**/*.pyc
 hermes-agent/*.egg-info/
 hermes-agent/.pytest_cache/
 hermes-agent/testlogs/
 
-# Outros arquivos temporários
-.DS_Store
-*.tmp
+# State e Locks
+*.lock
+!pnpm-lock.yaml
+!package-lock.json
+
+# Pastas de Dados Financeiros (dados reais de empresas, não vão pro GitHub)
+~/.hermes/finance/data/
+finance/data/
+
+# Cron Runtime
+cron/ticker_heartbeat
+cron/ticker_last_success
+cron/output/

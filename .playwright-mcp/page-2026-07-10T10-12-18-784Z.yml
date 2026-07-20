@@ -1,0 +1,525 @@
+- generic [active] [ref=f62e1]:
+  - generic [ref=f62e4]:
+    - paragraph [ref=f62e6]: Este site utiliza cookies
+    - paragraph [ref=f62e8]:
+      - text: Utilizamos cookies para viabilizar o funcionamento deste site, disponibilizar funcionalidades, inclusive de segurança, e personalizar sua navegação e outras interações com a Hotmart. Em nosso
+      - link "Aviso de Cookies" [ref=f62e9] [cursor=pointer]:
+        - /url: https://www.hotmart.com/pt-br/legal/politica-de-cookies
+      - text: ", você encontra mais informações sobre o que são cookies, quais utilizamos na Plataforma Hotmart, para que servem e como gerenciá-los."
+    - button "OK" [ref=f62e11] [cursor=pointer]
+  - main [ref=f62e13]:
+    - generic [ref=f62e14]:
+      - generic [ref=f62e16]:
+        - button "Menu" [ref=f62e17] [cursor=pointer]
+        - link "Ir para Página Inicial" [ref=f62e21] [cursor=pointer]:
+          - /url: https://hotmart.com/pt-br/marketplace
+        - generic [ref=f62e32] [cursor=pointer]:
+          - textbox "Tente ”marketing” ou ”culinária”" [ref=f62e34]: inteligencia artificial
+          - button "Buscar" [ref=f62e35]
+      - generic [ref=f62e39]:
+        - navigation [ref=f62e41]:
+          - generic [ref=f62e42]:
+            - button "Voltar" [ref=f62e43]
+            - link "Home" [ref=f62e49] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace
+            - generic [ref=f62e55]: "Exibindo: inteligencia artificial"
+        - generic [ref=f62e59]:
+          - generic [ref=f62e61]:
+            - button "produtos" [ref=f62e62] [cursor=pointer]
+            - button "Criadores de Conteúdo" [ref=f62e63] [cursor=pointer]
+          - heading "Resultado parainteligencia artificial:" [level=1] [ref=f62e64]
+          - generic [ref=f62e65]:
+            - generic [ref=f62e68] [cursor=pointer]:
+              - generic [ref=f62e69]: "Ordenar por:"
+              - generic [ref=f62e70]: Mais relevantes
+            - button "Filtrar" [ref=f62e76] [cursor=pointer]
+          - generic [ref=f62e84]:
+            - link "Inteligencia Artificial y TICs Para la Innovación Educativa - Soluciones Educativas Training &amp; Consulting:" [ref=f62e86] [cursor=pointer]:
+              - /url: https://hotmart.com/es/marketplace/productos/inteligencia-artificial-aplicada-a-la-educacion/N90262089Y?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligencia Artificial y TICs Para la Innovación Educativa" [ref=f62e91]
+              - generic [ref=f62e93]:
+                - generic [ref=f62e94]:
+                  - generic [ref=f62e95]: Inteligencia Artificial y TICs Para la Innovación Educativa
+                  - generic [ref=f62e96]: Soluciones Educativas Training &amp; Consulting
+                  - generic [ref=f62e98]:
+                    - text: "4.9"
+                    - generic [ref=f62e101]: (258)
+                - img "Loading..." [ref=f62e104]
+            - 'link "Diário operacional com Inteligência Artificial - Roger: Psicólogo e Trader:" [ref=f62e106] [cursor=pointer]':
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/diario-operacional-e-emocional-para-traders/Q56997189M?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Diário operacional com Inteligência Artificial" [ref=f62e111]
+              - generic [ref=f62e113]:
+                - generic [ref=f62e114]:
+                  - generic [ref=f62e115]: Diário operacional com Inteligência Artificial
+                  - generic [ref=f62e116]: "Roger: Psicólogo e Trader"
+                  - generic [ref=f62e118]:
+                    - text: "5.0"
+                    - generic [ref=f62e121]: (6)
+                - img "Loading..." [ref=f62e124]
+            - link "I.A.S - Sua inteligência artificial de vendas - Carol Iasmim:" [ref=f62e126] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/i-a-s-o-futuro-da-venda-inteligente/N89424688C?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "I.A.S - Sua inteligência artificial de vendas" [ref=f62e131]
+              - generic [ref=f62e133]:
+                - generic [ref=f62e134]:
+                  - generic [ref=f62e135]: I.A.S - Sua inteligência artificial de vendas
+                  - generic [ref=f62e136]: Carol Iasmim
+                  - generic [ref=f62e138]:
+                    - text: "5.0"
+                    - generic [ref=f62e141]: (4)
+                - img "Loading..." [ref=f62e144]
+            - link "Formação em Inteligência Artificial Aplicada à Prática Docen... - Jennifer Demari:" [ref=f62e146] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/ia-para-professores-formacao-em-inteligencia-artificial-aplicada-a-pratica-docente/D105969983W?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Formação em Inteligência Artificial Aplicada à Prática Docente" [ref=f62e151]
+              - generic [ref=f62e153]:
+                - generic [ref=f62e154]:
+                  - generic [ref=f62e155]: Formação em Inteligência Artificial Aplicada à Prática Docen...
+                  - generic [ref=f62e156]: Jennifer Demari
+                  - generic [ref=f62e158]:
+                    - text: "5.0"
+                    - generic [ref=f62e161]: (6)
+                - img "Loading..." [ref=f62e164]
+            - link "Inteligência Artificial - Inteligência artificial:" [ref=f62e166] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-hdhk3/A102546465H?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial" [ref=f62e171]
+              - generic [ref=f62e173]:
+                - generic [ref=f62e174]:
+                  - generic [ref=f62e175]: Inteligência Artificial
+                  - generic [ref=f62e176]: Inteligência artificial
+                - img "Loading..." [ref=f62e179]
+            - link "Curso Online de Inovação em Medicina - Impressão 3D, Realida... - Bruno Borralho Gobbato:" [ref=f62e181] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-online-de-inovacao-em-medicina-impressao-3d-realidade-aumentada-e-inteligencia-artificial/F54591972L?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Curso Online de Inovação em Medicina - Impressão 3D, Realidade Aumentada e Inteligência Artificial" [ref=f62e186]
+              - generic [ref=f62e188]:
+                - generic [ref=f62e189]:
+                  - generic [ref=f62e190]: Curso Online de Inovação em Medicina - Impressão 3D, Realida...
+                  - generic [ref=f62e191]: Bruno Borralho Gobbato
+                  - generic [ref=f62e193]:
+                    - text: "5.0"
+                    - generic [ref=f62e196]: (6)
+                - img "Loading..." [ref=f62e199]
+            - link "Inteligencia Artificial en el Aula - Corporación Magisterio:" [ref=f62e201] [cursor=pointer]:
+              - /url: https://hotmart.com/es/marketplace/productos/inteligencia-artificial-en-el-aula/A88594519W?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligencia Artificial en el Aula" [ref=f62e206]
+              - generic [ref=f62e208]:
+                - generic [ref=f62e209]:
+                  - generic [ref=f62e210]: Inteligencia Artificial en el Aula
+                  - generic [ref=f62e211]: Corporación Magisterio
+                  - generic [ref=f62e213]:
+                    - text: "4.8"
+                    - generic [ref=f62e216]: (10)
+                - img "Loading..." [ref=f62e219]
+            - link "O MELHOR DE MIM – INTELIGÊNCIA EMOCIONAL PARA TODOS - MARIA RAFART:" [ref=f62e221] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/o-melhor-de-mim-inteligencia-emocional-para-todos/C37871557E?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "O MELHOR DE MIM – INTELIGÊNCIA EMOCIONAL PARA TODOS" [ref=f62e226]
+              - generic [ref=f62e228]:
+                - generic [ref=f62e229]:
+                  - generic [ref=f62e230]: O MELHOR DE MIM – INTELIGÊNCIA EMOCIONAL PARA TODOS
+                  - generic [ref=f62e231]: MARIA RAFART
+                  - generic [ref=f62e233]:
+                    - text: "4.9"
+                    - generic [ref=f62e236]: (188)
+                - img "Loading..." [ref=f62e239]
+            - link "chatgpt4.0 inteligência artificial - Chatgpt 4.0 inteligência artificial :" [ref=f62e241] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/ia-chatgpt-4-0/S85195347T?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "chatgpt4.0 inteligência artificial" [ref=f62e246]
+              - generic [ref=f62e248]:
+                - generic [ref=f62e249]:
+                  - generic [ref=f62e250]: chatgpt4.0 inteligência artificial
+                  - generic [ref=f62e251]: Chatgpt 4.0 inteligência artificial
+                  - generic [ref=f62e253]:
+                    - text: "3.0"
+                    - generic [ref=f62e256]: (2)
+                - img "Loading..." [ref=f62e259]
+            - link "Inteligência Artificial - Ao Seu Favor - Inteligencia Artificial:" [ref=f62e261] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-ao-seu-favor-e5cnz/D97849463H?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial - Ao Seu Favor" [ref=f62e266]
+              - generic [ref=f62e268]:
+                - generic [ref=f62e269]:
+                  - generic [ref=f62e270]: Inteligência Artificial - Ao Seu Favor
+                  - generic [ref=f62e271]: Inteligencia Artificial
+                - img "Loading..." [ref=f62e274]
+            - link "Inteligência Artificial Para Todos - Inteligência Artificial Fácil:" [ref=f62e276] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-para-todos-s5v65/W101163523Y?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial Para Todos" [ref=f62e281]
+              - generic [ref=f62e283]:
+                - generic [ref=f62e284]:
+                  - generic [ref=f62e285]: Inteligência Artificial Para Todos
+                  - generic [ref=f62e286]: Inteligência Artificial Fácil
+                - img "Loading..." [ref=f62e289]
+            - link "Dispara tus ventas con inteligencia Artificial - Jurgen Klaric:" [ref=f62e291] [cursor=pointer]:
+              - /url: https://hotmart.com/es/marketplace/productos/dispara-tus-ventas-con-inteligencia-artificial/Q80598755T?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Dispara tus ventas con inteligencia Artificial" [ref=f62e296]
+              - generic [ref=f62e298]:
+                - generic [ref=f62e299]:
+                  - generic [ref=f62e300]: Dispara tus ventas con inteligencia Artificial
+                  - generic [ref=f62e301]: Jurgen Klaric
+                  - generic [ref=f62e303]:
+                    - text: "4.4"
+                    - generic [ref=f62e306]: (17)
+                - img "Loading..." [ref=f62e309]
+            - link "ADVOCACIA COM INTELIGÊNCIA ARTIFICIAL - Advocacia e Inteligencia Artificial:" [ref=f62e311] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/advocacia-com-inteligencia-artificial/D85481097G?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "ADVOCACIA COM INTELIGÊNCIA ARTIFICIAL" [ref=f62e316]
+              - generic [ref=f62e318]:
+                - generic [ref=f62e319]:
+                  - generic [ref=f62e320]: ADVOCACIA COM INTELIGÊNCIA ARTIFICIAL
+                  - generic [ref=f62e321]: Advocacia e Inteligencia Artificial
+                - img "Loading..." [ref=f62e324]
+            - link "INTELIGENCIA ARTIFICIAL CON ENFOQUES PEDAGÓGICOS - LUIS ORTIZ:" [ref=f62e326] [cursor=pointer]:
+              - /url: https://hotmart.com/es/marketplace/productos/inteligencia-artificial-para-la-innovacion-educativa/N85432772U?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "INTELIGENCIA ARTIFICIAL CON ENFOQUES PEDAGÓGICOS" [ref=f62e331]
+              - generic [ref=f62e333]:
+                - generic [ref=f62e334]:
+                  - generic [ref=f62e335]: INTELIGENCIA ARTIFICIAL CON ENFOQUES PEDAGÓGICOS
+                  - generic [ref=f62e336]: LUIS ORTIZ
+                  - generic [ref=f62e338]:
+                    - text: "5.0"
+                    - generic [ref=f62e341]: (5)
+                - img "Loading..." [ref=f62e344]
+            - link "15 FORMAS DE UTILIZAR A INTELIGENCIA ARTIFICIAL - INTELIGÊNCIA ARTIFICIAL:" [ref=f62e346] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/15formasinteligenciaartificial/F86678994W?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "15 FORMAS DE UTILIZAR A INTELIGENCIA ARTIFICIAL" [ref=f62e351]
+              - generic [ref=f62e353]:
+                - generic [ref=f62e354]:
+                  - generic [ref=f62e355]: 15 FORMAS DE UTILIZAR A INTELIGENCIA ARTIFICIAL
+                  - generic [ref=f62e356]: INTELIGÊNCIA ARTIFICIAL
+                - img "Loading..." [ref=f62e359]
+            - link "Inteligência artificial tudo sobre inteligência artificial - Marcos Antônio De Jesus:" [ref=f62e361] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/inteligencia-artificial-tudo-sobre-inteligencia-artificial/I89074744A?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência artificial tudo sobre inteligência artificial" [ref=f62e366]
+              - generic [ref=f62e368]:
+                - generic [ref=f62e369]:
+                  - generic [ref=f62e370]: Inteligência artificial tudo sobre inteligência artificial
+                  - generic [ref=f62e371]: Marcos Antônio De Jesus
+                - img "Loading..." [ref=f62e374]
+            - link "Curso de Inteligência Artificial para Iniciantes - iSD Inteligência Artificial:" [ref=f62e376] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-de-inteligencia-artificial-para-iniciantes/I99590679X?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Curso de Inteligência Artificial para Iniciantes" [ref=f62e381]
+              - generic [ref=f62e383]:
+                - generic [ref=f62e384]:
+                  - generic [ref=f62e385]: Curso de Inteligência Artificial para Iniciantes
+                  - generic [ref=f62e386]: iSD Inteligência Artificial
+                - img "Loading..." [ref=f62e389]
+            - link "Inteligência Artificial Objetiva - Orientação a ROI - Inteligência Artificial Objetiva:" [ref=f62e391] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/inteligencia-artificial-objetiva-orientacao-a-roi/K96473539E?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial Objetiva - Orientação a ROI" [ref=f62e396]
+              - generic [ref=f62e398]:
+                - generic [ref=f62e399]:
+                  - generic [ref=f62e400]: Inteligência Artificial Objetiva - Orientação a ROI
+                  - generic [ref=f62e401]: Inteligência Artificial Objetiva
+                - img "Loading..." [ref=f62e404]
+            - link "Como Ganhar Dinheiro com Inteligência Artificial - Como Ganhar Dinheiro com Inteligência Artificial:" [ref=f62e406] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-como-ganhar-dinheiro-com-inteligencia-artificial-loxbr/Y101662395A?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Como Ganhar Dinheiro com Inteligência Artificial" [ref=f62e411]
+              - generic [ref=f62e413]:
+                - generic [ref=f62e414]:
+                  - generic [ref=f62e415]: Como Ganhar Dinheiro com Inteligência Artificial
+                  - generic [ref=f62e416]: Como Ganhar Dinheiro com Inteligência Artificial
+                - img "Loading..." [ref=f62e419]
+            - link "Inteligência Artificial na prática - do zero ao avançado - Inteligência Artificial na prática:" [ref=f62e421] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/inteligencia-artificial-na-pratica/P81666215N?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial na prática - do zero ao avançado" [ref=f62e426]
+              - generic [ref=f62e428]:
+                - generic [ref=f62e429]:
+                  - generic [ref=f62e430]: Inteligência Artificial na prática - do zero ao avançado
+                  - generic [ref=f62e431]: Inteligência Artificial na prática
+                - img "Loading..." [ref=f62e434]
+            - link "Inteligência artificial - Piston Andrade Ntawa:" [ref=f62e436] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-sje9j/S95748318X?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência artificial" [ref=f62e441]
+              - generic [ref=f62e443]:
+                - generic [ref=f62e444]:
+                  - generic [ref=f62e445]: Inteligência artificial
+                  - generic [ref=f62e446]: Piston Andrade Ntawa
+                - img "Loading..." [ref=f62e449]
+            - link "Inteligência Artificial - MultCursos:" [ref=f62e451] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/lucre-com-chatgpt/P98364690M?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência Artificial" [ref=f62e456]
+              - generic [ref=f62e458]:
+                - generic [ref=f62e459]:
+                  - generic [ref=f62e460]: Inteligência Artificial
+                  - generic [ref=f62e461]: MultCursos
+                - img "Loading..." [ref=f62e464]
+            - link "Inteligência artificial - Gustavo alamim Barbosa Barros:" [ref=f62e466] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-t9l3t/A88430536R?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência artificial" [ref=f62e471]
+              - generic [ref=f62e473]:
+                - generic [ref=f62e474]:
+                  - generic [ref=f62e475]: Inteligência artificial
+                  - generic [ref=f62e476]: Gustavo alamim Barbosa Barros
+                - img "Loading..." [ref=f62e479]
+            - link "Inteligência artificial - ZAZ EDUCAÇÃO PROFISSIONAL:" [ref=f62e481] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-inteligencia-artificial-25lqn/I94277779B?sck=HOTMART_SITE&search=244e4e38-9c37-49a8-9bee-5bd82d8721c4&hotfeature=33
+              - img "Inteligência artificial" [ref=f62e486]
+              - generic [ref=f62e488]:
+                - generic [ref=f62e489]:
+                  - generic [ref=f62e490]: Inteligência artificial
+                  - generic [ref=f62e491]: ZAZ EDUCAÇÃO PROFISSIONAL
+                - img "Loading..." [ref=f62e494]
+            - button "Mostrar mais produtos" [ref=f62e496] [cursor=pointer]
+      - generic [ref=f62e500]:
+        - heading "Todos os produtos" [level=3] [ref=f62e501]
+        - list [ref=f62e502]:
+          - listitem [ref=f62e503]:
+            - link "Animais e Pets" [ref=f62e504] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/animais-e-pets
+            - list [ref=f62e505]:
+              - listitem [ref=f62e506]:
+                - link "Pet" [ref=f62e507] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/animais-e-pets/pet
+          - listitem [ref=f62e508]:
+            - link "Autoconhecimento e espiritualidade" [ref=f62e509] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade
+            - list [ref=f62e510]:
+              - listitem [ref=f62e511]:
+                - link "Astrologia" [ref=f62e512] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/astrologia
+              - listitem [ref=f62e513]:
+                - link "Espiritualidade" [ref=f62e514] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/espiritualidade
+              - listitem [ref=f62e515]:
+                - link "Meditação" [ref=f62e516] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/meditacao
+              - listitem [ref=f62e517]:
+                - link "Teologia" [ref=f62e518] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/teologia
+          - listitem [ref=f62e519]:
+            - link "Carreira e desenvolvimento pessoal" [ref=f62e520] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal
+            - list [ref=f62e521]:
+              - listitem [ref=f62e522]:
+                - link "Carreira" [ref=f62e523] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/carreira
+              - listitem [ref=f62e524]:
+                - link "Coaching" [ref=f62e525] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/coaching
+              - listitem [ref=f62e526]:
+                - link "Desenvolvimento pessoal" [ref=f62e527] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/desenvolvimento-pessoal
+              - listitem [ref=f62e528]:
+                - link "Oratória" [ref=f62e529] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/oratoria
+          - listitem [ref=f62e530]:
+            - link "Culinária e gastronomia" [ref=f62e531] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia
+            - list [ref=f62e532]:
+              - listitem [ref=f62e533]:
+                - link "Confeitaria" [ref=f62e534] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/confeitaria
+              - listitem [ref=f62e535]:
+                - link "Drinks" [ref=f62e536] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/drinks
+              - listitem [ref=f62e537]:
+                - link "Gastronomia" [ref=f62e538] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/gastronomia
+              - listitem [ref=f62e539]:
+                - link "Receitas" [ref=f62e540] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/receitas
+          - listitem [ref=f62e541]:
+            - link "Design e fotografia" [ref=f62e542] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia
+            - list [ref=f62e543]:
+              - listitem [ref=f62e544]:
+                - link "Design" [ref=f62e545] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia/design
+              - listitem [ref=f62e546]:
+                - link "Fotografia" [ref=f62e547] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia/fotografia
+          - listitem [ref=f62e548]:
+            - link "Educação infantil e família" [ref=f62e549] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/educacao-infantil-e-familia
+            - list [ref=f62e550]:
+              - listitem [ref=f62e551]:
+                - link "Maternidade" [ref=f62e552] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/educacao-infantil-e-familia/maternidade
+          - listitem [ref=f62e553]:
+            - link "Engenharia e arquitetura" [ref=f62e554] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura
+            - list [ref=f62e555]:
+              - listitem [ref=f62e556]:
+                - link "Arquitetura" [ref=f62e557] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura/arquitetura
+              - listitem [ref=f62e558]:
+                - link "Segurança no trabalho" [ref=f62e559] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura/seguranca-do-trabalho
+          - listitem [ref=f62e560]:
+            - link "Ensino e estudo acadêmico" [ref=f62e561] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico
+            - list [ref=f62e562]:
+              - listitem [ref=f62e563]:
+                - link "Concurso" [ref=f62e564] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/concurso
+              - listitem [ref=f62e565]:
+                - link "Direito" [ref=f62e566] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/direito
+              - listitem [ref=f62e567]:
+                - link "Educação" [ref=f62e568] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/educacao
+              - listitem [ref=f62e569]:
+                - link "Enem" [ref=f62e570] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/enem
+              - listitem [ref=f62e571]:
+                - link "Idiomas" [ref=f62e572] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/idiomas
+              - listitem [ref=f62e573]:
+                - link "Libras" [ref=f62e574] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/libras
+              - listitem [ref=f62e575]:
+                - link "Literatura" [ref=f62e576] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/literatura
+              - listitem [ref=f62e577]:
+                - link "Política" [ref=f62e578] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/politica
+              - listitem [ref=f62e579]:
+                - link "Psicologia" [ref=f62e580] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/psicologia
+          - listitem [ref=f62e581]:
+            - link "Finanças e negócios" [ref=f62e582] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios
+            - list [ref=f62e583]:
+              - listitem [ref=f62e584]:
+                - link "Contabilidade" [ref=f62e585] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/contabilidade
+              - listitem [ref=f62e586]:
+                - link "Empreendedorismo" [ref=f62e587] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/empreendedorismo
+              - listitem [ref=f62e588]:
+                - link "Finanças" [ref=f62e589] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/financas
+              - listitem [ref=f62e590]:
+                - link "Investimentos" [ref=f62e591] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/investimentos
+          - listitem [ref=f62e592]:
+            - link "Hobbies e Lazer" [ref=f62e593] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/tempo-livre-e-lazer
+            - list [ref=f62e594]:
+              - listitem [ref=f62e595]:
+                - link "Turismo" [ref=f62e596] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tempo-livre-e-lazer/turismo
+          - listitem [ref=f62e597]:
+            - link "Manutenção de equipamentos" [ref=f62e598] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/manutencao-de-equipamentos
+            - list [ref=f62e599]:
+              - listitem [ref=f62e600]:
+                - link "Manutenção" [ref=f62e601] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/manutencao-de-equipamentos/manutencao
+          - listitem [ref=f62e602]:
+            - link "Marketing e vendas" [ref=f62e603] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/marketing-e-vendas
+            - list [ref=f62e604]:
+              - listitem [ref=f62e605]:
+                - link "Marketing digital" [ref=f62e606] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/marketing-e-vendas/marketing-digital
+          - listitem [ref=f62e607]:
+            - link "Moda e beleza" [ref=f62e608] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza
+            - list [ref=f62e609]:
+              - listitem [ref=f62e610]:
+                - link "Cabelo" [ref=f62e611] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/cabelo
+              - listitem [ref=f62e612]:
+                - link "Estética" [ref=f62e613] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/estetica
+              - listitem [ref=f62e614]:
+                - link "Manicure" [ref=f62e615] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/manicure
+              - listitem [ref=f62e616]:
+                - link "Maquiagem" [ref=f62e617] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/maquiagem
+              - listitem [ref=f62e618]:
+                - link "Moda" [ref=f62e619] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/moda
+          - listitem [ref=f62e620]:
+            - link "Música e artes" [ref=f62e621] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes
+            - list [ref=f62e622]:
+              - listitem [ref=f62e623]:
+                - link "Artesanato" [ref=f62e624] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/artesanato
+              - listitem [ref=f62e625]:
+                - link "Desenho" [ref=f62e626] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/desenho
+              - listitem [ref=f62e627]:
+                - link "Música" [ref=f62e628] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/musica
+          - listitem [ref=f62e629]:
+            - link "Plantas e ecologia" [ref=f62e630] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia
+            - list [ref=f62e631]:
+              - listitem [ref=f62e632]:
+                - link "Agricultura" [ref=f62e633] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia/agricultura
+              - listitem [ref=f62e634]:
+                - link "Plantas" [ref=f62e635] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia/plantas
+          - listitem [ref=f62e636]:
+            - link "Relacionamentos" [ref=f62e637] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/relacionamentos
+            - list [ref=f62e638]:
+              - listitem [ref=f62e639]:
+                - link "Relacionamento" [ref=f62e640] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/relacionamentos/relacionamento
+          - listitem [ref=f62e641]:
+            - link "Saúde e esporte" [ref=f62e642] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes
+            - list [ref=f62e643]:
+              - listitem [ref=f62e644]:
+                - link "Emagrecimento" [ref=f62e645] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/emagrecimento
+              - listitem [ref=f62e646]:
+                - link "Esporte" [ref=f62e647] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/esporte
+              - listitem [ref=f62e648]:
+                - link "Fisioterapia" [ref=f62e649] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/fisioterapia
+              - listitem [ref=f62e650]:
+                - link "Saúde" [ref=f62e651] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/saude
+          - listitem [ref=f62e652]:
+            - link "Tecnologia e desenvolvimento de software" [ref=f62e653] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software
+            - list [ref=f62e654]:
+              - listitem [ref=f62e655]:
+                - link "Excel" [ref=f62e656] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/excel
+              - listitem [ref=f62e657]:
+                - link "Programação" [ref=f62e658] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/programacao
+              - listitem [ref=f62e659]:
+                - link "Site" [ref=f62e660] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/site
+        - generic [ref=f62e662]:
+          - generic [ref=f62e663]:
+            - generic [ref=f62e664]:
+              - paragraph [ref=f62e665]: Feito com ❤
+              - generic [ref=f62e666]:
+                - generic [ref=f62e667]: em Belo Horizonte
+                - generic [ref=f62e668]: na Cidade do México
+                - generic [ref=f62e669]: em Bogotá
+                - generic [ref=f62e670]: em Amsterdam
+                - generic [ref=f62e671]: em Madrid
+            - generic [ref=f62e673]:
+              - button "Abrir redes sociais do Facebook" [ref=f62e675]
+              - button "Abrir redes sociais do Twitter" [ref=f62e679]
+              - button "Abrir redes sociais do Linkedin" [ref=f62e683]
+              - button "Abrir redes sociais do Youtube" [ref=f62e687]
+              - button "Abrir redes sociais do Instagram" [ref=f62e691]
+          - link "Conheça a Hotmart" [ref=f62e695] [cursor=pointer]:
+            - /url: https://hotmart.com/pt-br
+          - generic "language" [ref=f62e698]:
+            - button "Selecione o idioma da página" [ref=f62e699] [cursor=pointer]:
+              - generic [ref=f62e700]:
+                - paragraph [ref=f62e701]: Idioma
+                - generic [ref=f62e702]: Português
+        - generic [ref=f62e705]:
+          - generic [ref=f62e707]:
+            - link "Central de ajuda" [ref=f62e708] [cursor=pointer]:
+              - /url: https://help.hotmart.com/pt-br
+            - link "Termos" [ref=f62e709] [cursor=pointer]:
+              - /url: https://www.hotmart.com/pt-br/tos
+            - link "Privacidade" [ref=f62e710] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/pp/
+            - link "Cookies" [ref=f62e711] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/politica-de-cookies/
+          - note [ref=f62e713]: Hotmart — 2011-2026 © Todos os direitos reservados.
+  - alert [ref=f62e714]

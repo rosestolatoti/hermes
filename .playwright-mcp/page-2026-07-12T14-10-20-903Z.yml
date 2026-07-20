@@ -1,0 +1,158 @@
+- generic [active] [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - generic [ref=f9e4]:
+      - generic [ref=f9e5]:
+        - generic [ref=f9e6]:
+          - link "DuckDuckGo home" [ref=f9e7] [cursor=pointer]:
+            - /url: /
+            - button "‹ Todos os resultados" [ref=f9e8]
+            - generic [ref=f9e9]: DuckDuckGo
+          - generic [ref=f9e18]:
+            - combobox "Pesquisar em privado" [ref=f9e20]: python pandas vs excel performance benchmark millions rows time saved
+            - button "search" [ref=f9e22] [cursor=pointer]
+        - generic [ref=f9e25]:
+          - button "Abra o menu" [ref=f9e26] [cursor=pointer]
+          - link "Duck.ai" [ref=f9e32] [cursor=pointer]:
+            - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&ia=chat
+      - navigation [ref=f9e40]:
+        - list [ref=f9e41]:
+          - listitem [ref=f9e42]:
+            - link "Todos" [ref=f9e43] [cursor=pointer]:
+              - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&ia=web
+          - listitem [ref=f9e46]:
+            - link "Imagens" [ref=f9e47] [cursor=pointer]:
+              - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&ia=images&iax=images
+          - listitem [ref=f9e48]:
+            - link "Vídeos" [ref=f9e49] [cursor=pointer]:
+              - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&ia=videos&iax=videos
+          - listitem [ref=f9e50]:
+            - link "Notícias" [ref=f9e51] [cursor=pointer]:
+              - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&ia=news&iar=news
+          - listitem [ref=f9e52]:
+            - link "Mapas" [ref=f9e53] [cursor=pointer]:
+              - /url: /?q=python+pandas+vs+excel+performance+benchmark+millions+rows+time+saved&iaxm=maps
+        - list [ref=f9e54]:
+          - listitem
+          - listitem [ref=f9e55]:
+            - button "Definições de pesquisa ✀" [ref=f9e57] [cursor=pointer]:
+              - generic [ref=f9e60]: Definições de pesquisa
+              - generic [ref=f9e61]: ✀
+    - navigation [ref=f9e70]:
+      - generic [ref=f9e73] [cursor=pointer]:
+        - generic [ref=f9e74]: Protegido
+        - img [ref=f9e82]: ▼
+      - generic [ref=f9e86] [cursor=pointer]:
+        - generic [ref=f9e89]:
+          - switch "✓" [ref=f9e90]
+          - generic [ref=f9e92]: Brasil
+        - img [ref=f9e93]: ▼
+      - generic [ref=f9e97] [cursor=pointer]:
+        - generic [ref=f9e98]: Pesquisa segura
+        - img [ref=f9e99]: ▼
+      - generic [ref=f9e103] [cursor=pointer]:
+        - generic [ref=f9e104]: Data
+        - img [ref=f9e105]: ▼
+    - list [ref=f9e108]:
+      - button "Fechar menu" [ref=f9e109] [cursor=pointer]
+      - list [ref=f9e113]:
+        - listitem [ref=f9e114]: Busca
+        - listitem [ref=f9e115]:
+          - link "Página inicial" [ref=f9e116] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=f9e117]:
+          - link "Temas" [ref=f9e118] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=f9e119]:
+          - link "Configurações" [ref=f9e120] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=f9e121]:
+        - listitem [ref=f9e122]: Compartilhar comentários
+        - listitem [ref=f9e123]:
+          - generic [ref=f9e126]:
+            - button "Positive feedback" [ref=f9e127] [cursor=pointer]
+            - button "Negative feedback" [ref=f9e131] [cursor=pointer]
+      - list [ref=f9e135]:
+        - listitem [ref=f9e136]: Transferências
+        - listitem [ref=f9e137]:
+          - link "Navegador para iOS" [ref=f9e138] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=f9e139]:
+          - link "Navegador para Android" [ref=f9e140] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=f9e141]:
+          - link "Navegador para Mac" [ref=f9e142] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=f9e143]:
+          - link "Navegador para Windows" [ref=f9e144] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=f9e145]: Extensões para navegadores
+      - list [ref=f9e146]:
+        - listitem [ref=f9e147]: Mais da DuckDuckGo
+        - listitem
+        - listitem [ref=f9e148]:
+          - link "Duck.ai" [ref=f9e149] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=f9e150]:
+          - link "Proteção de e-mail" [ref=f9e151] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=f9e152]:
+          - link "Newsletter" [ref=f9e153] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=f9e154]:
+          - link "Blogue" [ref=f9e155] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f9e156]:
+          - link "Podcast" [ref=f9e157] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+        - listitem [ref=f9e158]:
+          - link "Colaborações" [ref=f9e159] [cursor=pointer]:
+            - /url: /collaborations
+      - list [ref=f9e160]:
+        - listitem [ref=f9e161]: Saiba mais
+        - listitem [ref=f9e162]:
+          - link "Novidades" [ref=f9e163] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=f9e164]:
+          - link "Comparar privacidade" [ref=f9e165] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=f9e166]:
+          - link "Acerca do nosso navegador" [ref=f9e167] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=f9e168]:
+          - link "Sobre o DuckDuckGo" [ref=f9e169] [cursor=pointer]:
+            - /url: /about
+      - list [ref=f9e170]:
+        - listitem [ref=f9e171]: Outros recursos
+        - listitem [ref=f9e172]:
+          - link "Ajuda" [ref=f9e173] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=f9e174]:
+          - link "Comunidade" [ref=f9e175] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=f9e176]:
+          - link "Carreiras" [ref=f9e177] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=f9e178]:
+          - link "Política de privacidade" [ref=f9e179] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=f9e180]:
+          - link "Termos de Serviço" [ref=f9e181] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=f9e182]:
+          - link "Pacote de imprensa" [ref=f9e183] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=f9e184]:
+          - link "Anunciar na Pesquisa" [ref=f9e185] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=f9e191]:
+    - generic [ref=f9e202]:
+      - heading "Apresentamos as colaborações DuckDuckGo" [level=3] [ref=f9e203]
+      - paragraph [ref=f9e204]: Produtos cuidadosamente elaborados para quem se preocupa mesmo com privacidade.
+    - link "Ver mais" [ref=f9e205] [cursor=pointer]:
+      - /url: https://duckduckgo.com/collaborations
+  - generic [ref=f9e208]:
+    - generic [ref=f9e209]: Infelizmente, os bots também usam o DuckDuckGo.
+    - generic [ref=f9e210]: Completa o seguinte desafio para confirmar que esta pesquisa foi feita por um ser humano.
+    - generic [ref=f9e211]: "Seleciona todos os quadrados que contêm um pato:"
+    - button "Enviar" [ref=f9e233] [cursor=pointer]
+  - button "Compartilhar comentários" [ref=f9e237] [cursor=pointer]

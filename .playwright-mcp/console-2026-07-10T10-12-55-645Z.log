@@ -1,0 +1,72 @@
+[      44ms] [TIMEEND] a: 0.0009765625 ms @ https://static.adsafeprotected.com/sca.17.6.4.js:31
+[     464ms] [WARNING] [GPT] Using deprecated googletag.encryptedSignalProviders. Please use googletag.secureSignalProviders instead.
+https://goo.gle/gpt-message#155 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js?cb=31099614:18
+[    1030ms] [ERROR] Failed to load resource: net::ERR_CERT_DATE_INVALID @ https://sg.semasio.net/sync/1/15927723?&gdpr=0&gdpr_consent=&sInitiator=external&sExtCookieId=0C4DC95F-DC82-48C7-8F2A-5FE3DF08E49A:0
+[    1631ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:blank:0
+[    2920ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sso.hotmart.com/signup?variant&embed&transparent&nofooter&nologo&locale=pt-br&element=floatingBanner&service=https%3A%2F%2Fapp.hotmart.com%2F%3FisEmbed%3Dtrue%26url%3Dsso.hotmart.com%2Fsignup%3Fembed%26transparent%26nofooter%26nologo%26locale%3Dpt-br%26element%3DfloatingBanner%26referrer%3Dhttps%3A%2F%2Fhotmart.com%2Fpt-br%2Fblog%2Fprodutos-digitais-mais-rentaveis%3F:0
+[    2957ms] [ERROR] dataGtmElement not found. Please inform dataGtmElement or use direct google tag manager @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    3132ms] [LOG] Device Fingerprint: 96842255573808 @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    3136ms] [ERROR] Error attaching device fingerprint to form: FingerprintError: Input field for device fingerprint not found
+    at new e (https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:133349)
+    at https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:288957
+    at https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:289101 @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    3586ms] [LOG] Tracking event api htm sent Response @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    7012ms] [ERROR] TypeError: Cannot convert undefined or null to object
+    at Object.keys (<anonymous>)
+    at f.setPostAvaliableLanguages (https://hotmart.com/static/app-hotmart-blog-headless/638a7d3.js:1:3473)
+    at Array.<anonymous> (https://hotmart.com/static/app-hotmart-blog-headless/638a7d3.js:1:915)
+    at j (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:194648)
+    at data.hook.init (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:195646)
+    at n (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:33383)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66587)
+    at f.__patch__ (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:67249)
+    at t._update (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:43329)
+    at f.r (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74695)
+    at t.get (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24598)
+    at new t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24511)
+    at t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74719)
+    at Lr.$mount (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74937)
+    at init (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:29416)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66587)
+    at f.__patch__ (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:67249)
+    at t._update (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:43329)
+    at f.r (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74695)
+    at t.get (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24598)
+    at new t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24511)
+    at t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74719)
+    at Lr.$mount (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74937)
+    at init (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:29416)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66587)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66814)
+    at f.__patch__ (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:67249)
+    at t._update (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:43329)
+    at f.r (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74695)
+    at t.get (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24598)
+    at new t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24511)
+    at t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74719)
+    at Lr.$mount (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74937)
+    at init (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:29416)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66587)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66814)
+    at f.__patch__ (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:67249)
+    at t._update (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:43329)
+    at f.r (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74695)
+    at t.get (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24598)
+    at new t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24511)
+    at t (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74719)
+    at Lr.$mount (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74937)
+    at init (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:29416)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66587)
+    at I (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:66814)
+    at Lr.__patch__ (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:67249)
+    at t._update (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:43329)
+    at Lr.r (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:74695)
+    at t.get (https://hotmart.com/static/app-hotmart-blog-headless/5a14af8.js:2:24598) @ :0
+[    7580ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sso.hotmart.com/signup?variant&embed&transparent&nofooter&nologo&locale=pt-br&element=floatingBanner&service=https%3A%2F%2Fapp.hotmart.com%2F%3FisEmbed%3Dtrue%26url%3Dsso.hotmart.com%2Fsignup%3Fembed%26transparent%26nofooter%26nologo%26locale%3Dpt-br%26element%3DfloatingBanner%26referrer%3Dhttps%3A%2F%2Fhotmart.com%2Fpt-br%2Fblog%2Fprodutos-digitais-mais-rentaveis%3F:0
+[    7586ms] [ERROR] dataGtmElement not found. Please inform dataGtmElement or use direct google tag manager @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    7903ms] [LOG] Tracking event api htm sent Response @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    7915ms] [LOG] Device Fingerprint: 96842255573808 @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0
+[    7920ms] [ERROR] Error attaching device fingerprint to form: FingerprintError: Input field for device fingerprint not found
+    at new e (https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:133349)
+    at https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:288957
+    at https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:1:289101 @ https://sso.hotmart.com/themes/hotmart/js/hotmart.bundle.min.js?v=0.7.2:0

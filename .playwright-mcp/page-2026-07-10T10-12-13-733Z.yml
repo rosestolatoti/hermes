@@ -1,0 +1,20 @@
+- generic [active] [ref=f52e1]:
+  - main [ref=f52e2]:
+    - generic [ref=f52e3]:
+      - generic [ref=f52e4]:
+        - img "Ícone de medium.com" [ref=f52e5]
+        - heading "medium.com" [level=1] [ref=f52e6]
+      - heading "Executando verificação de segurança" [level=2] [ref=f52e7]
+      - paragraph [ref=f52e8]: Este site utiliza um serviço de segurança para proteção contra bots maliciosos. Esta página é exibida enquanto o site verifica se você não é um bot.
+  - contentinfo [ref=f52e12]:
+    - generic [ref=f52e14]:
+      - generic [ref=f52e16]:
+        - text: "Ray ID:"
+        - code [ref=f52e17]: a18ec9e87c773421
+      - generic [ref=f52e18]:
+        - generic [ref=f52e19]:
+          - text: Desempenho e segurança da
+          - link "Cloudflare" [ref=f52e20] [cursor=pointer]:
+            - /url: https://www.cloudflare.com?utm_source=challenge&utm_campaign=m
+        - link "Privacidade" [ref=f52e22] [cursor=pointer]:
+          - /url: https://www.cloudflare.com/pt-br/privacypolicy/

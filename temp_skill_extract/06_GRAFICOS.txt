@@ -1,0 +1,300 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+GRÁFICOS — Catálogo Variado e Sistema Anti-Repetição
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Esta skill DEVE variar os tipos de gráfico entre análises para não ficar repetitivo.
+Existem 20+ tipos catalogados. Sistema escolhe automaticamente baseado em:
+  1. Tipo de pergunta
+  2. Tipo de dado
+  3. Quantidade de dados
+  4. Histórico de gráficos da empresa (não repetir)
+
+───────────────────────────────────────────────────────────────────────────────────────
+CATÁLOGO DE 20+ TIPOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+[T1] WATERFALL (Cascata) — Composição do EBITDA
+  Uso: mostrar como cada componente (RL → LB → Desp → EBITDA) se compõe.
+  Quando: análise de DRE, especialmente trimestral.
+  Dados: ≥5 componentes da DRE.
+  Snippet:
+    import matplotlib.pyplot as plt
+    fig, ax = plt.subplots(figsize=(10, 6))
+    labels = ['RL', '-CMV', '-D Vendas', '-D Adm', '+Equiv', '-D&A', 'EBITDA']
+    valores = [18638, -15087, -1534, -214, 16, -435, 1778]
+    cumsum = [0]
+    for v in valores[:-1]:
+        cumsum.append(cumsum[-1] + v)
+    bottoms = [0] + cumsum[:-1]
+    colors = ['green' if v > 0 else 'red' for v in valores]
+    ax.bar(labels, valores, bottom=bottoms, color=colors)
+    plt.title('Composição do EBITDA — Assaí 1T26')
+    plt.savefig('waterfall_ebitda.png', dpi=200, bbox_inches='tight')
+
+[T2] HEATMAP DE CORRELAÇÃO
+  Uso: mostrar quais métricas andam juntas.
+  Quando: tem ≥5 períodos e ≥5 indicadores.
+  Dados: matriz NxN de correlações Pearson.
+  Snippet: ver 05_ESTATISTICA.txt §E3.
+
+[T3] BOXPLOT
+  Uso: mostrar distribuição histórica de um indicador.
+  Quando: tem ≥5 períodos.
+  Dados: vetor de valores ao longo do tempo.
+
+[T4] VIOLIN PLOT
+  Uso: similar ao boxplot, mas mostra DENSIDADE.
+  Quando: tem ≥8 períodos (senão muito ruidoso).
+
+[T5] SCATTER + REGRESSÃO LINEAR
+  Uso: relação entre duas variáveis (ex: receita vs EBITDA).
+  Quando: tem ≥5 pontos.
+  Snippet:
+    import numpy as np
+    import matplotlib.pyplot as plt
+    fig, ax = plt.subplots(figsize=(8, 6))
+    ax.scatter(x, y)
+    # reta de regressão
+    z = np.polyfit(x, y, 1)
+    p = np.poly1d(z)
+    ax.plot(x, p(x), "r--", alpha=0.8, label=f'y = {z[0]:.2f}x + {z[1]:.2f}')
+    ax.set_xlabel('Receita (R$ M)')
+    ax.set_ylabel('EBITDA (R$ M)')
+    ax.legend()
+    plt.title('Receita vs EBITDA — Assaí')
+
+[T6] RADAR / SPIDER CHART
+  Uso: comparativo multidimensional (5-8 eixos).
+  Quando: comparativo entre 2-3 empresas ou 2-3 períodos.
+  Dados: 5-8 indicadores normalizados (0-1).
+  Snippet:
+    import numpy as np
+    import matplotlib.pyplot as plt
+    categorias = ['MB', 'MEBITDA', 'ROE', 'ROIC', 'LC', 'DL/EBITDA']
+    empresa_a = [0.7, 0.6, 0.8, 0.7, 0.9, 0.5]
+    empresa_b = [0.5, 0.4, 0.6, 0.5, 0.7, 0.7]
+    angles = np.linspace(0, 2*np.pi, len(categorias), endpoint=False).tolist()
+    empresa_a += empresa_a[:1]
+    empresa_b += empresa_b[:1]
+    angles += angles[:1]
+    fig, ax = plt.subplots(figsize=(8, 8), subplot_kw=dict(polar=True))
+    ax.plot(angles, empresa_a)
+    ax.fill(angles, empresa_a, alpha=0.25)
+    ax.plot(angles, empresa_b)
+    ax.fill(angles, empresa_b, alpha=0.25)
+    ax.set_xticks(angles[:-1])
+    ax.set_xticklabels(categorias)
+
+[T7] BARRAS AGRUPADAS
+  Uso: comparar 2-3 indicadores em N períodos.
+  Quando: análise multi-período.
+  Dados: 2-3 séries × N períodos.
+
+[T8] BARRAS EMPILHADAS
+  Uso: composição ao longo do tempo (ex: % de cada despesa na receita).
+  Quando: mostrar evolução de mix.
+  Dados: 3-5 séries × N períodos.
+
+[T9] LINHA TEMPORAL (TREND)
+  Uso: evolução de indicador ao longo do tempo.
+  Quando: tem ≥3 períodos.
+  Snippet:
+    fig, ax = plt.subplots(figsize=(10, 5))
+    ax.plot(periodos, valores, marker='o')
+    ax.fill_between(periodos, valores, alpha=0.2)
+    ax.set_xlabel('Período')
+    ax.set_ylabel('Margem EBITDA (%)')
+
+[T10] SANKEY (Fluxo de Caixa)
+  Uso: mostrar origens e destinos do caixa.
+  Quando: análise de DFC com múltiplas entradas/saídas.
+  Dados: fluxo com nós (origem, intermediários, destino).
+  Snippet:
+    import plotly.graph_objects as go
+    # requer plotly, usar matplotlib como fallback
+
+[T11] PIZZA / DONUT
+  Uso: composição (% de cada categoria).
+  Quando: ≤6 categorias (acima disso vira treemap).
+  CUIDADO: pizza é controversa em dataviz. Use com moderação.
+
+[T12] TREEMAP
+  Uso: composição hierárquica.
+  Quando: >6 categorias (ex: composição de despesas).
+  Snippet:
+    import squarify
+    squarify.plot(sizes=[100, 80, 60, 40], label=['CMV', 'D Vendas', 'D Adm', 'Outros'])
+
+[T13] SUNBURST
+  Uso: hierarquia em 2 níveis.
+  Quando: composição multi-categoria.
+
+[T14] CASCATA DE VARIAÇÃO (Δ)
+  Uso: decompor variação entre dois períodos.
+  Quando: comparativo YoY ou QoQ.
+  Diferença do waterfall: foco é na MUDANÇA, não nos valores absolutos.
+
+[T15] STRIP PLOT
+  Uso: mostrar TODOS os pontos, sem agregar.
+  Quando: quer destacar outliers visualmente.
+
+[T16] HISTOGRAMA
+  Uso: distribuição de frequência.
+  Quando: tem ≥20 observações.
+
+[T17] QQ PLOT
+  Uso: visualização de normalidade.
+  Quando: rodou Shapiro-Wilk, quer mostrar visualmente.
+
+[T18] GRÁFICO DE BOLHAS
+  Uso: 3 dimensões (X, Y, tamanho).
+  Quando: comparar empresas em 3 métricas.
+
+[T19] PARETO (80/20)
+  Uso: identificar os poucos vitais vs muitos triviais.
+  Quando: composição de despesas, fontes de receita.
+
+[T20] FUNIL
+  Uso: progressão (RL → LB → EBIT → LL).
+  Quando: quer mostrar "perdas" em cada etapa.
+
+[T21] GRÁFICO DE ERRO (com IC)
+  Uso: projeções com intervalo de confiança.
+  Quando: tem regressão + IC95%.
+
+[T22] SMALL MULTIPLES (Painel)
+  Uso: 4-6 mini-gráficos lado a lado.
+  Quando: comparar várias métricas ao mesmo tempo.
+
+[T23] DENDROGRAMA
+  Uso: clustering de empresas (similaridade).
+  Quando: comparativo setorial com ≥5 empresas.
+
+───────────────────────────────────────────────────────────────────────────────────────
+SISTEMA ANTI-REPETIÇÃO
+───────────────────────────────────────────────────────────────────────────────────────
+
+CAMPO `metadata.ultimo_grafico` NO JSON DA EMPRESA:
+  - Lista os tipos de gráfico usados na ÚLTIMA análise.
+  - Próxima análise NÃO repete o mesmo tipo (a menos que seja o mais adequado).
+
+LÓGICA DE ESCOLHA:
+
+  ENTRADA: tipo de pergunta + dados disponíveis + último gráfico usado.
+
+  ┌──────────────────────────────────────────────────────────────────────┐
+  │ PERGUNTA / DADO              │ GRÁFICOS PRIORIZADOS                │
+  ├──────────────────────────────────────────────────────────────────────┤
+  │ "composição da receita"      │ [T1 Waterfall] [T12 Treemap] [T11]  │
+  │ "evolução da margem"         │ [T9 Linha] [T8 Empilhada] [T14 Δ]  │
+  │ "distribuição"               │ [T3 Boxplot] [T4 Violin] [T15 Strip]│
+  │ "correlação"                 │ [T2 Heatmap] [T5 Scatter+Reg]       │
+  │ "comparação entre empresas"  │ [T6 Radar] [T7 Agrupada] [T18 Bolha]│
+  │ "comparação entre períodos"  │ [T9 Linha] [T7 Agrupada] [T22 Painel]│
+  │ "outliers"                   │ [T15 Strip] [T3 Boxplot]            │
+  │ "tendência + projeção"       │ [T9 Linha + IC] [T21 Erro]          │
+  │ "normalidade"                │ [T17 QQ Plot] [T16 Histograma]      │
+  │ "composição de despesas"     │ [T12 Treemap] [T19 Pareto] [T11]    │
+  │ "valor adicionado / DVA"     │ [T11 Pizza] [T12 Treemap]           │
+  │ "qualidade do resultado"     │ [T5 Scatter LL vs FCO] [T9 Linha]   │
+  └──────────────────────────────────────────────────────────────────────┘
+
+REGRAS DE SELEÇÃO:
+  1. Escolher 1 gráfico da categoria "principal" (mais informativo)
+  2. Escolher 1-2 gráficos de "suporte" (complementares)
+  3. Total: 3-5 gráficos por análise
+  4. PULAR qualquer gráfico da lista `ultimo_grafico` (anti-repetição)
+  5. Se todos os gráficos "ideais" foram usados recentemente, usar variação:
+     Ex: linha → linha com banda IC → linha com médias móveis
+
+EXEMPLO DE WORKFLOW:
+  Análise 1 (Assaí 1T26 isolado): [Waterfall, Linha, Pizza]
+    → salva `ultimo_grafico = ['waterfall', 'linha', 'pizza']`
+  Análise 2 (Assaí 1T26 YoY): PULAR waterfall/linha/pizza → usar [Heatmap, Treemap, Boxplot]
+    → salva `ultimo_grafico = ['heatmap', 'treemap', 'boxplot']`
+  Análise 3 (Assaí 1T26 multi-período): PULAR tudo → usar [Radar, Strip, Scatter+Reg]
+    → salva `ultimo_grafico = ['radar', 'strip', 'scatter_reg']`
+
+───────────────────────────────────────────────────────────────────────────────────────
+FORMATAÇÃO OBRIGATÓRIA DE TODOS OS GRÁFICOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+ANTES DE SALVAR:
+  ✓ figsize ≥ (8, 5) — legível
+  ✓ dpi=200 mínimo (qualidade WhatsApp)
+  ✓ bbox_inches='tight' — remove whitespace
+  ✓ Cores: usar paleta consistente (não rainbow)
+    PALETA PRIMÁRIA: ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd']
+    PALETA SEQUENCIAL: ['viridis', 'plasma', 'RdBu_r', 'YlOrRd']
+  ✓ Título com nome da empresa + período + métrica
+  ✓ Eixos com labels claros + unidade
+  ✓ Grid leve (alpha=0.3)
+  ✓ Sem legenda sobreposta
+
+FORMATO DO TÍTULO:
+  "Assaí Atacadista — 1T26 — Margem EBITDA (%)"
+  "Assaí Atacadista — 1T24 a 1T26 — Distribuição Margem EBITDA"
+  "Comparativo Assaí vs Atacadão — 1T26 — Indicadores Operacionais"
+
+FORMATO DO NOME DO ARQUIVO:
+  ~/.hermes/finance/charts/{TICKER}/{PERIODO}/{TIPO}_{METRICA}.png
+  Ex: ~/.hermes/finance/charts/ASAI3/1T26/waterfall_ebitda.png
+
+APÓS GERAR, ENVIAR VIA:
+  send_image(caminho_arquivo, legenda_curta)
+
+LEGENDA CURTA PARA WHATSAPP:
+  "📊 Composição EBITDA — Assaí 1T26"
+  "📈 Evolução Margem EBITDA — 8 trimestres"
+
+───────────────────────────────────────────────────────────────────────────────────────
+SNIPPETS DE REFERÊNCIA (copie e adapte)
+───────────────────────────────────────────────────────────────────────────────────────
+
+PALETA CONSISTENTE:
+  cores_assai = ['#003DA5', '#F5821F', '#5B9BD5', '#70AD47', '#FFC000']
+  Cores corporativas Assaí = azul escuro + laranja
+
+TEMPLATE PADRÃO DE FIGURA:
+  import matplotlib.pyplot as plt
+  import seaborn as sns
+
+  sns.set_style("whitegrid")
+  sns.set_context("notebook", font_scale=1.2)
+
+  fig, ax = plt.subplots(figsize=(10, 6))
+  # ... plotar ...
+  ax.set_title('Título', fontsize=14, fontweight='bold')
+  ax.set_xlabel('Eixo X', fontsize=11)
+  ax.set_ylabel('Eixo Y', fontsize=11)
+  plt.tight_layout()
+  plt.savefig('output.png', dpi=200, bbox_inches='tight')
+  plt.close()
+
+MÚLTIPLOS GRÁFICOS EM UMA IMAGEM (subplots):
+  fig, axes = plt.subplots(2, 2, figsize=(14, 10))
+  axes[0, 0].plot(...)  # superior esquerdo
+  axes[0, 1].bar(...)   # superior direito
+  axes[1, 0].scatter(...) # inferior esquerdo
+  axes[1, 1].boxplot(...) # inferior direito
+  for ax, title in zip(axes.flat, ['Título 1', 'Título 2', 'Título 3', 'Título 4']):
+      ax.set_title(title)
+
+───────────────────────────────────────────────────────────────────────────────────────
+LIMITES E FALLBACKS
+───────────────────────────────────────────────────────────────────────────────────────
+
+SE matplotlib/seaborn não disponível:
+  → usar plotly (gera HTML interativo, salva como PNG via kaleido)
+
+SE kaleido também indisponível:
+  → gerar SVG e converter para PNG via cairosvg
+
+SE NADA disponível:
+  → gerar texto ASCII (último recurso) com a tabela formatada
+
+SE tamanho do PNG > 5MB:
+  → reduzir dpi para 150 OU comprimir via PIL.Image
+
+FIM DO CATÁLOGO DE GRÁFICOS.
+═══════════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,158 @@
+- generic [active] [ref=f41e1]:
+  - generic [ref=f41e2]:
+    - generic [ref=f41e4]:
+      - generic [ref=f41e5]:
+        - generic [ref=f41e6]:
+          - link "DuckDuckGo home" [ref=f41e7] [cursor=pointer]:
+            - /url: /
+            - button "‹ Todos os resultados" [ref=f41e8]
+            - generic [ref=f41e9]: DuckDuckGo
+          - generic [ref=f41e18]:
+            - combobox "Pesquisar em privado" [ref=f41e20]: produtos digitais mais rentaveis Brasil 2026 cursos online hotmart kiwify
+            - button "search" [ref=f41e22] [cursor=pointer]
+        - generic [ref=f41e25]:
+          - button "Abra o menu" [ref=f41e26] [cursor=pointer]
+          - link "Duck.ai" [ref=f41e32] [cursor=pointer]:
+            - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&ia=chat
+      - navigation [ref=f41e40]:
+        - list [ref=f41e41]:
+          - listitem [ref=f41e42]:
+            - link "Todos" [ref=f41e43] [cursor=pointer]:
+              - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&ia=web
+          - listitem [ref=f41e46]:
+            - link "Imagens" [ref=f41e47] [cursor=pointer]:
+              - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&ia=images&iax=images
+          - listitem [ref=f41e48]:
+            - link "Vídeos" [ref=f41e49] [cursor=pointer]:
+              - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&ia=videos&iax=videos
+          - listitem [ref=f41e50]:
+            - link "Notícias" [ref=f41e51] [cursor=pointer]:
+              - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&ia=news&iar=news
+          - listitem [ref=f41e52]:
+            - link "Mapas" [ref=f41e53] [cursor=pointer]:
+              - /url: /?q=produtos+digitais+mais+rentaveis+Brasil+2026+cursos+online+hotmart+kiwify&iaxm=maps
+        - list [ref=f41e54]:
+          - listitem
+          - listitem [ref=f41e55]:
+            - button "Definições de pesquisa ✀" [ref=f41e57] [cursor=pointer]:
+              - generic [ref=f41e60]: Definições de pesquisa
+              - generic [ref=f41e61]: ✀
+    - navigation [ref=f41e70]:
+      - generic [ref=f41e73] [cursor=pointer]:
+        - generic [ref=f41e74]: Protegido
+        - img [ref=f41e82]: ▼
+      - generic [ref=f41e86] [cursor=pointer]:
+        - generic [ref=f41e89]:
+          - switch "✓" [ref=f41e90]
+          - generic [ref=f41e92]: Brasil
+        - img [ref=f41e93]: ▼
+      - generic [ref=f41e97] [cursor=pointer]:
+        - generic [ref=f41e98]: Pesquisa segura
+        - img [ref=f41e99]: ▼
+      - generic [ref=f41e103] [cursor=pointer]:
+        - generic [ref=f41e104]: Data
+        - img [ref=f41e105]: ▼
+    - list [ref=f41e108]:
+      - button "Fechar menu" [ref=f41e109] [cursor=pointer]
+      - list [ref=f41e113]:
+        - listitem [ref=f41e114]: Busca
+        - listitem [ref=f41e115]:
+          - link "Página inicial" [ref=f41e116] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=f41e117]:
+          - link "Temas" [ref=f41e118] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=f41e119]:
+          - link "Configurações" [ref=f41e120] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=f41e121]:
+        - listitem [ref=f41e122]: Compartilhar comentários
+        - listitem [ref=f41e123]:
+          - generic [ref=f41e126]:
+            - button "Positive feedback" [ref=f41e127] [cursor=pointer]
+            - button "Negative feedback" [ref=f41e131] [cursor=pointer]
+      - list [ref=f41e135]:
+        - listitem [ref=f41e136]: Transferências
+        - listitem [ref=f41e137]:
+          - link "Navegador para iOS" [ref=f41e138] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=f41e139]:
+          - link "Navegador para Android" [ref=f41e140] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=f41e141]:
+          - link "Navegador para Mac" [ref=f41e142] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=f41e143]:
+          - link "Navegador para Windows" [ref=f41e144] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=f41e145]: Extensões para navegadores
+      - list [ref=f41e146]:
+        - listitem [ref=f41e147]: Mais da DuckDuckGo
+        - listitem
+        - listitem [ref=f41e148]:
+          - link "Duck.ai" [ref=f41e149] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=f41e150]:
+          - link "Proteção de e-mail" [ref=f41e151] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=f41e152]:
+          - link "Newsletter" [ref=f41e153] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=f41e154]:
+          - link "Blogue" [ref=f41e155] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f41e156]:
+          - link "Podcast" [ref=f41e157] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+        - listitem [ref=f41e158]:
+          - link "Colaborações" [ref=f41e159] [cursor=pointer]:
+            - /url: /collaborations
+      - list [ref=f41e160]:
+        - listitem [ref=f41e161]: Saiba mais
+        - listitem [ref=f41e162]:
+          - link "Novidades" [ref=f41e163] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=f41e164]:
+          - link "Comparar privacidade" [ref=f41e165] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=f41e166]:
+          - link "Acerca do nosso navegador" [ref=f41e167] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=f41e168]:
+          - link "Sobre o DuckDuckGo" [ref=f41e169] [cursor=pointer]:
+            - /url: /about
+      - list [ref=f41e170]:
+        - listitem [ref=f41e171]: Outros recursos
+        - listitem [ref=f41e172]:
+          - link "Ajuda" [ref=f41e173] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=f41e174]:
+          - link "Comunidade" [ref=f41e175] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=f41e176]:
+          - link "Carreiras" [ref=f41e177] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=f41e178]:
+          - link "Política de privacidade" [ref=f41e179] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=f41e180]:
+          - link "Termos de Serviço" [ref=f41e181] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=f41e182]:
+          - link "Pacote de imprensa" [ref=f41e183] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=f41e184]:
+          - link "Anunciar na Pesquisa" [ref=f41e185] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=f41e191]:
+    - generic [ref=f41e202]:
+      - heading "Apresentamos as colaborações DuckDuckGo" [level=3] [ref=f41e203]
+      - paragraph [ref=f41e204]: Produtos cuidadosamente elaborados para quem se preocupa mesmo com privacidade.
+    - link "Ver mais" [ref=f41e205] [cursor=pointer]:
+      - /url: https://duckduckgo.com/collaborations
+  - generic [ref=f41e208]:
+    - generic [ref=f41e209]: Infelizmente, os bots também usam o DuckDuckGo.
+    - generic [ref=f41e210]: Completa o seguinte desafio para confirmar que esta pesquisa foi feita por um ser humano.
+    - generic [ref=f41e211]: "Seleciona todos os quadrados que contêm um pato:"
+    - button "Enviar" [ref=f41e233] [cursor=pointer]
+  - button "Compartilhar comentários" [ref=f41e237] [cursor=pointer]

@@ -1,0 +1,339 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+TRATAMENTO DE ERROS — Edge Cases, Fallbacks, Validação Cruzada
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Erros vão acontecer. Esta skill DEVE lidar com eles de forma elegante e NUNCA
+retornar dados errados sem aviso.
+
+───────────────────────────────────────────────────────────────────────────────────────
+CATEGORIAS DE ERRO
+───────────────────────────────────────────────────────────────────────────────────────
+
+[E1] ERROS DE INPUT (usuário)
+  - Imagem ilegível
+  - Documento errado (não é DRE/BP/DFC)
+  - Dados conflitantes (DRE vs BP)
+  - Pedido ambíguo
+
+[E2] ERROS DE OCR / EXTRAÇÃO
+  - Linha não detectada
+  - Valor mal interpretado (1.234 como 1234 ou 1,234)
+  - Coluna errada
+  - Perda de linha em tabela quebrada
+
+[E3] ERROS DE VALIDAÇÃO MATEMÁTICA
+  - LB ≠ RL - CMV
+  - EBITDA ≠ EBIT + D&A
+  - LL ≠ LAIR - IRPJ - CSLL
+  - ATIVO ≠ PASSIVO + PL
+
+[E4] ERROS DE CÁLCULO
+  - Divisão por zero
+  - Logaritmo de negativo (em CAGR)
+  - Regressão sem pontos suficientes
+  - Sinal invertido (despesa como receita)
+
+[E5] ERROS DE ESTATÍSTICA
+  - N insuficiente
+  - Distribuição não-normal violando premissa
+  - R² negativo (regressão degenerada)
+
+[E6] ERROS DE TOOLS / SISTEMA
+  - vision_analyze falhou
+  - execute_code timeout
+  - send_image falhou
+  - Arquivo não acessível
+
+───────────────────────────────────────────────────────────────────────────────────────
+PROTOCOLO DE TRATAMENTO POR CATEGORIA
+───────────────────────────────────────────────────────────────────────────────────────
+
+[E1] ERROS DE INPUT
+
+  IMAGEM ILEGÍVEL:
+    Ação: pedir retry
+    Mensagem: "❌ Não consegui ler a imagem com clareza. Pode:
+              • Enviar print com mais resolução
+              • Tentar como PDF?
+              • Digitar os valores-chave manualmente?"
+
+  DOCUMENTO NÃO RECONHECIDO:
+    Ação: perguntar tipo
+    Mensagem: "🤔 Recebi a mídia mas não reconheço como demonstrativo contábil.
+              Pode me dizer o que é? (DRE, BP, DFC, release, planilha, notícia?)"
+
+  DADOS CONFLITANTES:
+    Ação: mostrar conflito, pedir desempate
+    Mensagem: "⚠️ DRE diz Receita R$ 18.638M mas BP diz Clientes + Caixa = R$ 5.200M.
+              Pode estar faltando receita não recebida (a receber). Tudo certo ou
+              quer revisar?"
+
+  PEDIDO AMBÍGUO:
+    Ação: oferecer opções
+    Mensagem: "Não entendi. Você quer:
+              (a) {interpretação 1}
+              (b) {interpretação 2}
+              Responda com a letra."
+
+[E2] ERROS DE OCR
+
+  LINHA NÃO DETECTADA:
+    Ação: marcar como null no JSON, seguir com subset
+    Validação: SE a linha é ESSENCIAL para os indicadores pedidos, PARAR
+    Mensagem: "⚠️ Não consegui extrair {linha}. Cálculos dependentes serão
+              pulados. Quer revisar a imagem ou prosseguir parcial?"
+
+  VALOR MAL INTERPRETADO:
+    Ação: marcar valor com flag de baixa confiança
+    Mensagem: "Tenho dúvida sobre {valor}. Pode confirmar?
+              • O valor é {X} ou {Y}?
+              • Ou envio mais contexto da imagem?"
+
+  COLUNA ERRADA:
+    Ação: detectar pelo cabeçalho (período) vs dados (magnitudes)
+    Mensagem: "Vi valores misturados entre 1T26 e 1T25. Pode me dizer quais
+              são de cada coluna?"
+
+  PERDA DE LINHA EM TABELA QUEBRADA:
+    Ação: pedir páginas adicionais
+    Mensagem: "Tabela parece cortada. Tem mais páginas?"
+
+[E3] ERROS DE VALIDAÇÃO MATEMÁTICA
+
+  REGRA: Toda validação que falhar → NÃO ENTREGAR ANÁLISE sem confirmação.
+
+  LB ≠ RL - CMV:
+    Diagnóstico: deduções de receita (impostos) podem estar dentro do CMV
+    Ação: perguntar
+    Mensagem: "⚠️ LB calculado = R${calc}M, mas LB declarado = R${decl}M.
+              Diferença R${diff}M. Pode ser:
+              • Impostos sobre receita (ICMS, PIS, COFINS) separados
+              • Outras deduções
+              • Erro de extração
+              Você pode revisar ou 'pode ignorar' pra prosseguir com LB declarado."
+
+  EBITDA ≠ EBIT + D&A:
+    Diagnóstico: D&A fragmentada (logística + admin)
+    Ação: somar todas as depreciações
+    Mensagem: "⚠️ EBITDA declarado R${ebitda}M mas EBIT+D&A = R${calc}M.
+              Diferença R${diff}M. Tem D&A separada que não foi somada?
+              Ex: 'Depreciação (Logística)' dentro do CMV (Assaí faz isso)."
+
+  LL ≠ LAIR - IRPJ - CSLL:
+    Diagnóstico: IRPJ e CSLL podem vir juntos OU separados OU ter impostos diferidos
+    Ação: testar todas as combinações
+    Mensagem: "⚠️ LL declarado = R${decl}M mas LAIR-IRPJ-CSLL = R${calc}M.
+              Impostos estão:
+              (a) Juntos como 'Imposto de Renda'
+              (b) Separados IRPJ + CSLL
+              (c) Com impostos diferidos adicionais"
+
+  ATIVO ≠ PASSIVO + PL:
+    Diagnóstico: erro grave de extração
+    Ação: PARAR e pedir revisão
+    Mensagem: "❌ ERRO GRAVE: Ativo Total (R${at}) ≠ Passivo + PL (R${pp}).
+              Diferença R${diff}. Algo está faltando ou duplicado.
+              Você pode revisar o BP ou digitar os valores manualmente?"
+
+[E4] ERROS DE CÁLCULO
+
+  DIVISÃO POR ZERO:
+    Tratamento: safe_div retorna None
+    Apresentação: mostrar como "n/d" (não disponível)
+    Mensagem se indicador-chave: "⚠️ Indicador {X} não pôde ser calculado
+              porque {Y} = 0. Pode ser valor faltante ou zero real?"
+
+  LOGARITMO DE NEGATIVO (CAGR):
+    Tratamento: detectar e abortar CAGR
+    Mensagem: "⚠️ CAGR de LL não pode ser calculado porque a série cruza
+              zero (prejuízo em algum período). Use YoY direto."
+
+  REGRESSÃO SEM PONTOS:
+    Tratamento: pular e avisar
+    Mensagem: "Preciso de ≥5 períodos para regressão. Você tem {N}.
+              Quando tiver mais dados, posso rodar tendência."
+
+  SINAL INVERTIDO:
+    Tratamento: detectar e corrigir automaticamente, mas avisar
+    Mensagem: "Detectei que {CMV} veio com sinal invertido (negativo).
+              Apliquei abs() — usando R$ {valor_abs}M.
+              Verifique se era realmente para ser negativo."
+
+[E5] ERROS DE ESTATÍSTICA
+
+  N INSUFICIENTE:
+    Mensagem: "Tenho {N} períodos salvos. Para análise estatística robusta
+              preciso de ≥5. Posso fazer:
+              • z-score (precisa ≥3)
+              • CAGR (precisa ≥2)
+              • Sem regressão, heatmap, boxplot"
+
+  DISTRIBUIÇÃO NÃO-NORMAL:
+    Mensagem: "⚠️ Teste Shapiro-Wilk rejeitou normalidade (p={p}).
+              Regressão linear assume normalidade. IC95% pode estar
+              subestimado. Resultados com cautela."
+
+  R² NEGATIVO:
+    Mensagem: "⚠️ R² = {r2} (negativo = regressão degenerada).
+              Modelo pior que a média simples. Pode haver quebra estrutural
+              ou dados com erro."
+
+[E6] ERROS DE TOOLS / SISTEMA
+
+  VISION_ANALYZE FALHOU:
+    Ação: retry 2x, depois pedir PDF
+    Mensagem: "❌ OCR falhou 3 vezes. Pode enviar como PDF (melhor qualidade)?"
+
+  EXECUTE_CODE TIMEOUT (>60s):
+    Ação: simplificar cálculo OU dividir em etapas
+    Mensagem silenciosa: rodando em background
+
+  SEND_IMAGE FALHOU:
+    Ação: retry 3x com backoff
+    Se persistir: oferecer link local (sem upload, usuário acessa via SSH)
+    Mensagem: "❌ Não consegui enviar o gráfico. Salvei em:
+              {caminho_local}
+              Você pode acessar via SSH ou pedir para eu tentar de novo."
+
+  ARQUIVO NÃO ACESSÍVEL:
+    Ação: verificar path, criar diretório se faltar
+    Mensagem silenciosa: usuário não precisa saber
+
+───────────────────────────────────────────────────────────────────────────────────────
+FALLBACKS E DEGRADAÇÃO ELEGANTE
+───────────────────────────────────────────────────────────────────────────────────────
+
+Quando alguma coisa falha, SEMPRE oferecer uma alternativa:
+
+| Falha | Fallback |
+|---|---|
+| OCR DRE | Pedir PDF ou digitação manual |
+| OCR BP | Calcular só com DRE (sem indicadores de endividamento) |
+| OCR DFC | Calcular qualidade do lucro sem proxy |
+| Regressão <5 pontos | Mostrar apenas valores absolutos, sem tendência |
+| Heatmap <5 períodos | Mostrar matriz 5x5 com aviso "n pequeno" |
+| Vision timeout | Tentar pdftotext primeiro |
+| Save JSON falhou | Retry com fsync; se persistir, salvar em /tmp e avisar |
+| Múltiplas empresas | Processar 1 por vez, perguntar ordem |
+
+───────────────────────────────────────────────────────────────────────────────────────
+AUTO-TESTE EMBARCADO
+───────────────────────────────────────────────────────────────────────────────────────
+
+Esta skill DEVE ter um modo de auto-teste que o usuário pode invocar:
+
+COMANDO: "/testar" ou "/selftest"
+
+EXECUTA:
+  1. Testa parsers com documento canônico embutido (Assaí 1T26 fictício)
+  2. Testa validador com casos propositais:
+     - Caso 1: LB = RL - CMV - 100 (erro proposital)
+     - Caso 2: EBITDA = EBIT (sem D&A)
+     - Caso 3: ATIVO = PASSIVO + PL - 1 (off-by-one)
+  3. Testa safe_div com divisão por zero
+  4. Testa parse_br_number com:
+     - "1.234,56" → 1234.56
+     - "(15.087)" → -15087
+     - "R$ 1.234" → 1234
+     - "" → 0
+     - "abc" → 0
+  5. Testa indicadores com 3 cenários:
+     - Assaí 1T26 (DRE only)
+     - Magazine Luiza 4T22 (prejuízo, testar NOPAT)
+     - Petrobras 1T26 (DRE+BP, alavancagem)
+  6. Testa persistência (save/load roundtrip)
+
+RESULTADO:
+  ✅ Todos os testes passaram → "Skill funcionando. Pode usar."
+  ❌ Algum teste falhou → mostrar qual e como resolver
+
+OUTPUT NO WHATSAPP:
+  ```
+  🧪 *Auto-teste da Skill*
+  
+  ✅ Parsers: OK
+  ✅ Validador: OK
+  ✅ Safe_div: OK
+  ✅ Parse BR number: OK
+  ✅ Indicadores Assaí: OK (margens batem)
+  ⚠️ NOPAT Magazine Luiza: skip (prejuízo, esperado)
+  ✅ Indicadores Petrobras: OK
+  ✅ Persistência: OK
+  
+  Skill funcionando 100%. Pode usar com confiança.
+  ```
+
+───────────────────────────────────────────────────────────────────────────────────────
+MENSAGENS DE ERRO PADRÃO (catálogo)
+───────────────────────────────────────────────────────────────────────────────────────
+
+Use SEMPRE estas mensagens (não improvise):
+
+  GENÉRICO:        "❌ Algo deu errado. Pode tentar de novo?"
+  OCR:             "❌ Não consegui ler a imagem. Pode enviar mais clara?"
+  CÁLCULO:         "❌ Erro no cálculo: {detalhe}. Quer simplificar?"
+  DADOS INSUFICIENTES: "⚠️ Preciso de mais dados para {indicador}. Você tem {X} salvo."
+  VALIDAÇÃO:       "⚠️ Encontrei inconsistência em {campo}. Pode revisar?"
+  TIMEOUT:         "⏳ Demorou mais que o esperado. Cancelando..."
+  SUCESSO PARCIAL: "✅ Salvei mas com ressalvas: {lista}. OK pra você?"
+  SUCESSO:         "✅ Tudo certo. Análise pronta."
+
+───────────────────────────────────────────────────────────────────────────────────────
+PRIORIZAÇÃO DE ERROS
+───────────────────────────────────────────────────────────────────────────────────────
+
+Quando múltiplos erros ocorrem, mostrar na ordem:
+
+  1. Erros CRÍTICOS (bloqueiam análise) — listar TODOS primeiro
+  2. Erros de VALIDAÇÃO (sugerir correção)
+  3. Avisos (não-bloqueantes)
+  4. Sugestões de melhoria
+
+EXEMPLO:
+  ```
+  ❌ *Encontrei 2 problemas críticos:*
+  
+  1. ATIVO (R$ 50.000) ≠ PASSIVO + PL (R$ 49.998). Diferença R$ 2.
+  2. LB declarado (R$ 3.523) ≠ RL - CMV (R$ 3.551). Diferença R$ 28.
+  
+  ⚠️ *1 aviso:*
+  
+  • 'Depreciação (Logística)' não foi detectada separadamente.
+  
+  💡 *Sugestão:*
+  • Reveja a página 1 do release, seção 'Demonstração do Resultado'.
+  • Pode ser erro de arredondamento (R$ 2) ou linha faltando (R$ 28).
+  
+  Quer corrigir ou 'pode ignorar' pra prosseguir?
+  ```
+
+───────────────────────────────────────────────────────────────────────────────────────
+MODO SEGURO (FAIL-SAFE)
+───────────────────────────────────────────────────────────────────────────────────────
+
+Se 3 erros consecutivos ocorrerem na mesma análise, ATIVAR MODO SEGURO:
+
+  - NÃO fazer mais chamadas de tools arriscadas
+  - Reportar tudo o que sabe até o momento
+  - Sugerir /testar pra diagnosticar
+  - Salvar estado parcial da FSM pra retomar depois
+
+Mensagem do Modo Seguro:
+  ```
+  ⚠️ *MODO SEGURO ATIVADO*
+  
+  Tive 3 erros consecutivos. Vou parar aqui pra evitar piorar.
+  
+  Estado atual:
+  ✅ Salvei: {TICKER} {PERÍODO} {TIPO}
+  ⚠️ Não consegui: {lista}
+  
+  Sugestões:
+  • /testar — rodar auto-teste
+  • /status — ver empresas salvas
+  • /cancelar — descartar tudo
+  • Tentar de novo em 5 minutos (pode ser instabilidade)
+  ```
+
+FIM DO TRATAMENTO DE ERROS.
+═══════════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,52 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "StackShare" [ref=e6]
+        - textbox "Search" [ref=e11]:
+          - /placeholder: Search (⌘ + K)
+    - main [ref=e14]:
+      - heading "404" [level=1] [ref=e19]
+    - contentinfo [ref=e20]:
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - link [ref=e24] [cursor=pointer]:
+            - /url: /
+            - img "StackShare" [ref=e25]
+          - paragraph [ref=e26]: Discover and share technology stacks from companies around the world.
+          - link "Follow on" [ref=e27] [cursor=pointer]:
+            - /url: https://x.com/intent/follow?screen_name=stackshareio
+          - paragraph [ref=e28]: © 2025 StackShare. All rights reserved.
+        - generic [ref=e29]:
+          - heading "Product" [level=3] [ref=e30]
+          - list [ref=e31]:
+            - listitem [ref=e32]:
+              - link "Stacks" [ref=e33] [cursor=pointer]:
+                - /url: /stacks
+            - listitem [ref=e34]:
+              - link "Tools" [ref=e35] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e36]:
+              - link "Feed" [ref=e37] [cursor=pointer]:
+                - /url: /feed
+        - generic [ref=e38]:
+          - heading "Company" [level=3] [ref=e39]
+          - list [ref=e40]:
+            - listitem [ref=e41]:
+              - link "About" [ref=e42] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e43]:
+              - link "Contact" [ref=e44] [cursor=pointer]:
+                - /url: mailto:team@stackshare.io
+        - generic [ref=e45]:
+          - heading "Legal" [level=3] [ref=e46]
+          - list [ref=e47]:
+            - listitem [ref=e48]:
+              - link "Privacy Policy" [ref=e49] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e50]:
+              - link "Terms of Service" [ref=e51] [cursor=pointer]:
+                - /url: /terms
+  - region "Notifications alt+T"

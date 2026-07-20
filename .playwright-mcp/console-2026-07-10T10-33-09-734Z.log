@@ -1,0 +1,25 @@
+[     825ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:0
+[    1073ms] [LOG] JQMIGRATE: Migrate is installed, version 3.4.1 @ https://www.infomoney.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1:1
+[    1081ms] ReferenceError: googletag is not defined
+    at https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:209:41
+[    1090ms] ReferenceError: googletag is not defined
+    at https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:209:156
+[    1650ms] [LOG] Service Worker registration success:  ServiceWorkerRegistration @ https://www.infomoney.com.br/wp-content/themes/infomoney/js/sw-register-min.js?ver=1.2:0
+[    1655ms] [LOG] InfoMoney.LazyLoading starting @ https://www.infomoney.com.br/wp-content/themes/infomoney/js/lazy-loading-min.js?ver=7.8:0
+[    1810ms] [ERROR] Access to fetch at 'https://api-infomoney.xpi.com.br/infomoney-services-marketdata/v1/api/v1/b3/quotes/intraday/last?symbols=IBOV,IFIX,MGLU3,PETR4,VALE3,ITUB4,ABEV3,GGBR4' from origin 'https://www.infomoney.com.br' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:0
+[    1811ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api-infomoney.xpi.com.br/infomoney-services-marketdata/v1/api/v1/b3/quotes/intraday/last?symbols=IBOV,IFIX,MGLU3,PETR4,VALE3,ITUB4,ABEV3,GGBR4:0
+[    1811ms] [ERROR] QuoteService.getIntradayLastQuote: Error in fetching data: TypeError: Failed to fetch
+    at a.getIntradayLastQuote (https://www.infomoney.com.br/wp-content/themes/infomoney/v2/build/menu.js?ver=2c87ba505c0d3de4d795:1:774388)
+    at https://www.infomoney.com.br/wp-content/themes/infomoney/v2/build/menu.js?ver=2c87ba505c0d3de4d795:1:1772664
+    at https://www.infomoney.com.br/wp-content/themes/infomoney/v2/build/menu.js?ver=2c87ba505c0d3de4d795:1:1773029
+    at Ur (https://www.infomoney.com.br/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1:10:73201)
+    at El (https://www.infomoney.com.br/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1:10:92843)
+    at ol (https://www.infomoney.com.br/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1:10:83212)
+    at v (https://www.infomoney.com.br/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1:10:3388)
+    at MessagePort.fe (https://www.infomoney.com.br/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1:10:5617) @ https://www.infomoney.com.br/wp-content/themes/infomoney/v2/build/menu.js?ver=2c87ba505c0d3de4d795:0
+[    2253ms] [ERROR] Access to script at 'https://cdn.xpi.com.br/soma/soma/html/3.4.0/html/html.esm.js' from origin 'https://www.infomoney.com.br' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:0
+[    2253ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://cdn.xpi.com.br/soma/soma/html/3.4.0/html/html.esm.js:0
+[    2254ms] [WARNING] InfoMoney.LazyLoading.loader.script.onerror: (item.ref: somaCore). ERRO = [object Event] @ https://www.infomoney.com.br/wp-content/themes/infomoney/js/lazy-loading-min.js?ver=7.8:0
+[    2433ms] [ERROR] Not signed in with the identity provider. @ https://www.infomoney.com.br/minhas-financas/produtos-digitais-como-criar-e-vender-2025/:0
+[    3332ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://api.infomoney.com.br/ativos/ticker?type=json&_=733:0
+[   62434ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:87

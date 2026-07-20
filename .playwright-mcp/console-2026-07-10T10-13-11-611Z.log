@@ -1,0 +1,4 @@
+[    1461ms] [LOG] GTM PTag v1.4; tagId: 2614021689934 @ https://www.googletagmanager.com/gtm.js?id=GTM-NJS8PD6&gtm_auth=868k6LE3iU7ObSRvMAl9aQ&gtm_preview=env-2&gtm_cookies_win=x:1071
+[    1949ms] [LOG] UET GTM listening for consent updates @ https://www.googletagmanager.com/gtm.js?id=GTM-NJS8PD6&gtm_auth=868k6LE3iU7ObSRvMAl9aQ&gtm_preview=env-2&gtm_cookies_win=x:1071
+[    1954ms] [LOG] UET GTM listening for consent updates @ https://www.googletagmanager.com/gtm.js?id=GTM-NJS8PD6&gtm_auth=868k6LE3iU7ObSRvMAl9aQ&gtm_preview=env-2&gtm_cookies_win=x:1071
+[    3087ms] [WARNING] [Meta Pixel] - Duplicate Pixel ID: 718297041872359. @ https://connect.facebook.net/en_US/fbevents.js:187

@@ -1,0 +1,99 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Skip to main content" [ref=e4] [cursor=pointer]:
+        - /url: "#main"
+      - alert [ref=e6]:
+        - paragraph [ref=e11]:
+          - text: We use optional cookies to improve your experience on our websites, such as through social media connections, and to display personalized advertising based on your online activity. If you reject optional cookies, only cookies necessary to provide you the services will be used. You may change your selection by clicking “Manage Cookies” at the bottom of the page.
+          - link "Privacy Statement" [ref=e12] [cursor=pointer]:
+            - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+          - link "Third-Party Cookies" [ref=e13] [cursor=pointer]:
+            - /url: https://aka.ms/3rdpartycookies
+        - generic [ref=e14]:
+          - button "Accept" [ref=e15] [cursor=pointer]
+          - button "Reject" [ref=e16] [cursor=pointer]
+          - button "Manage cookies" [ref=e17] [cursor=pointer]
+      - generic [ref=e18]:
+        - text: Ｏ Ｐ 
+        - generic [ref=e19]:
+          - link "Microsoft" [ref=e20] [cursor=pointer]:
+            - /url: https://www.microsoft.com
+          - link "Learn" [ref=e27] [cursor=pointer]:
+            - /url: /en-us/
+          - generic [ref=e29]:
+            - navigation "Global" [ref=e31]:
+              - text: Ｒ
+              - list [ref=e32]:
+                - listitem [ref=e33]:
+                  - button "Documentation" [ref=e35] [cursor=pointer]:
+                    - generic [ref=e37]: Ｓ
+                - listitem [ref=e39]:
+                  - button "Training & Labs" [ref=e41] [cursor=pointer]:
+                    - generic [ref=e43]: Ｓ
+                - listitem [ref=e45]:
+                  - button "Q&A" [ref=e47] [cursor=pointer]:
+                    - generic [ref=e49]: Ｓ
+                - listitem [ref=e51]:
+                  - button "Topics" [ref=e53] [cursor=pointer]:
+                    - generic [ref=e55]: Ｓ
+              - text: Ｔ
+            - generic [ref=e57]:
+              - text: Ｐ
+              - button "Open search" [ref=e58] [cursor=pointer]:
+                - generic [ref=e59]: 
+          - link "Sign in" [ref=e61] [cursor=pointer]:
+            - /url: "#"
+  - main [ref=e62]:
+    - generic [ref=e66]:
+      - heading "404 - Page not found" [level=1] [ref=e67]
+      - paragraph [ref=e68]:
+        - text: We couldn't find this page. You can try
+        - link "signing in" [ref=e69] [cursor=pointer]:
+          - /url: "#"
+        - text: ", or choosing from the relevant"
+        - link "search results" [ref=e70] [cursor=pointer]:
+          - /url: /en-us/search/index?search=office%20troubleshoot%20excel%20max%20number%20rows%20columns
+        - text: "below:"
+      - list
+  - contentinfo [ref=e72]:
+    - generic [ref=e73]:
+      - link "Content language selector. Currently set to English (United States)." [ref=e74] [cursor=pointer]:
+        - /url: /en-us/locale?target=https%3A%2F%2Flearn.microsoft.com%2Fen-us%2Foffice%2Ftroubleshoot%2Fexcel%2Fmax-number-rows-columns
+        - generic [ref=e75]: 
+        - generic [ref=e77]: English (United States)
+      - link "Your Privacy Choices" [ref=e79] [cursor=pointer]:
+        - /url: https://aka.ms/yourcaliforniaprivacychoices
+      - button "Theme" [ref=e88] [cursor=pointer]:
+        - generic [ref=e89]: ０
+        - generic [ref=e92]: Ｓ
+    - list [ref=e94]:
+      - listitem [ref=e95]:
+        - button "Manage cookies" [ref=e96] [cursor=pointer]
+      - listitem [ref=e97]:
+        - link "AI Disclaimer" [ref=e98] [cursor=pointer]:
+          - /url: https://learn.microsoft.com/en-us/principles-for-ai-generated-content
+      - listitem [ref=e99]:
+        - link "Previous Versions" [ref=e100] [cursor=pointer]:
+          - /url: https://learn.microsoft.com/en-us/previous-versions/
+      - listitem [ref=e101]:
+        - link "Blog" [ref=e102] [cursor=pointer]:
+          - /url: https://techcommunity.microsoft.com/t5/microsoft-learn-blog/bg-p/MicrosoftLearnBlog
+      - listitem [ref=e103]:
+        - link "Contribute" [ref=e104] [cursor=pointer]:
+          - /url: https://learn.microsoft.com/en-us/contribute
+      - listitem [ref=e105]:
+        - link "Privacy" [ref=e106] [cursor=pointer]:
+          - /url: https://go.microsoft.com/fwlink/?LinkId=521839
+      - listitem [ref=e107]:
+        - link "Consumer Health Privacy" [ref=e108] [cursor=pointer]:
+          - /url: https://go.microsoft.com/fwlink/?linkid=2259814
+      - listitem [ref=e109]:
+        - link "Terms of Use" [ref=e110] [cursor=pointer]:
+          - /url: https://learn.microsoft.com/en-us/legal/termsofuse
+      - listitem [ref=e111]:
+        - link "Trademarks" [ref=e112] [cursor=pointer]:
+          - /url: https://www.microsoft.com/legal/intellectualproperty/Trademarks/
+      - listitem [ref=e113]: © Microsoft 2026
+  - alert [ref=e114]
+  - status [ref=e115]

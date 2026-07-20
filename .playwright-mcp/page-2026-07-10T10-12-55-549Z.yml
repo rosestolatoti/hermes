@@ -1,0 +1,281 @@
+- generic [active] [ref=f175e1]:
+  - generic [ref=f175e3]:
+    - banner [ref=f175e5]:
+      - button "Open Navigation Menu" [ref=f175e8] [cursor=pointer]
+      - link "Forbes Logo" [ref=f175e12] [cursor=pointer]:
+        - /url: https://www.forbes.com/
+      - generic [ref=f175e16]:
+        - 'link "Subscribe: Less than $2/wk" [ref=f175e17] [cursor=pointer]':
+          - /url: https://account.forbes.com/subscribe?eventSource=header&redirect=https://www.forbes.com/councils/forbestechcouncil/
+        - generic [ref=f175e18]:
+          - button "5+" [ref=f175e19] [cursor=pointer]
+          - generic [ref=f175e28]:
+            - button "Close Notifications Panel" [ref=f175e33] [cursor=pointer]
+            - generic [ref=f175e38]:
+              - button "My Account" [ref=f175e39] [cursor=pointer]
+              - button "Notifications" [ref=f175e40] [cursor=pointer]
+              - button [ref=f175e41] [cursor=pointer]
+            - generic [ref=f175e44]:
+              - generic [ref=f175e45]:
+                - generic [ref=f175e50]:
+                  - generic [ref=f175e51]: BREAKING
+                  - paragraph [ref=f175e54]:
+                    - link "Trump Switches Back To Qatari Plane After Departing Of Turkey Onboard Old Air Force One" [ref=f175e55] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/saradorn/2026/07/09/trump-swaps-qatari-plane-for-old-air-force-one-while-departing-turkey/?ctpv=notifications-breakingnews
+                  - time [ref=f175e58]: 24h ago
+                - generic [ref=f175e63]:
+                  - generic [ref=f175e64]: DAILY COVER STORY
+                  - paragraph [ref=f175e67]:
+                    - link "MLS’ Newest Billionaire Owner Thinks Investors Can Do Better Than Buying A Sports Team" [ref=f175e68] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/hanktucker/2026/07/08/peter-mallouk-mls-newest-billionaire-owner-thinks-investors-can-do-better-than-buying-a-sports-team/?ctpv=notifications-dailycoverstory
+                  - time [ref=f175e71]: 1d ago
+                - generic [ref=f175e76]:
+                  - generic [ref=f175e77]: FORBES DAILY
+                  - paragraph [ref=f175e80]:
+                    - link "Coffee is having a 'meme stock' moment as prices soar." [ref=f175e81] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/daniellechemtob/2026/07/08/forbes-daily-coffee-is-having-a-meme-stock-moment-as-prices-soar/?ctpv=notifications-forbesdaily
+                  - time [ref=f175e84]: 2d ago
+                - generic [ref=f175e89]:
+                  - generic [ref=f175e90]: BREAKING
+                  - paragraph [ref=f175e93]:
+                    - link "Ticket Prices Collapse Nearly 60% For World Cup Quarterfinal Match After USA, Portugal Eliminated" [ref=f175e94] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/antoniopequenoiv/2026/07/07/ticket-prices-collapse-nearly-60-for-world-cup-quarterfinal-match-after-usa-portugal-eliminated/?ctpv=notifications-breakingnews
+                  - time [ref=f175e97]: 3d ago
+                - generic [ref=f175e102]:
+                  - generic [ref=f175e103]: FORBES DAILY
+                  - paragraph [ref=f175e106]:
+                    - link "Walton family's $520 billion fortune nearly doubles with Walmart stock" [ref=f175e107] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/chrisdobstaff/2026/07/07/forbes-daily-americas-wealthiest-family-is-richer-than-ever/?ctpv=notifications-forbesdaily
+                  - time [ref=f175e110]: 3d ago
+                - generic [ref=f175e115]:
+                  - generic [ref=f175e116]: DAILY COVER STORY
+                  - paragraph [ref=f175e119]:
+                    - link "How OpenAI Plans To Win Over Doctors, Patients And Hospitals" [ref=f175e120] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/amyfeldman/2026/07/07/how-openai-plans-to-win-over-doctors-patients-and-hospitals/?ctpv=notifications-dailycoverstory
+                  - time [ref=f175e123]: 3d ago
+                - generic [ref=f175e128]:
+                  - generic [ref=f175e129]: BREAKING
+                  - paragraph [ref=f175e132]:
+                    - link "Central Park Visitors Warned As NYC Faces Legionnaire’s Outbreak" [ref=f175e133] [cursor=pointer]:
+                      - /url: http://www.forbes.com/sites/alisondurkee/2026/07/06/central-park-visitors-warned-as-nyc-faces-legionnaires-outbreak/?ctpv=notifications-breakingnews
+                  - time [ref=f175e136]: 4d ago
+                - generic [ref=f175e141]:
+                  - generic [ref=f175e142]: BREAKING
+                  - paragraph [ref=f175e145]:
+                    - 'link "Northern Lights Forecast: Aurora Could Be Visible In These 8 States Sunday" [ref=f175e146] [cursor=pointer]':
+                      - /url: http://www.forbes.com/sites/zacharyfolk/2026/07/05/northern-lights-forecast-aurora-could-be-visible-in-these-8-states-sunday/?ctpv=notifications-breakingnews
+                  - time [ref=f175e149]: 5d ago
+              - generic [ref=f175e150]:
+                - generic [ref=f175e151]:
+                  - heading "Get Custom Alerts With Member Perks" [level=3] [ref=f175e152]
+                  - button "Sign In or Create a Free Account" [ref=f175e153] [cursor=pointer]
+                - paragraph [ref=f175e173]: Powered by Forbes AI
+    - generic [ref=f175e177]:
+      - text: Advertisement
+      - iframe [ref=f175e180]:
+        - generic [ref=f202e1]:
+          - link [ref=f202e3] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsuDMnE0BykeA798tIxvWvniJISR_6hGws4S_AeA7TF5ZFYfJn4-WhWy-D72i0xaGH-CXheNRkvMiiB4dBjYu51fH4U7K4fLFwXzmt8i9N4o3miJnfaCfT7ZAlv-DQYK016mavZKTDBQGEllNzVUIWfUjlRincAX79XsIyjrYzCJ3sSjttIhY9l3tQkYXpZZOcwQPbfEgiwuaDvNwqguUzHSYYj04Jtj8EdPeBtTFPS8IW3gOmY33Jl42isNsggpFa4L2ANSMibCao7Aht19X3HkgAtkDXKmvZSw8N96JAb70gB7MP-Ri4L5R6D7f6IVSaMg2JNXnK2-iYHQvOW4wV6ucswq6e3jSe-8dgArwaKSsOpdaJzc3Fg6UhSn2wFb4xxRjb6lZpAHsoz65tptxU5l0ox_SH_ue8bpLTC1QE4&sai=AMfl-YSydgfW3JVZM8UXclJbqtCWBw8Udux4DzzD43r0hvifoVybxxaCsHb-Maus9VmtLqOBLKi8acevy8JRtCjcZ9T05goAqaNotQNiYQXxsy_mzPnlzVkPUuuLbLzWhK_d5GVa03zRFUuuJAiPrVGi-yDcyeIH4wqQIX4kjgMluxELlKZHtuFl9J1Sa02ex_N-11yfT9XiRl6VQIAWKij7bn0j4IMMp6-34IgYY0H5caNd94R0BCGyQsUqI4W17Xd7_1bF0TSwgDMkLwHI11MmwMYBQ-hfUCwR3rLsNyD9TqfQdN9zRK83w1zbTPu3gReNH2RvoeOgvPXC1SndReKmCOkik1W8lEZ1Zx6CBwbbmB5Gi0sdnFvGcZJw_t1kNCnifvCgNnAMtvg41Jr_mnuwxvL_s5tOmhZu4LD5p_qSjODogx4&sig=Cg0ArKJSzCH5l3ZdmTSb&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://admanager.forbes.com/%3Futm_source%3Dhousebannerad%26utm_medium%3Dhousebannerdesktop%26utm_campaign%3Dhousead970x250
+          - iframe
+    - main [ref=f175e182]:
+      - generic [ref=f175e185]:
+        - generic [ref=f175e186]:
+          - img "Forbes Technology Council" [ref=f175e187]
+          - generic [ref=f175e188]:
+            - heading "Forbes Technology Council" [level=1] [ref=f175e190]
+            - generic [ref=f175e195]:
+              - generic [ref=f175e196]: COUNCIL POST
+              - text: "| Membership (fee-based)"
+            - generic [ref=f175e197]:
+              - link "Share on x" [ref=f175e198] [cursor=pointer]:
+                - /url: https://www.twitter.com/ForbesTechCncl
+              - link "Share on Linkedin" [ref=f175e201] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/forbestechcouncil
+              - link "Share on Globe" [ref=f175e204] [cursor=pointer]:
+                - /url: https://councils.forbes.com/forbestechcouncil?utm_source=forbes.com&utm_medium=referral&utm_campaign=forbes-links&utm_content=archive-homepage-link
+              - link "Share on Rss" [ref=f175e207] [cursor=pointer]:
+                - /url: https://www.forbes.com/councils/forbestechcouncil/feed/
+        - generic [ref=f175e213]:
+          - text: Forbes Technology Council is an invitation-only, fee-based organization comprised of leading CIOs, CTOs and technology executives. Find out if you qualify at
+          - link "Forbes Councils" [ref=f175e214] [cursor=pointer]:
+            - /url: https://councils.forbes.com/forbestechcouncil?utm_source=forbes.com&utm_medium=referral&utm_campaign=forbes-links&utm_content=archive-homepage-link
+          - text: . Questions about an article? Email
+          - link "feedback@forbescouncils.com" [ref=f175e215] [cursor=pointer]:
+            - /url: mailto:feedback@forbescouncils.com
+          - text: .
+      - generic [ref=f175e216]:
+        - generic [ref=f175e222]:
+          - generic [ref=f175e223]:
+            - button "latest" [disabled] [ref=f175e224] [cursor=pointer]
+            - button "popular" [ref=f175e225] [cursor=pointer]
+            - button "archive" [ref=f175e226] [cursor=pointer]
+          - generic [ref=f175e227]:
+            - generic [ref=f175e230]:
+              - generic [ref=f175e231]:
+                - link "article image":
+                  - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/dungeon-crawler-carls-7-storytelling-hacks-for-startup-founders/
+                  - img "article image" [ref=f175e232] [cursor=pointer]
+              - generic [ref=f175e233]:
+                - generic [ref=f175e234]:
+                  - generic [ref=f175e235]: 174 views
+                  - generic [ref=f175e236]: •
+                  - generic [ref=f175e237]: 17 hours ago
+                - heading [level=3] [ref=f175e238]:
+                  - link "Dungeon Crawler Carl’s 7 Storytelling Hacks For Startup Founders" [ref=f175e239] [cursor=pointer]:
+                    - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/dungeon-crawler-carls-7-storytelling-hacks-for-startup-founders/
+                - generic [ref=f175e240]:
+                  - paragraph [ref=f175e241]:
+                    - text: By
+                    - link "Rohit Jha" [ref=f175e242] [cursor=pointer]:
+                      - /url: https://www.forbes.com/councils/forbestechcouncil/people/rohitjha/
+                    - text: ","
+                  - paragraph [ref=f175e243]: Forbes Councils Member
+                - button "save article" [ref=f175e245] [cursor=pointer]
+            - generic [ref=f175e250]:
+              - generic [ref=f175e251]:
+                - link "article image":
+                  - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/how-hyperscale-infrastructure-sovereign-ai-and-quantum-computing-redefine-enterprise-strategy/
+                  - img "article image" [ref=f175e252] [cursor=pointer]
+              - generic [ref=f175e253]:
+                - generic [ref=f175e254]:
+                  - generic [ref=f175e255]: 579 views
+                  - generic [ref=f175e256]: •
+                  - generic [ref=f175e257]: 17 hours ago
+                - heading [level=3] [ref=f175e258]:
+                  - link "How Hyperscale Infrastructure, Sovereign AI And Quantum Computing Redefine Enterprise Strategy" [ref=f175e259] [cursor=pointer]:
+                    - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/how-hyperscale-infrastructure-sovereign-ai-and-quantum-computing-redefine-enterprise-strategy/
+                - generic [ref=f175e260]:
+                  - paragraph [ref=f175e261]:
+                    - text: By
+                    - link "Erdem Erkul" [ref=f175e262] [cursor=pointer]:
+                      - /url: https://www.forbes.com/councils/forbestechcouncil/people/erdemerkul/
+                    - text: ","
+                  - paragraph [ref=f175e263]: Forbes Councils Member
+                - button "save article" [ref=f175e265] [cursor=pointer]
+            - generic [ref=f175e270]:
+              - generic [ref=f175e271]:
+                - link "article image":
+                  - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/why-aidriven-inventory-optimization-frameworks-are-replacing-traditional-planning-models/
+                  - img "article image" [ref=f175e272] [cursor=pointer]
+              - generic [ref=f175e273]:
+                - generic [ref=f175e274]:
+                  - generic [ref=f175e275]: 43 views
+                  - generic [ref=f175e276]: •
+                  - generic [ref=f175e277]: 18 hours ago
+                - heading [level=3] [ref=f175e278]:
+                  - link "Why AI‑Driven Inventory Optimization Frameworks Are Replacing Traditional Planning Models" [ref=f175e279] [cursor=pointer]:
+                    - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/why-aidriven-inventory-optimization-frameworks-are-replacing-traditional-planning-models/
+                - generic [ref=f175e280]:
+                  - paragraph [ref=f175e281]:
+                    - text: By
+                    - link "Santanu Boral" [ref=f175e282] [cursor=pointer]:
+                      - /url: https://www.forbes.com/councils/forbestechcouncil/people/santanuboral/
+                    - text: ","
+                  - paragraph [ref=f175e283]: Forbes Councils Member
+                - button "save article" [ref=f175e285] [cursor=pointer]
+            - generic [ref=f175e288]:
+              - generic [ref=f175e291]:
+                - generic [ref=f175e292]:
+                  - generic [ref=f175e293]: 39 views
+                  - generic [ref=f175e294]: •
+                  - generic [ref=f175e295]: 18 hours ago
+                - heading [level=3] [ref=f175e296]:
+                  - link "The Market Is Ready For Foldables—But Not Yet Convinced" [ref=f175e297] [cursor=pointer]:
+                    - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/the-market-is-ready-for-foldables-but-not-yet-convinced/
+                - generic [ref=f175e298]:
+                  - paragraph [ref=f175e299]:
+                    - text: By
+                    - link "Mark Vena" [ref=f175e300] [cursor=pointer]:
+                      - /url: https://www.forbes.com/councils/forbestechcouncil/people/markvena1/
+                    - text: ","
+                  - paragraph [ref=f175e301]: Forbes Councils Member
+                - button "save article" [ref=f175e303] [cursor=pointer]
+              - generic [ref=f175e307]:
+                - text: Advertisement
+                - iframe [ref=f175e310]:
+                  - generic [ref=f198e1]:
+                    - iframe
+            - generic [ref=f175e314]:
+              - generic [ref=f175e315]:
+                - generic [ref=f175e316]: 22 views
+                - generic [ref=f175e317]: •
+                - generic [ref=f175e318]: 18 hours ago
+              - heading [level=3] [ref=f175e319]:
+                - link "Why AI Will Not Replace Your Best Salespeople—It Will Learn From Them" [ref=f175e320] [cursor=pointer]:
+                  - /url: https://www.forbes.com/councils/forbestechcouncil/2026/07/09/why-ai-will-not-replace-your-best-salespeople-it-will-learn-from-them/
+              - generic [ref=f175e321]:
+                - paragraph [ref=f175e322]:
+                  - text: By
+                  - link "Zornitza Stefanova" [ref=f175e323] [cursor=pointer]:
+                    - /url: https://www.forbes.com/councils/forbestechcouncil/people/zornitzastefanova/
+                  - text: ","
+                - paragraph [ref=f175e324]: Forbes Councils Member
+              - button "save article" [ref=f175e326] [cursor=pointer]
+            - button "More Articles" [ref=f175e330] [cursor=pointer]
+        - generic [ref=f175e332]:
+          - generic [ref=f175e333]:
+            - heading "Contributors" [level=3] [ref=f175e334]
+            - button "Collapse Contributors" [ref=f175e335] [cursor=pointer]
+          - generic [ref=f175e338]:
+            - link "Arian Nemati" [ref=f175e339] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/ariannemati/
+            - link "BJ Vander Linden" [ref=f175e341] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/bjvanderlinden/
+            - link "Avinash Tripathi" [ref=f175e343] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/avinashtripathi/
+            - link "MacKenzie Price" [ref=f175e345] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/mackenzieprice/
+            - link "Jamie Nguyen" [ref=f175e347] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/jamienguyen/
+            - link "Yuri Gubin" [ref=f175e349] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/yurigubin/
+            - link "Andrew Schultz" [ref=f175e351] [cursor=pointer]:
+              - /url: https://www.forbes.com/councils/forbestechcouncil/people/andrewschultz/
+            - button "See All (1991)" [ref=f175e353] [cursor=pointer]
+    - contentinfo [ref=f175e354]:
+      - generic [ref=f175e355]:
+        - generic [ref=f175e356]:
+          - link "Link to Forbes Homepage" [ref=f175e357] [cursor=pointer]:
+            - /url: https://www.forbes.com/
+          - generic [ref=f175e360]: © 2026 Forbes Media LLC. All Rights Reserved.
+        - list [ref=f175e361]:
+          - listitem [ref=f175e362]:
+            - link "AdChoices" [ref=f175e363] [cursor=pointer]:
+              - /url: https://youradchoices.com/control
+          - listitem [ref=f175e364]:
+            - link "Privacy Statement" [ref=f175e365] [cursor=pointer]:
+              - /url: https://www.forbes.com/fdc/privacy.html
+          - listitem [ref=f175e366]:
+            - link "Your Privacy Choices" [ref=f175e376] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f175e377]:
+            - link "Cookie Preferences" [ref=f175e379] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f175e380]:
+            - link "Digital Terms of Sale" [ref=f175e381] [cursor=pointer]:
+              - /url: https://www.forbes.com/digital-terms-of-sale/
+          - listitem [ref=f175e382]:
+            - link "Terms of Service" [ref=f175e383] [cursor=pointer]:
+              - /url: https://www.forbes.com/terms-and-conditions/
+          - listitem [ref=f175e384]:
+            - link "Contact Us" [ref=f175e385] [cursor=pointer]:
+              - /url: https://www.forbes.com/fdc/contact.html
+          - listitem [ref=f175e386]:
+            - link "Send Us Feedback" [ref=f175e387] [cursor=pointer]:
+              - /url: mailto:feedback@forbes.com
+          - listitem [ref=f175e388]:
+            - link "Report a Security Issue" [ref=f175e389] [cursor=pointer]:
+              - /url: https://www.forbes.com/contact/
+          - listitem [ref=f175e390]:
+            - link "Jobs At Forbes" [ref=f175e391] [cursor=pointer]:
+              - /url: https://www.forbes.com/sites/careers-at-forbes/
+          - listitem [ref=f175e392]:
+            - link "Reprints & Permissions" [ref=f175e393] [cursor=pointer]:
+              - /url: http://forbesreprints.magreprints.com/
+          - listitem [ref=f175e394]:
+            - link "Forbes Press Room" [ref=f175e395] [cursor=pointer]:
+              - /url: https://www.forbes.com/pr/
+          - listitem [ref=f175e396]:
+            - link "Advertise" [ref=f175e397] [cursor=pointer]:
+              - /url: https://www.forbes.com/connect/digital-ad-products/
+  - alert [ref=f175e398]

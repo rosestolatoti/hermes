@@ -1,0 +1,11 @@
+[     662ms] [WARNING] <link rel=preload> uses an unsupported `as` value @ https://hotmart.com/pt-br/marketplace:67
+[    2009ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sso.hotmart.com/signup?variant&embed&nologo&nofooter&transparent&locale=pt-br&service=https%3A%2F%2Fapp.hotmart.com%2F&isEmbed=true&element=modal&url=https://sso.hotmart.com/signup?variant&embed&nologo&nofooter&transparent&locale=pt-br&referrer=https://hotmart.com/pt-br/marketplace:0
+[    2009ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://sso.hotmart.com/signup?variant&embed&nologo&nofooter&transparent&locale=pt-br&service=https%3A%2F%2Fapp.hotmart.com%2F&isEmbed=true&element=modal&url=https://sso.hotmart.com/signup?variant&embed&nologo&nofooter&transparent&locale=pt-br&referrer=https://hotmart.com/pt-br/marketplace:0
+[    2017ms] [LOG] Tracking event api htm sent Response @ https://hotmart.com/s/_next/static/chunks/pages/_app-95acbf375b03d00b.js:70
+[    2139ms] [ERROR] dataGtmElement not found. Please inform dataGtmElement or use direct google tag manager @ https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:0
+[    2578ms] [LOG] Tracking event api htm sent Response @ https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:0
+[    2997ms] [LOG] Device Fingerprint: 96842255573808 @ https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:0
+[    3003ms] [ERROR] Error attaching device fingerprint to form: FingerprintError: Input field for device fingerprint not found
+    at new e (https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:1:130961)
+    at https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:1:348790
+    at https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:1:348934 @ https://sso.hotmart.com/themes/custom/js/custom.bundle.min.js?v=0.33.1:0

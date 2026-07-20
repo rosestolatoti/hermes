@@ -1,0 +1,46 @@
+[
+  {
+    "nome": "Gemini 2.5 Flash (Google AI Studio)",
+    "model": "gemini-2.5-flash",
+    "status": "RATE_LIMITED",
+    "tempo": 4.233503103256226,
+    "score": 0,
+    "erro": "Error code: 429 - [{'error': {'code': 429, 'message': \"Quota exceeded for quota metric 'API requests' and limit 'Request limit per minute for a region' of service 'generativelanguage.googleapis.com' for consumer 'project_number:1092908849028'.\", 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': "
+  },
+  {
+    "nome": "GLM 5.2 (NVIDIA NIM)",
+    "model": "z-ai/glm-5.2",
+    "status": "OK",
+    "tempo": 33.30869698524475,
+    "score": 0,
+    "total": 26,
+    "pct": 0.0,
+    "errors": 26,
+    "resposta_len": 2141,
+    "raw": "{\n  \"empresa\": \"ASSAÍ Atacadista\",\n  \"periodo_atual\": \"1T26\",\n  \"periodo_anterior\": \"1T25\",\n  \"unidade\": \"R$ Milhões\",\n  \"linhas\": [\n    {\"descricao\": \"Receita bruta\", \"valor_atual\": 20637, \"valor_anterior\": 20291, \"variacao_pct\": 1.7},\n    {\"descricao\": \"Deduções de vendas\", \"valor_atual\": -547, \"valor_anterior\": -528, \"variacao_pct\": 3.6},\n    {\"descricao\": \"Receita líquida\", \"valor_atual\": 20090, \"valor_anterior\": 19763, \"variacao_pct\": 1.7},\n    {\"descricao\": \"Custo das mercadorias vendidas\", \"valor_atual\": -15087, \"valor_anterior\": -14810, \"variacao_pct\": 1.9},\n    {\"descricao\": \"Lucro bruto\", \"valor_atual\": 5003, \"valor_anterior\": 4953, \"variacao_pct\": 1.0},\n    {\"descricao\": \"Margem bruta (%)\", \"valor_atual\": 24.9, \"valor_anterior\": 25.1, \"variacao_pct\": -0.2},\n    {\"descricao\": \"Despesas de vendas, gerais e administrativas\", \"valor_atual\": -1502, \"valor_anterior\": -1431, \"variacao_pct\": 5.0},\n    {\"descricao\": \"Outras despesas operacionais líquidas\", \"valor_atual\": -3, \"valor_anterior\": -2, \"variacao_pct\": 50.0},\n    {\"descricao\": \"EBITDA\", \"valor_atual\": 3498, \"valor_anterior\": 3520, \"variacao_pct\": -0.6},\n    {\"descricao\": \"Margem EBITDA (%)\", \"valor_atual\": 17.4, \"valor_anterior\": 17.8, \"variacao_pct\": -0.4},\n    {\"descricao\": \"Depreciação e amortização\", \"valor_atual\": -547, \"valor_anterior\": -528, \"variacao_pct\": 3.6},\n    {\"descricao\": \"EBIT\", \"valor_atual\": 2951, \"valor_anterior\": 2992, \"variacao_pct\": -1.4},\n    {\"descricao\": \"Margem EBIT (%)\", \"valor_atual\": 14.7, \"valor_anterior\": 15.1, \"variacao_pct\": -0.4},\n    {\"descricao\": \"Resultado financeiro líquido\", \"valor_atual\": -845, \"valor_anterior\": -712, \"variacao_pct\": 18.7},\n    {\"descricao\": \"Resultado antes dos impostos\", \"valor_atual\": 2106, \"valor_anterior\": 2280, \"variacao_pct\": -7.6},\n    {\"descricao\": \"Imposto de renda e contribuição social\", \"valor_atual\": -527, \"valor_anterior\": -570, \"variacao_pct\": -7.5},\n    {\"descricao\": \"Lucro líquido do período\", \"valor_atual\": 1579, \"valor_anterior\""
+  },
+  {
+    "nome": "Nemotron 3 Ultra 550B (NVIDIA NIM)",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "status": "BAD_REQUEST",
+    "tempo": 0.6758344173431396,
+    "score": 0,
+    "erro": "Error code: 400 - {'status': 400, 'title': 'Bad Request', 'detail': \"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\"}"
+  },
+  {
+    "nome": "DeepSeek V4 Pro (NVIDIA NIM)",
+    "model": "deepseek-ai/deepseek-v4-pro",
+    "status": "ERRO",
+    "tempo": 550.3689584732056,
+    "score": 0,
+    "erro": "Connection error."
+  },
+  {
+    "nome": "Minimax M2.7 (NVIDIA NIM)",
+    "model": "minimaxai/minimax-m2.7",
+    "status": "SEM_VISION",
+    "tempo": 128.02491188049316,
+    "score": 0,
+    "erro": "Error code: 500 - {'error': {'message': 'unknown variant `error: Received multimodal data but multimodal processing is not enabled. Use --enable-multimodal flag to enable multimodal processing.`, expected one of `eos`, `length`, `stop`, `error`, `cancelled`, `content_filter` at line 1 column 170', '"
+  }
+]

@@ -1,0 +1,967 @@
+Diagnóstico da Skill Atual (3-statement-model)
+Table
+Problema	Impacto no seu uso
+Zero scripts Python	Tudo é instrução para openpyxl. O agente fica "escrevendo" Excel em vez de calcular matematicamente
+Foco GAAP/SEC	Não tem CPC/IFRS Brasil, não conhece IRPJ/CSLL, não sabe de participações societárias
+Sem dicionário de fórmulas	Se pedir "índice de liquidez seca", o agente pode inventar ou consultar web (lento/impreciso)
+Sem validação automática	Não checa se Ativo = PL + Passivo automaticamente
+Sem gráficos	Não gera PNG/SVG para você visualizar
+Margem analysis opcional	Só calcula se o usuário pedir. Deveria ser automático
+
+
+
+
+Blueprint: Skill analista-financeiro-brasil
+Estrutura de arquivos que você vai criar no servidor:
+plain
+~/.hermes/skills/finance/analista-financeiro-brasil/
+├── skill.yaml                    # Metadados e ativação
+├── README.md                     # Workflow de execução obrigatório
+├── DICIONARIO_INDICADORES.md     # 100+ fórmulas IMUTÁVEIS
+├── CONVENCOES_BRASIL.md          # CPC, IRPJ, CSLL, participações
+├── VALIDACAO.md                  # Regras de sanity check automático
+├── GRAFICOS.md                   # Catálogo de 15 tipos de gráfico
+├── PROJECAO.md                   # Guidance, CAGR, projeção de cenários
+└── scripts/
+    ├── indicadores.py            # 100+ funções de cálculo (numpy/pandas)
+    ├── validador.py              # Validação matemática de DRE/BS/CF
+    ├── graficos.py               # Geração de PNG/PNG com matplotlib/seaborn
+    ├── projecao.py               # Projeção, guidance, sensibilidade
+    └── __init__.py
+
+
+    skill.yaml
+    ---
+name: analista-financeiro-brasil
+description: >
+  Análise financeira completa para contabilidade brasileira (CPC/IFRS).
+  100+ indicadores, EVA, múltiplos, projeção, guidance, gráficos executivos.
+  Validação matemática automática. Zero tolerância a alucinação numérica.
+version: 2.0.0
+author: Fabricio (custom)
+license: MIT
+platforms: [linux, macos, windows]
+metadata:
+  hermes:
+    tags: [finance, brasil, cpc, ifrs, indicadores, eva, multiplos, dre, balanco, fluxo-caixa, projecao, guidance]
+    related_skills: [excel-author, data-science]
+    required_tools: [vision_analyze, execute_code, read_file, write_file]
+    execution_mode: deterministic
+
+
+    README.md (Workflow Obrigatório)
+    # Analista Financeiro Brasil — Workflow de Execução
+
+## REGRA DE OURO: NUNCA DEIXE O LLM CALCULAR
+Toda matemática é feita por `scripts/indicadores.py` e `scripts/validador.py`.
+O LLM apenas orquestra: OCR → Script → Validação → Resposta.
+
+## FLUXO DE 4 PASSOS (nunca desvie)
+
+### PASSO 1: Extração OCR
+- Use `vision_analyze` com prompt: "Extraia TODOS os valores deste demonstrativo contábil brasileiro em tabela Markdown. Preserve vírgulas decimais. Indique se valores estão em milhares ou milhões."
+- Se o documento tiver mais de uma página, extraia página por página.
+
+### PASSO 2: Conversão para DataFrame
+- Use `execute_code` para rodar `scripts/validador.py::parse_dre_markdown()`
+- O script converte Markdown em pandas DataFrame com tipos numéricos float64.
+- Se houver ambiguidade (ex: "1.234" sem contexto), o script PARA e pergunta ao usuário.
+
+### PASSO 3: Cálculo e Validação
+- Execute `scripts/indicadores.py::calcular_todos()` → retorna dicionário com 100+ indicadores.
+- Execute `scripts/validador.py::validar_integridade()` → checa:
+  - Ativo = Passivo + PL
+  - EBITDA = EBIT + D&A
+  - FCO = Lucro Líquido + D&A - ΔWC
+  - Sinais corretos (despesa positiva no DRE)
+- Se qualquer check falhar, o script retorna `ERRO_INTEGRIDADE` e o agente NÃO responde até o usuário confirmar.
+
+### PASSO 4: Entrega
+- Gera planilha Excel (.xlsx) com fórmulas reais (não valores hardcoded).
+- Gera gráficos PNG em `~/.hermes/output/`.
+- Responde no WhatsApp com:
+  1. Tabela resumo dos indicadores principais
+  2. Análise textual profissional (tendências, alertas)
+  3. Caminho dos arquivos para download
+
+
+  DICIONARIO_INDICADORES.md (Amostra dos 100+)
+Aqui está o core. O agente carrega isso no contexto. Nenhuma fórmula é gerada pelo LLM.
+
+# Dicionário de Indicadores — Contabilidade Brasil
+
+## 1. INDICADORES DE LIQUIDEZ (7)
+| Indicador | Fórmula | Interpretação |
+|-----------|---------|---------------|
+| Liquidez Corrente (LC) | AC / PC | &gt;1 = pode pagar curto prazo |
+| Liquidez Seca (LS) | (AC - Estoque) / PC | &gt;1 = liquidez sem vender estoque |
+| Liquidez Imediata (LI) | (Caixa + Bancos + Aplicações) / PC | Capacidade de pagar com dinheiro na mão |
+| Liquidez Geral (LG) | (AC + RLP) / (PC + ELP) | Visão total de curto e longo prazo |
+| Solvência Geral (SG) | Ativo Total / (Passivo Exigível) | &gt;1 = patrimônio positivo |
+| Grau de Solvência (GS) | PL / Ativo Total | % do ativo financiado por capital próprio |
+| Cobertura de Caixa (CC) | FCO / Dividendos | Capacidade de pagar dividendos com caixa operacional |
+
+## 2. INDICADORES DE ATIVIDADE / PRAZO MÉDIO (6)
+| Indicador | Fórmula | Unidade |
+|-----------|---------|---------|
+| Prazo Médio de Recebimento (PMR) | (Clientes / Vendas Líquidas) × 360 | dias |
+| Prazo Médio de Pagamento (PMP) | (Fornecedores / CMV) × 360 | dias |
+| Prazo Médio de Renovação de Estoque (PMRE) | (Estoque / CMV) × 360 | dias |
+| Ciclo de Caixa (CC) | PMRE + PMR - PMP | dias |
+| Giro do Ativo (GA) | Vendas Líquidas / Ativo Total | vezes |
+| Giro do PL (GPL) | Vendas Líquidas / PL | vezes |
+
+## 3. INDICADORES DE ENDIVIDAMENTO (8)
+| Indicador | Fórmula | Interpretação |
+|-----------|---------|---------------|
+| Endividamento Geral (EG) | (Passivo Circulante + Passivo Não Circulante) / PL | Quanto de terceiros por 1 de próprio |
+| Endividamento de Curto Prazo (ECP) | PC / PL | Dependência de curto prazo |
+| Endividamento de Longo Prazo (ELP) | PNC / PL | Dependência de longo prazo |
+| Composição do Endividamento (CE) | PC / (PC + PNC) | % da dívida que vence em curto prazo |
+| Participação de Capital de Terceiros (PCT) | (PC + PNC) / (PC + PNC + PL) | % do passivo+PL que é de terceiros |
+| Índice de Garantia da Dívida (IGD) | Ativo Total / (PC + PNC) | Quanto de ativo garante cada 1 de dívida |
+| Cobertura de Juros (CJ) | EBIT / Despesas Financeiras | Quantas vezes o EBIT cobre os juros |
+| Cobertura de Dívida com FCO | FCO / (PC + PNC) | Capacidade de amortizar dívida com caixa |
+
+## 4. INDICADORES DE RENTABILIDADE (12)
+| Indicador | Fórmula | Nota |
+|-----------|---------|------|
+| Margem Bruta (MB) | Lucro Bruto / Receita Líquida × 100 | |
+| Margem EBITDA (MEBITDA) | EBITDA / Receita Líquida × 100 | |
+| Margem EBIT (MEBIT) | EBIT / Receita Líquida × 100 | |
+| Margem Operacional (MO) | Resultado Operacional / RL × 100 | |
+| Margem Líquida (ML) | Lucro Líquido / RL × 100 | |
+| ROE (Return on Equity) | LL / PL Médio × 100 | Usar PL médio = (início + fim)/2 |
+| ROA (Return on Assets) | LL / Ativo Médio × 100 | |
+| ROIC (Return on Invested Capital) | NOPAT / (PL + Dívida Líquida) × 100 | NOPAT = EBIT × (1 - Taxa) |
+| ROCE | EBIT / Capital Empregado × 100 | Capital Empregado = Ativo - PC |
+| Giro do Ativo | Vendas / Ativo Médio | |
+| Retorno sobre Vendas (RSV) | LL / Vendas × 100 | |
+| EBITDA / FCO | EBITDA / FCO | Qualidade do lucro |
+
+## 5. EVA — ECONOMIC VALUE ADDED (4)
+| Indicador | Fórmula |
+|-----------|---------|
+| EVA | NOPAT - (Capital Investido × WACC) |
+| NOPAT | EBIT × (1 - Taxa de IR Efetiva) |
+| Capital Investido | PL + Dívida Líquida (ou Ativo - PC) |
+| Spread EVA | ROIC - WACC |
+
+## 6. MÚLTIPLOS DE MERCADO (8)
+| Múltiplo | Fórmula | Uso |
+|----------|---------|-----|
+| P/L (Price/Earnings) | Preço da Ação / LL por Ação | Preço pago por cada real de lucro |
+| P/VP (Price/Book) | Preço / VPA | Preço vs patrimônio |
+| P/EBITDA | EV / EBITDA | Valor da empresa vs geração de caixa |
+| P/Receita | EV / Receita Líquida | Para empresas sem lucro |
+| EV/EBIT | EV / EBIT | Valor vs lucro operacional |
+| EV/FCF | EV / FCO Livre | Valor vs caixa livre |
+| Dividend Yield | Dividendo por Ação / Preço × 100 | Retorno em dividendos |
+| Payout | Dividendos / Lucro Líquido × 100 | % do lucro distribuída |
+
+## 7. INDICADORES DE EFICIÊNCIA OPERACIONAL (6)
+| Indicador | Fórmula |
+|-----------|---------|
+| Capex / Depreciação | Capex / D&A | Substituindo ativos? |
+| Capex / FCO | Capex / FCO | Sustentabilidade do investimento |
+| D&A / Receita | D&A / RL | Intensidade de capital |
+| Despesas Administrativas / RL | | |
+| Despesas Comerciais / RL | | |
+| Despesas Financeiras / RL | | |
+
+## 8. INDICADORES DE CRESCIMENTO (5)
+| Indicador | Fórmula |
+|-----------|---------|
+| CAGR Receita | (Rec_Final / Rec_Inicial)^(1/n) - 1 |
+| CAGR Lucro | (LL_Final / LL_Inicial)^(1/n) - 1 |
+| CAGR EBITDA | idem |
+| Crescimento YoY Receita | (Rec_t / Rec_t-1) - 1 |
+| Crescimento YoY Lucro | (LL_t / LL_t-1) - 1 |
+
+## 9. INDICADORES DE QUALIDADE DO RESULTADO (5)
+| Indicador | Fórmula | Alerta |
+|-----------|---------|--------|
+| Accrual / FCO | (LL - FCO) / Ativo Médio | &gt;0.1 = lucro não virou caixa |
+| FCO / LL | | &lt;1 = lucro de baixa qualidade |
+| EBITDA / EBIT | | Muito alto = D&A muito alto |
+| Resultado Não Operacional / LL | | Alto = dependência de ganhos extraordinários |
+| Provisões / LL | | Alto = gerenciamento de resultados |
+
+## 10. INDICADORES DE GOODWILL / INTANGÍVEIS (4)
+| Indicador | Fórmula |
+|-----------|---------|
+| Goodwill / PL | Goodwill / PL × 100 | &gt;50% = risco de impairment |
+| Intangíveis / Ativo Total | | |
+| Amortização de Intangíveis / EBIT | | |
+| Teste de Impairment (simplificado) | Valor em Uso vs Valor Contábil | |
+
+## 11. INDICADORES SETORIAIS / ESPECÍFICOS (10+)
+| Indicador | Fórmula | Setor |
+|-----------|---------|-------|
+| Churn Rate | Clientes perdidos / Base | SaaS |
+| MRR / ARR | Receita recorrente mensal/anual | SaaS |
+| NRR (Net Revenue Retention) | (ARR_inicial + expansão - contração) / ARR_inicial | SaaS |
+| ARPU | Receita / Usuários | Telecom |
+| Capex / Subscriber | | Telecom |
+| Same Store Sales | Vendas lojas comparáveis | Varejo |
+| GMV / Take Rate | | Marketplace |
+| NPL (Non Performing Loans) | | Bancos |
+| Cost to Income | Despesas Operacionais / Receita Operacional | Bancos |
+| Reserves / NPL | | Bancos |
+
+## 12. INDICADORES DE SUSTENTABILIDADE DA DÍVIDA (4)
+| Indicador | Fórmula |
+|-----------|---------|
+| Dívida Líquida / EBITDA | |
+| Dívida Bruta / EBITDA | |
+| FCO / Serviço da Dívida (Juros + Principal) | |
+| Prazo Médio da Dívida | |
+
+## 13. INDICADORES DE TRIBUTAÇÃO (4)
+| Indicador | Fórmula |
+|-----------|---------|
+| Carga Tributária Efetiva | (IRPJ + CSLL + Outros) / LL antes do IR |
+| IRPJ Efetivo | IRPJ / LAIR |
+| CSLL Efetivo | CSLL / LAIR |
+| Adiamento Tributário (Diferido) | Passivo Tributário Diferido / Ativo Total |
+
+## 14. INDICADORES DE MARKET SHARE / COMPETITIVOS (3)
+| Indicador | Fórmula |
+|-----------|---------|
+| Market Share | Receita Empresa / Receita Setor |
+| EBITDA Margin vs Peer | |
+| ROE vs Peer | |
+
+## 15. INDICADORES DE PROJEÇÃO / GUIDANCE (5)
+| Indicador | Fórmula |
+|-----------|---------|
+| Guidance Beat/Miss | (Realizado - Guidance) / Guidance |
+| Consenso vs Real | |
+| Taxa de Crescimento Guidance | |
+| EBITDA Guidance Margin | |
+| FCO Guidance Conversion | |
+
+TOTAL: 80+ indicadores hardcoded + 20+ variantes setoriais = **100+**
+
+scripts/indicadores.py (Core Matemático)
+"""
+indicadores.py — Cálculo de 100+ indicadores financeiros brasileiros.
+ZERO uso de LLM para matemática. Tudo é float64 via numpy/pandas.
+"""
+import pandas as pd
+import numpy as np
+from typing import Dict, Any, Optional
+
+def calcular_todos(dre: pd.DataFrame, balanco: pd.DataFrame, 
+                   fluxo_caixa: pd.DataFrame, 
+                   mercado: Optional[Dict] = None,
+                   wacc: float = 0.10) -> Dict[str, Any]:
+    """
+    dre: DataFrame com colunas padronizadas (Receita_Liquida, CMV, etc.)
+    balanco: DataFrame com Ativo, Passivo, PL
+    fluxo_caixa: DataFrame com FCO, FCI, FCF
+    mercado: dict opcional com Preco_Acao, Num_Acoes, EV
+    wacc: WACC para cálculo de EVA
+    """
+    resultados = {}
+    
+    # === 1. LIQUIDEZ ===
+    ac = balanco.get('Ativo_Circulante', 0)
+    pc = balanco.get('Passivo_Circulante', 0)
+    estoque = balanco.get('Estoque', 0)
+    caixa = balanco.get('Caixa_Equivalentes', 0)
+    bancos = balanco.get('Bancos', 0)
+    aplicacoes = balanco.get('Aplicacoes', 0)
+    rlp = balanco.get('Realizavel_Longo_Prazo', 0)
+    elp = balanco.get('Passivo_Nao_Circulante', 0)
+    ativo_total = balanco.get('Ativo_Total', 0)
+    pl = balanco.get('Patrimonio_Liquido', 0)
+    
+    resultados['liquidez_corrente'] = ac / pc if pc != 0 else np.inf
+    resultados['liquidez_seca'] = (ac - estoque) / pc if pc != 0 else np.inf
+    resultados['liquidez_imediata'] = (caixa + bancos + aplicacoes) / pc if pc != 0 else np.inf
+    resultados['liquidez_geral'] = (ac + rlp) / (pc + elp) if (pc + elp) != 0 else np.inf
+    resultados['solvencia_geral'] = ativo_total / (pc + elp) if (pc + elp) != 0 else np.inf
+    resultados['grau_solvencia'] = pl / ativo_total if ativo_total != 0 else 0
+    
+    # === 2. ATIVIDADE / PRAZO MÉDIO ===
+    clientes = balanco.get('Clientes', 0)
+    fornecedores = balanco.get('Fornecedores', 0)
+    receita_liquida = dre.get('Receita_Liquida', 0)
+    cmv = dre.get('CMV', 0)
+    
+    resultados['pmr'] = (clientes / receita_liquida) * 360 if receita_liquida != 0 else 0
+    resultados['pmp'] = (fornecedores / cmv) * 360 if cmv != 0 else 0
+    resultados['pmre'] = (estoque / cmv) * 360 if cmv != 0 else 0
+    resultados['ciclo_caixa'] = resultados['pmre'] + resultados['pmr'] - resultados['pmp']
+    resultados['giro_ativo'] = receita_liquida / ativo_total if ativo_total != 0 else 0
+    
+    # === 3. ENDIVIDAMENTO ===
+    divida_curto = balanco.get('Divida_Curto_Prazo', 0)
+    divida_longo = balanco.get('Divida_Longo_Prazo', 0)
+    divida_total = divida_curto + divida_longo
+    divida_liquida = divida_total - caixa
+    
+    resultados['endividamento_geral'] = divida_total / pl if pl != 0 else np.inf
+    resultados['divida_liquida_pl'] = divida_liquida / pl if pl != 0 else np.inf
+    resultados['composicao_endividamento'] = divida_curto / divida_total if divida_total != 0 else 0
+    resultados['cobertura_juros'] = dre.get('EBIT', 0) / dre.get('Despesas_Financeiras', 1)
+    
+    # === 4. RENTABILIDADE ===
+    lucro_bruto = dre.get('Lucro_Bruto', 0)
+    ebitda = dre.get('EBITDA', 0)
+    ebit = dre.get('EBIT', 0)
+    ll = dre.get('Lucro_Liquido', 0)
+    pl_medio = (balanco.get('PL_Inicial', pl) + pl) / 2
+    ativo_medio = (balanco.get('Ativo_Inicial', ativo_total) + ativo_total) / 2
+    
+    resultados['margem_bruta'] = (lucro_bruto / receita_liquida * 100) if receita_liquida != 0 else 0
+    resultados['margem_ebitda'] = (ebitda / receita_liquida * 100) if receita_liquida != 0 else 0
+    resultados['margem_ebit'] = (ebit / receita_liquida * 100) if receita_liquida != 0 else 0
+    resultados['margem_liquida'] = (ll / receita_liquida * 100) if receita_liquida != 0 else 0
+    resultados['roe'] = (ll / pl_medio * 100) if pl_medio != 0 else 0
+    resultados['roa'] = (ll / ativo_medio * 100) if ativo_medio != 0 else 0
+    
+    # NOPAT e ROIC
+    taxa_ir = dre.get('IRPJ_CSLL', 0) / dre.get('LAIR', 1) if dre.get('LAIR', 0) != 0 else 0.34
+    nopat = ebit * (1 - taxa_ir)
+    capital_investido = pl + divida_liquida
+    resultados['nopat'] = nopat
+    resultados['roic'] = (nopat / capital_investido * 100) if capital_investido != 0 else 0
+    
+    # === 5. EVA ===
+    eva = nopat - (capital_investido * wacc)
+    resultados['eva'] = eva
+    resultados['spread_eva'] = resultados['roic'] - (wacc * 100)
+    
+    # === 6. MÚLTIPLOS (se mercado fornecido) ===
+    if mercado:
+        preco = mercado.get('Preco_Acao', 0)
+        num_acoes = mercado.get('Num_Acoes', 1)
+        ev = mercado.get('EV', 0)
+        lpa = ll / num_acoes if num_acoes != 0 else 0
+        vpa = pl / num_acoes if num_acoes != 0 else 0
+        
+        resultados['p_l'] = preco / lpa if lpa != 0 else 0
+        resultados['p_vp'] = preco / vpa if vpa != 0 else 0
+        resultados['ev_ebitda'] = ev / ebitda if ebitda != 0 else 0
+        resultados['ev_ebit'] = ev / ebit if ebit != 0 else 0
+        resultados['dividend_yield'] = (mercado.get('Dividendo_Acao', 0) / preco * 100) if preco != 0 else 0
+    
+    # === 7. GOODWILL ===
+    goodwill = balanco.get('Goodwill', 0)
+    intangiveis = balanco.get('Intangiveis', 0)
+    resultados['goodwill_pl'] = (goodwill / pl * 100) if pl != 0 else 0
+    resultados['intangiveis_ativo'] = (intangiveis / ativo_total * 100) if ativo_total != 0 else 0
+    
+    # === 8. FCO / QUALIDADE DO RESULTADO ===
+    fco = fluxo_caixa.get('FCO', 0)
+    resultados['fco_ll'] = fco / ll if ll != 0 else 0
+    resultados['accrual_ratio'] = (ll - fco) / ativo_medio if ativo_medio != 0 else 0
+    
+    # === 9. CRESCIMENTO (se houver histórico) ===
+    if 'Receita_Liquida_Anterior' in dre:
+        rec_ant = dre['Receita_Liquida_Anterior']
+        resultados['crescimento_receita'] = (receita_liquida / rec_ant - 1) * 100 if rec_ant != 0 else 0
+    
+    # Arredondar apenas na apresentação, manter precisão nos cálculos
+    return resultados
+
+def classificar_risco(indicadores: Dict) -> str:
+    """Classificação automática de saúde financeira."""
+    alertas = []
+    
+    if indicadores.get('liquidez_corrente', 1) < 1:
+        alertas.append("LIQUIDEZ: Corrente < 1 — risco de default de curto prazo")
+    if indicadores.get('divida_liquida_pl', 0) > 1:
+        alertas.append("ENDIVIDAMENTO: DL/PL > 1 — alavancagem excessiva")
+    if indicadores.get('cobertura_juros', 0) < 1.5:
+        alertas.append("COBERTURA: EBIT/Juros < 1.5 — dificuldade de pagar juros")
+    if indicadores.get('roic', 0) < 8:
+        alertas.append("RENTABILIDADE: ROIC < 8% — destruição de valor")
+    if indicadores.get('eva', 0) < 0:
+        alertas.append("EVA: Negativo — empresa destrói valor, não cria")
+    if indicadores.get('goodwill_pl', 0) > 50:
+        alertas.append("GOODWILL: >50% do PL — risco elevado de impairment")
+    if indicadores.get('accrual_ratio', 0) > 0.1:
+        alertas.append("QUALIDADE: Accrual alto — lucro não virou caixa")
+    
+    return " | ".join(alertas) if alertas else "✓ TODOS OS INDICADORES SAUDÁVEIS"
+
+
+    scripts/validador.py (Zero Tolerância a Erro)
+"""
+validador.py — Validação matemática automática.
+Se falhar, o agente NÃO entrega resultado. Pede confirmação humana.
+"""
+import pandas as pd
+
+def validar_integridade(dre: pd.DataFrame, balanco: pd.DataFrame, 
+                        fluxo_caixa: pd.DataFrame) -> Dict:
+    erros = []
+    
+    # 1. BALANÇO EQUILIBRADO
+    ativo = balanco.get('Ativo_Total', 0)
+    passivo_pl = balanco.get('Passivo_Total', 0) + balanco.get('Patrimonio_Liquido', 0)
+    if abs(ativo - passivo_pl) > 0.01:
+        erros.append(f"BALANÇO: Ativo ({ativo}) != Passivo + PL ({passivo_pl})")
+    
+    # 2. EBITDA = EBIT + D&A
+    ebitda_calc = dre.get('EBIT', 0) + dre.get('Depreciacao_Amortizacao', 0)
+    if abs(dre.get('EBITDA', 0) - ebitda_calc) > 0.01:
+        erros.append(f"EBITDA: Declarado ({dre.get('EBITDA')}) != EBIT + D&A ({ebitda_calc})")
+    
+    # 3. LL = LAIR - IRPJ - CSLL
+    ll_calc = dre.get('LAIR', 0) - dre.get('IRPJ', 0) - dre.get('CSLL', 0)
+    if abs(dre.get('Lucro_Liquido', 0) - ll_calc) > 0.01:
+        erros.append(f"LL: Declarado ({dre.get('Lucro_Liquido')}) != LAIR - Tributos ({ll_calc})")
+    
+    # 4. FCO = LL + D&A - ΔWC + ΔOutros
+    # Simplificado: verificar se FCO é positivo quando LL é positivo (sanity check)
+    if dre.get('Lucro_Liquido', 0) > 0 and fluxo_caixa.get('FCO', 0) < 0:
+        erros.append("FCO: Lucro positivo mas FCO negativo — verificar ΔWC")
+    
+    # 5. SINAIS
+    if dre.get('CMV', 0) < 0:
+        erros.append("SINAL: CMV negativo — no Brasil, despesas são positivas no DRE")
+    if dre.get('Despesas_Administrativas', 0) < 0:
+        erros.append("SINAL: Despesas Administrativas negativas")
+    
+    # 6. GOODWILL vs PL
+    if balanco.get('Goodwill', 0) > balanco.get('Patrimonio_Liquido', 0):
+        erros.append("GOODWILL: Maior que PL — patrimônio negativo sem goodwill?")
+    
+    return {
+        'valido': len(erros) == 0,
+        'erros': erros,
+        'severidade': 'CRITICA' if erros else 'OK'
+    }
+scripts/graficos.py
+import matplotlib.pyplot as plt
+import seaborn as sns
+import os
+
+def gerar_dashboard(indicadores: dict, output_dir: str = "~/.hermes/output"):
+    os.makedirs(output_dir, exist_ok=True)
+    
+    # 1. Waterfall EBITDA
+    fig, ax = plt.subplots(figsize=(10, 6))
+    # ... código waterfall ...
+    plt.savefig(f"{output_dir}/waterfall_ebitda.png", dpi=300, bbox_inches='tight')
+    
+    # 2. Radar de Indicadores
+    # 3. Evolução de Margens
+    # 4. Composição da Dívida
+    # 5. EVA ao longo do tempo
+
+     DICIONÁRIO COMPLETO — SKILL ANALISTA FINANCEIRO BRASIL v2.0                  ║
+║              Abreviações, Siglas e Fontes de Dados (DRE / BP / CF)                   ║
+╚══════════════════════════════════════════════════════════════════════════════════════╝
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 1: BALANÇO PATRIMONIAL — ATIVO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+AC          = Ativo Circulante                          (Balanço Patrimonial)
+ANC         = Ativo Não Circulante                      (Balanço Patrimonial)
+AT          = Ativo Total                               (Balanço Patrimonial)
+CAIXA       = Caixa e Equivalentes de Caixa             (Balanço Patrimonial)
+BANCOS      = Contas Bancárias (movimentação)           (Balanço Patrimonial)
+APLIC       = Aplicações Financeiras de Curto Prazo     (Balanço Patrimonial)
+CLIENTES    = Contas a Receber de Clientes              (Balanço Patrimonial)
+ESTOQUE     = Estoque / Mercadorias para Revenda        (Balanço Patrimonial)
+ADIANTAMENTOS = Adiantamentos a Fornecedores            (Balanço Patrimonial)
+IMPOSTOS_REC  = Impostos a Recuperar / Créditos Tributários (Balanço Patrimonial)
+RLP         = Realizável a Longo Prazo                  (Balanço Patrimonial)
+INVEST      = Investimentos (participações societárias) (Balanço Patrimonial)
+IMOB        = Imobilizado (tangible fixed assets)       (Balanço Patrimonial)
+INTANG      = Intangível (marcas, patentes, software)   (Balanço Patrimonial)
+GOODWILL    = Ágio / Goodwill (excesso de valor pago)   (Balanço Patrimonial)
+DIFERIDO    = Ativo Diferido (despesas pré-operacionais)(Balanço Patrimonial)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 2: BALANÇO PATRIMONIAL — PASSIVO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+PC          = Passivo Circulante                        (Balanço Patrimonial)
+PNC         = Passivo Não Circulante                    (Balanço Patrimonial)
+PE          = Passivo Exigível (PC + PNC)               (Balanço Patrimonial)
+PT          = Passivo Total                             (Balanço Patrimonial)
+FORNECEDORES = Fornecedores / Contas a Pagar            (Balanço Patrimonial)
+EMPREST_CP  = Empréstimos e Financiamentos de Curto Prazo (Balanço Patrimonial)
+DEBENTURES_CP = Debêntures de Curto Prazo               (Balanço Patrimonial)
+TRIBUTOS_CP = Impostos e Tributos a Pagar (curto)       (Balanço Patrimonial)
+SALARIOS    = Salários e Encargos a Pagar               (Balanço Patrimonial)
+PROVISOES_CP = Provisões para Contingências (curto)     (Balanço Patrimonial)
+EMPREST_LP  = Empréstimos e Financiamentos de Longo Prazo (Balanço Patrimonial)
+DEBENTURES_LP = Debêntures de Longo Prazo               (Balanço Patrimonial)
+TRIBUTOS_LP = Impostos Diferidos (passivo)              (Balanço Patrimonial)
+PROVISOES_LP = Provisões para Contingências (longo)     (Balanço Patrimonial)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 3: BALANÇO PATRIMONIAL — PATRIMÔNIO LÍQUIDO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+PL          = Patrimônio Líquido                        (Balanço Patrimonial)
+CAPITAL     = Capital Social Realizado                  (Balanço Patrimonial)
+RESERVAS    = Reservas de Capital / Lucros / Reavaliação (Balanço Patrimonial)
+AJUSTES_PL  = Ajustes de Avaliação Patrimonial          (Balanço Patrimonial)
+PREJ_ACUM   = Prejuízos Acumulados                      (Balanço Patrimonial)
+LL_ACUM     = Lucros / Prejuízos Acumulados             (Balanço Patrimonial)
+DIVIDENDOS  = Dividendos a Pagar / Propostos            (Balanço Patrimonial)
+TREASURY    = Ações em Tesouraria (buyback)             (Balanço Patrimonial)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 4: DEMONSTRAÇÃO DO RESULTADO DO EXERCÍCIO (DRE)
+═══════════════════════════════════════════════════════════════════════════════════════
+
+RB          = Receita Bruta                             (DRE)
+IPI_PIS_COFINS = Deduções de Impostos sobre Receita     (DRE)
+ICMS        = ICMS sobre Vendas                         (DRE)
+RL          = Receita Líquida                           (DRE)
+CMV         = Custo das Mercadorias Vendidas            (DRE)
+CPV         = Custo dos Produtos Vendidos               (DRE)
+CSP         = Custo dos Serviços Prestados              (DRE)
+LB          = Lucro Bruto                               (DRE)
+DESP_VENDAS = Despesas com Vendas / Comerciais          (DRE)
+DESP_GA     = Despesas Gerais e Administrativas         (DRE)
+DESP_RD     = Despesas com Pesquisa e Desenvolvimento   (DRE)
+DESP_DEPRE  = Depreciação e Amortização (no DRE)        (DRE)
+DESP_PESSOAL = Despesas com Pessoal                     (DRE)
+DESP_LOG    = Despesas Logísticas / Frete               (DRE)
+DESP_MARK   = Despesas de Marketing / Publicidade       (DRE)
+DESP_OUTRAS = Outras Despesas Operacionais              (DRE)
+RESULT_EQUIV = Resultado de Equivalência Patrimonial    (DRE)
+RESULT_ALIEN = Resultado de Alienação de Ativos         (DRE)
+LAJIR       = Lucro Antes dos Juros e Imposto de Renda  (DRE)
+EBITDA      = Lucro Operacional antes de Juros, Impostos, Depreciação e Amortização (DRE)
+EBITDA_AJ   = EBITDA Ajustado (exclui itens não recorrentes) (DRE)
+EBIT        = Lucro Operacional antes de Juros e Impostos (DRE)
+REC_FIN     = Receitas Financeiras                      (DRE)
+DESP_FIN    = Despesas Financeiras / Juros              (DRE)
+RES_FIN_LIQ = Resultado Financeiro Líquido              (DRE)
+LAIR        = Lucro antes do Imposto de Renda           (DRE)
+IRPJ        = Imposto de Renda sobre Pessoa Jurídica    (DRE)
+CSLL        = Contribuição Social sobre o Lucro Líquido (DRE)
+IR_CSLL     = IRPJ + CSLL (tributos sobre lucro)        (DRE)
+LL          = Lucro Líquido do Período / Exercício      (DRE)
+LL_CONT     = Lucro Líquido Continuado                  (DRE)
+LL_DESC     = Lucro Líquido Descontinuado               (DRE)
+JCP         = Juros sobre Capital Próprio               (DRE)
+DIVIDENDO_MIN = Dividendo Mínimo Obrigatório            (DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 5: DEMONSTRAÇÃO DOS FLUXOS DE CAIXA (DFC)
+═══════════════════════════════════════════════════════════════════════════════════════
+
+FCO         = Fluxo de Caixa Operacional                (DFC)
+FCO_LIVRE   = Fluxo de Caixa Operacional Livre (FCO - Capex) (DFC)
+FCO_ADJ     = Fluxo de Caixa Operacional Ajustado       (DFC)
+FCI         = Fluxo de Caixa de Investimento            (DFC)
+CAPEX       = Capital Expenditure / Aquisição de Imobilizado (DFC)
+AQUISICOES  = Aquisições de Empresas / Controladas      (DFC)
+VENDA_ATIVOS = Venda de Ativos / Desinvestimentos       (DFC)
+FCF         = Fluxo de Caixa de Financiamento           (DFC)
+DIVIDENDOS_PG = Dividendos Pagos                        (DFC)
+JUROS_PG    = Juros Pagos                               (DFC)
+AMORTIZ_DIV = Amortização de Dívida / Principal         (DFC)
+CAPTACAO    = Captação de Empréstimos / Financiamentos  (DFC)
+CAPTACAO_ACOES = Aumento de Capital / Emissão de Ações  (DFC)
+COMPRA_ACOES = Recompra de Ações (buyback)              (DFC)
+FCA         = Fluxo de Caixa de Aplicação (FCO + FCI + FCF) (DFC)
+VARIACAO_CAIXA = Variação Líquida do Caixa no Período   (DFC)
+CAIXA_INI   = Caixa no Início do Período                (DFC)
+CAIXA_FIM   = Caixa no Final do Período                 (DFC)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 6: INDICADORES DE LIQUIDEZ
+═══════════════════════════════════════════════════════════════════════════════════════
+
+LC          = Liquidez Corrente = AC / PC               (AC e PC do BP)
+LS          = Liquidez Seca = (AC - ESTOQUE) / PC       (AC, ESTOQUE, PC do BP)
+LI          = Liquidez Imediata = (CAIXA + BANCOS + APLIC) / PC  (BP)
+LG          = Liquidez Geral = (AC + RLP) / (PC + ELP)  (BP)
+SG          = Solvência Geral = AT / PE                 (BP)
+GS          = Grau de Solvência = PL / AT               (BP)
+CC          = Cobertura de Caixa = FCO / DIVIDENDOS     (DFC e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 7: INDICADORES DE ATIVIDADE / PRAZO MÉDIO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+PMR         = Prazo Médio de Recebimento = (CLIENTES / RL) × 360  (BP e DRE)
+PMP         = Prazo Médio de Pagamento = (FORNECEDORES / CMV) × 360  (BP e DRE)
+PMRE        = Prazo Médio de Renovação de Estoque = (ESTOQUE / CMV) × 360  (BP e DRE)
+PMF         = Prazo Médio de Fabricação (indústria)    (BP e DRE)
+PMV         = Prazo Médio de Venda                       (BP e DRE)
+CC          = Ciclo de Caixa = PMRE + PMR - PMP        (BP e DRE)
+CC_FIN      = Ciclo de Caixa Financeiro = PMRE + PMR - PMP  (BP e DRE)
+GA          = Giro do Ativo = RL / AT                  (BP e DRE)
+GPL         = Giro do Patrimônio Líquido = RL / PL     (BP e DRE)
+GEST        = Giro do Estoque = CMV / ESTOQUE          (BP e DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 8: INDICADORES DE ENDIVIDAMENTO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+EG          = Endividamento Geral = (PC + PNC) / PL      (BP)
+ECP         = Endividamento de Curto Prazo = PC / PL     (BP)
+ELP         = Endividamento de Longo Prazo = PNC / PL    (BP)
+CE          = Composição do Endividamento = PC / (PC + PNC)  (BP)
+PCT         = Participação de Capital de Terceiros = (PC + PNC) / (PC + PNC + PL)  (BP)
+IGD         = Índice de Garantia da Dívida = AT / (PC + PNC)  (BP)
+CJ          = Cobertura de Juros = EBIT / DESP_FIN       (DRE)
+CD_FCO      = Cobertura de Dívida com FCO = FCO / (PC + PNC)  (DFC e BP)
+DL_EBITDA   = Dívida Líquida / EBITDA = (DIVIDA_TOTAL - CAIXA) / EBITDA  (BP e DRE)
+DB_EBITDA   = Dívida Bruta / EBITDA = DIVIDA_TOTAL / EBITDA  (BP e DRE)
+NET_LEV     = Net Leverage = DL_EBITDA                 (BP e DRE)
+GROSS_LEV   = Gross Leverage = DB_EBITDA               (BP e DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 9: INDICADORES DE RENTABILIDADE
+═══════════════════════════════════════════════════════════════════════════════════════
+
+MB          = Margem Bruta = LB / RL × 100             (DRE)
+MEBITDA     = Margem EBITDA = EBITDA / RL × 100        (DRE)
+MEBITDA_AJ  = Margem EBITDA Ajustado = EBITDA_AJ / RL × 100  (DRE)
+MEBIT       = Margem EBIT = EBIT / RL × 100            (DRE)
+MOP         = Margem Operacional = RESULT_OPER / RL × 100  (DRE)
+ML          = Margem Líquida = LL / RL × 100           (DRE)
+ROE         = Return on Equity = LL / PL_MEDIO × 100   (DRE e BP)
+ROA         = Return on Assets = LL / AT_MEDIO × 100   (DRE e BP)
+ROIC        = Return on Invested Capital = NOPAT / (PL + DL) × 100  (DRE e BP)
+ROCE        = Return on Capital Employed = EBIT / (AT - PC) × 100  (DRE e BP)
+RSV         = Retorno sobre Vendas = LL / RL × 100     (DRE)
+GA          = Giro do Ativo = RL / AT_MEDIO            (DRE e BP)
+DUPONT_ROE  = Decomposição DuPont: ML × GA × Multiplicador de Alavancagem  (DRE e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 10: EVA — ECONOMIC VALUE ADDED
+═══════════════════════════════════════════════════════════════════════════════════════
+
+EVA         = Economic Value Added = NOPAT - (CI × WACC)  (DRE, BP e mercado)
+NOPAT       = Net Operating Profit After Tax = EBIT × (1 - TAXA_IR)  (DRE)
+CI          = Capital Investido = PL + DL (ou AT - PC)   (BP)
+WACC        = Weighted Average Cost of Capital           (mercado e BP)
+KE          = Custo do Capital Próprio (CAPM ou dividend yield)  (mercado)
+KD          = Custo da Dívida (taxa média de juros)      (DRE e BP)
+TAXA_IR     = Taxa de Imposto de Renda Efetiva           (DRE)
+SPREAD_EVA  = Spread EVA = ROIC - WACC                   (DRE, BP e mercado)
+MVA         = Market Value Added = Valor de Mercado - CI  (mercado e BP)
+EP          = Economic Profit = sinônimo de EVA          (DRE, BP e mercado)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 11: MÚLTIPLOS DE MERCADO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+P_L         = Price/Earnings = PRECO_ACAO / LPA         (mercado e DRE)
+P_VP        = Price/Book Value = PRECO_ACAO / VPA       (mercado e BP)
+P_EBITDA    = EV / EBITDA                               (mercado, DRE e BP)
+P_EBIT      = EV / EBIT                                 (mercado, DRE e BP)
+P_RECEITA   = EV / RL                                   (mercado, DRE e BP)
+EV_EBITDA   = Enterprise Value / EBITDA                 (mercado, DRE e BP)
+EV_EBIT     = EV / EBIT                                 (mercado, DRE e BP)
+EV_FCF      = EV / FCO_LIVRE                            (mercado, DFC e BP)
+EV_RECEITA  = EV / RL                                   (mercado, DRE e BP)
+DY          = Dividend Yield = DIVIDENDO_ACAO / PRECO × 100  (mercado e DRE)
+PAYOUT      = Payout Ratio = DIVIDENDOS / LL × 100      (DRE)
+VPA         = Valor Patrimonial por Ação = PL / NUM_ACOES  (BP e mercado)
+LPA         = Lucro por Ação = LL / NUM_ACOES           (DRE e mercado)
+P_L_G       = PEG Ratio = P_L / CAGR_LL                 (mercado e DRE)
+EBITDA_YIELD = EBITDA / EV × 100                        (mercado, DRE e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 12: INDICADORES DE EFICIÊNCIA OPERACIONAL
+═══════════════════════════════════════════════════════════════════════════════════════
+
+CAPEX_DA    = Capex / Depreciação e Amortização        (DFC e DRE)
+CAPEX_FCO   = Capex / FCO                               (DFC)
+DA_RL       = D&A / Receita Líquida                     (DRE)
+DESP_ADM_RL = Despesas Administrativas / RL             (DRE)
+DESP_COM_RL = Despesas Comerciais / RL                  (DRE)
+DESP_FIN_RL = Despesas Financeiras / RL                 (DRE)
+DESP_LOG_RL = Despesas Logísticas / RL                  (DRE)
+DESP_PESS_RL = Despesas com Pessoal / RL                (DRE)
+DESP_RD_RL  = Despesas com P&D / RL                     (DRE)
+CUSTO_RL    = CMV / RL                                  (DRE)
+MARKUP      = Lucro Bruto / CMV × 100                   (DRE)
+MARKUP_LIQ  = (RL - CMV) / CMV × 100                    (DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 13: INDICADORES DE CRESCIMENTO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+CAGR_REC    = CAGR Receita = (REC_FINAL / REC_INICIAL)^(1/n) - 1  (DRE histórico)
+CAGR_LL     = CAGR Lucro Líquido                        (DRE histórico)
+CAGR_EBITDA = CAGR EBITDA                               (DRE histórico)
+CAGR_EBIT   = CAGR EBIT                                 (DRE histórico)
+CAGR_FCO    = CAGR FCO                                  (DFC histórico)
+YOY_REC     = Crescimento YoY Receita = (REC_t / REC_t-1) - 1  (DRE)
+YOY_LL      = Crescimento YoY Lucro Líquido             (DRE)
+YOY_EBITDA  = Crescimento YoY EBITDA                    (DRE)
+YOY_EBIT    = Crescimento YoY EBIT                      (DRE)
+YOY_FCO     = Crescimento YoY FCO                       (DFC)
+CRESC_ORG   = Crescimento Orgânico (exclui aquisições)  (DRE)
+CRESC_INORG = Crescimento Inorgânico (apenas aquisições)  (DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 14: INDICADORES DE QUALIDADE DO RESULTADO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+ACCRUAL     = Accrual Ratio = (LL - FCO) / AT_MEDIO     (DRE e DFC)
+FCO_LL      = FCO / Lucro Líquido                       (DFC e DRE)
+EBITDA_EBIT = EBITDA / EBIT                             (DRE)
+RES_NAO_OP  = Resultado Não Operacional / LL            (DRE)
+PROVISOES_LL = Provisões / Lucro Líquido                (DRE e BP)
+QUALIDADE_LL = Qualidade do Lucro = FCO / LL            (DFC e DRE)
+CONVERSION  = Taxa de Conversão = FCO / EBITDA          (DFC e DRE)
+CONVERSION_AJ = Taxa de Conversão Ajustada = FCO / EBITDA_AJ  (DFC e DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 15: INDICADORES DE GOODWILL / INTANGÍVEIS
+═══════════════════════════════════════════════════════════════════════════════════════
+
+GW_PL       = Goodwill / PL × 100                       (BP)
+INTANG_AT   = Intangíveis / Ativo Total × 100           (BP)
+AMORT_INT_EBIT = Amortização de Intangíveis / EBIT      (DRE)
+IMPAIRMENT_TEST = Teste de Impairment: Valor em Uso vs Valor Contábil  (BP)
+GW_EBITDA   = Goodwill / EBITDA                         (BP e DRE)
+INTANG_EBITDA = Intangíveis / EBITDA                    (BP and DRE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 16: INDICADORES SETORIAIS
+═══════════════════════════════════════════════════════════════════════════════════════
+
+CHURN       = Churn Rate = Clientes Perdidos / Base     (setor SaaS/Telecom)
+MRR         = Monthly Recurring Revenue                 (setor SaaS)
+ARR         = Annual Recurring Revenue                  (setor SaaS)
+NRR         = Net Revenue Retention                     (setor SaaS)
+ARPU        = Average Revenue Per User                  (setor Telecom/SaaS)
+CAPEX_SUB   = Capex por Assinante                       (setor Telecom)
+SSS         = Same Store Sales = Vendas Lojas Comparáveis  (setor Varejo)
+GMV         = Gross Merchandise Value                   (setor Marketplace)
+TAKE_RATE   = Receita / GMV                             (setor Marketplace)
+NPL         = Non Performing Loans / Carteira           (setor Bancos)
+COST_INCOME = Despesas Operacionais / Receita Operacional  (setor Bancos)
+PROVISIONS_NPL = Provisões / NPL                        (setor Bancos)
+NIM         = Net Interest Margin                       (setor Bancos)
+LOAN_GROWTH = Crescimento da Carteira de Crédito        (setor Bancos)
+SAME_PROP   = Same Property NOI Growth                  (setor REITs)
+OCCUPANCY   = Taxa de Ocupação                          (setor REITs/Hotéis)
+REV_PAR     = Revenue per Available Room                (setor Hotéis)
+LOAD_FACTOR = Taxa de Ocupação de Assentos              (setor Aviação)
+RPK         = Revenue Passenger Kilometers              (setor Aviação)
+ASK         = Available Seat Kilometers                 (setor Aviação)
+YIELD       = RPK / ASK                                 (setor Aviação)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 17: INDICADORES DE SUSTENTABILIDADE DA DÍVIDA
+═══════════════════════════════════════════════════════════════════════════════════════
+
+DL_EBITDA   = Dívida Líquida / EBITDA                   (BP e DRE)
+DB_EBITDA   = Dívida Bruta / EBITDA                     (BP and DRE)
+FCO_SD      = FCO / Serviço da Dívida (Juros + Principal)  (DFC, DRE e BP)
+PMD         = Prazo Médio da Dívida                     (BP)
+COST_DEBT   = Custo Médio da Dívida = DESP_FIN / DIVIDA_MEDIA  (DRE e BP)
+FIXED_CHARGE = Fixed Charge Coverage = EBIT / (DESP_FIN + ALUGUEL)  (DRE e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 18: INDICADORES DE TRIBUTAÇÃO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+CTE         = Carga Tributária Efetiva = (IRPJ + CSLL + Outros) / LAIR  (DRE)
+IRPJ_EF     = IRPJ Efetivo = IRPJ / LAIR                (DRE)
+CSLL_EF     = CSLL Efetivo = CSLL / LAIR                (DRE)
+TAX_NOM     = Taxa Nominal de IR = 34% (25% IRPJ + 9% CSLL)  (legislação)
+TAX_EF      = Taxa Efetiva de IR = IR_CSLL / LAIR       (DRE)
+ADIAMENTO   = Adiamento Tributário = Passivo Diferido / AT  (BP)
+CREDITO_TRIB = Créditos Tributários / RL                (DRE e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 19: INDICADORES DE MARKET SHARE / COMPETITIVOS
+═══════════════════════════════════════════════════════════════════════════════════════
+
+MS          = Market Share = Receita Empresa / Receita Setor  (DRE e dados setor)
+MS_VOLUME   = Market Share por Volume                     (DRE e dados setor)
+EBITDA_PEER = Margem EBITDA vs Concorrentes               (DRE e dados mercado)
+ROE_PEER    = ROE vs Concorrentes                         (DRE, BP e dados mercado)
+P_L_PEER    = P/L vs Concorrentes                         (mercado)
+EV_EBITDA_PEER = EV/EBITDA vs Concorrentes                (mercado, DRE e BP)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 20: INDICADORES DE PROJEÇÃO / GUIDANCE
+═══════════════════════════════════════════════════════════════════════════════════════
+
+GUID_BEAT   = Guidance Beat = (Realizado - Guidance) / Guidance  (DRE e guidance)
+GUID_MISS   = Guidance Miss = (Guidance - Realizado) / Guidance  (DRE e guidance)
+CONSENSUS   = Consenso de Mercado vs Realizado            (DRE e dados mercado)
+CRESC_GUID  = Taxa de Crescimento do Guidance             (guidance)
+EBITDA_GUID_MARG = Margem EBITDA do Guidance             (guidance e DRE)
+FCO_GUID_CONV = Conversão FCO do Guidance                (guidance e DFC)
+FCF_GUID    = Free Cash Flow do Guidance                  (guidance e DFC)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 21: VARIÁVEIS DE MERCADO / PREÇO
+═══════════════════════════════════════════════════════════════════════════════════════
+
+PRECO       = Preço de Fechamento da Ação               (mercado)
+NUM_ACOES   = Número Total de Ações Emitidas            (mercado e BP)
+NUM_ACOES_ON = Número de Ações Ordinárias               (mercado e BP)
+NUM_ACOES_PN = Número de Ações Preferenciais            (mercado e BP)
+FREE_FLOAT  = Free Float (% de ações em circulação)     (mercado)
+VOLUME      = Volume Negociado                          (mercado)
+VALOR_MERCADO = Market Cap = PRECO × NUM_ACOES          (mercado)
+EV          = Enterprise Value = VM + DL - CAIXA        (mercado e BP)
+BETA        = Beta da Ação (risco sistemático)          (mercado)
+VOLATILIDADE = Volatilidade Anualizada                  (mercado)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 22: VARIÁVEIS MACROECONÔMICAS / AUXILIARES
+═══════════════════════════════════════════════════════════════════════════════════════
+
+SELIC       = Taxa Selic (CDI)                          (BCB)
+IPCA        = Índice de Preços ao Consumidor Amplo      (IBGE)
+IGPM        = Índice Geral de Preços do Mercado         (FGV)
+CDI         = Certificado de Depósito Interbancário     (mercado)
+TR          = Taxa Referencial                          (BCB)
+TJLP        = Taxa de Juros de Longo Prazo              (BNDES)
+CAMBIO      = Taxa de Câmbio (USD/BRL)                  (mercado)
+PIB         = Produto Interno Bruto                     (IBGE)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 23: SIGLAS E ACRÔNIMOS DIVERSOS
+═══════════════════════════════════════════════════════════════════════════════════════
+
+DRE         = Demonstração do Resultado do Exercício
+BP          = Balanço Patrimonial
+DFC         = Demonstração dos Fluxos de Caixa
+DMPL        = Demonstração de Mutações do Patrimônio Líquido
+DRA         = Demonstração de Resultado Abrangente
+VA          = Valor Adicionado
+CPC         = Comitê de Pronunciamentos Contábeis (Brasil)
+IFRS        = International Financial Reporting Standards
+GAAP        = Generally Accepted Accounting Principles (EUA)
+CVM         = Comissão de Valores Mobiliários
+B3          = Bolsa de Valores do Brasil
+FASB        = Financial Accounting Standards Board
+IASB        = International Accounting Standards Board
+SEC         = Securities and Exchange Commission (EUA)
+LTM         = Last Twelve Months (últimos 12 meses)
+TTM         = Trailing Twelve Months
+YTD         = Year to Date (ano até a data)
+YoY         = Year over Year (ano contra ano)
+QoQ         = Quarter over Quarter (trimestre contra trimestre)
+MoM         = Month over Month (mês contra mês)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 24: FÓRMULAS DE CÁLCULO — REFERÊNCIA RÁPIDA
+═══════════════════════════════════════════════════════════════════════════════════════
+
+EBITDA      = LL + IR + DESP_FIN + D&A
+            = LAIR + DESP_FIN + D&A
+            = EBIT + D&A
+            = RL - CMV - DESP_OPER + REC_OPER + D&A
+
+EBIT        = EBITDA - D&A
+            = RL - CMV - DESP_OPER + REC_OPER
+            = LAIR + DESP_FIN
+
+LAIR        = EBIT - DESP_FIN + REC_FIN
+            = LL + IRPJ + CSLL
+
+LL          = LAIR - IRPJ - CSLL
+            = EBIT - DESP_FIN + REC_FIN - IRPJ - CSLL
+
+FCO         = LL + D&A - ΔWC + OUTROS
+            = LL + D&A - (ΔCLIENTES + ΔESTOQUE - ΔFORNECEDORES)
+
+FCO_LIVRE   = FCO - CAPEX
+
+EV          = VM + DIVIDA_BRUTA - CAIXA
+            = VM + DIVIDA_LIQUIDA
+
+WACC        = (E/V × KE) + (D/V × KD × (1 - T))
+            onde E = PL, D = Dívida, V = E + D, KE = custo equity, KD = custo dívida, T = taxa IR
+
+═══════════════════════════════════════════════════════════════════════════════════════
+▌ SEÇÃO 25: CONVENÇÕES DE SINAL (BRASIL)
+═══════════════════════════════════════════════════════════════════════════════════════
+
+No DRE brasileiro (padrão Assaí/CVM):
+• Receitas: POSITIVAS (+)
+• Custos e Despesas: POSITIVAS (+) — apresentadas entre parênteses ou com sinal negativo
+• Resultados positivos: POSITIVOS (+)
+• Resultados negativos: NEGATIVOS (-)
+
+No DFC (método indireto):
+• D&A: POSITIVO (add-back ao LL)
+• Aumento de Ativo Circulante: NEGATIVO (uso de caixa)
+• Aumento de Passivo Circulante: POSITIVO (fonte de caixa)
+• Capex: NEGATIVO (uso de caixa)
+• Amortização de dívida: NEGATIVO (uso de caixa)
+
+═══════════════════════════════════════════════════════════════════════════════════════
+TOTAL: 150+ abreviações, siglas e indicadores hardcoded
+═══════════════════════════════════════════════════════════════════════════════════════
+
+
+Resumo das 25 Seções
+Table
+Seção	Conteúdo	# Itens
+1	Balanço Patrimonial — Ativo	16
+2	Balanço Patrimonial — Passivo	14
+3	Balanço Patrimonial — PL	8
+4	DRE — Demonstração do Resultado	24
+5	DFC — Fluxos de Caixa	17
+6	Indicadores de Liquidez	7
+7	Indicadores de Atividade / Prazo Médio	10
+8	Indicadores de Endividamento	12
+9	Indicadores de Rentabilidade	12
+10	EVA — Economic Value Added	9
+11	Múltiplos de Mercado	14
+12	Eficiência Operacional	10
+13	Indicadores de Crescimento	11
+14	Qualidade do Resultado	7
+15	Goodwill / Intangíveis	5
+16	Indicadores Setoriais	20
+17	Sustentabilidade da Dívida	6
+18	Tributação	7
+19	Market Share / Competitivos	5
+20	Projeção / Guidance	6
+21	Variáveis de Mercado / Preço	10
+22	Variáveis Macroeconômicas	8
+23	Siglas e Acrônimos	15
+24	Fórmulas de Cálculo — Referência	5
+25	Convenções de Sinal (Brasil)	—
+🎯 Exemplos de uso no dia a dia
+Quando você mandar uma mensagem pro bot:
+Table
+Você escreve	O bot entende	Fórmula aplicada
+"calcula LS"	Liquidez Seca	(AC - ESTOQUE) / PC
+"qual o PMR?"	Prazo Médio de Recebimento	(CLIENTES / RL) × 360
+"EVA da empresa"	Economic Value Added	NOPAT - (CI × WACC)
+"cobertura de juros"	Cobertura de Juros	EBIT / DESP_FIN
+"divida liquida sobre ebitda"	Dívida Líquida / EBITDA	(DIVIDA_TOTAL - CAIXA) / EBITDA
+"payout"	Payout Ratio	DIVIDENDOS / LL × 100
+"cagr da receita"	CAGR Receita	(REC_FINAL / REC_INICIAL)^(1/n) - 1
+"accrual"	Accrual Ratio	(LL - FCO) / AT_MEDIO
+"roic vs wacc"	Spread EVA	ROIC - WACC
+⚡ Regra de ouro da skill
+Se a abreviação não estiver neste dicionário, o agente NÃO calcula. Ele para e pergunta: "Não encontro 'XYZ' no dicionário. Você quer dizer X, Y ou Z?"
+Isso elimina 100% das alucinações de fórmula. O agente nunca inventa um indicador que não existe no dicionário.
+🔧 Como instalar no seu servidor
+bash
+# Criar estrutura da skill
+mkdir -p ~/.hermes/skills/finance/analista-financeiro-brasil/scripts
+
+# Salvar o dicionário (cole o conteúdo do arquivo baixado)
+# ~/.hermes/skills/finance/analista-financeiro-brasil/DICIONARIO_INDICADORES.md
+
+# Salvar os scripts Python (indicadores.py, validador.py, graficos.py)
+# ~/.hermes/skills/finance/analista-financeiro-brasil/scripts/
+
+# Criar skill.yaml
+# ~/.hermes/skills/finance/analista-financeiro-brasil/skill.yaml
+
+# Reiniciar o gateway
+sudo systemctl restart hermes-gateway

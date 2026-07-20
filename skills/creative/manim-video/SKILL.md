@@ -29,12 +29,19 @@ This is educational cinema. Every frame teaches. Every animation reveals structu
 
 ## Prerequisites
 
-Run `scripts/setup.sh` to verify all dependencies. Requires: Python 3.10+, Manim Community Edition v0.20+ (`pip install manim`), LaTeX (`texlive-full` on Linux, `mactex` on macOS), and ffmpeg. Reference docs tested against Manim CE v0.20.1.
+Run `scripts/setup.sh` to verify all dependencies. Requires: Python 3.10+, Manim Community Edition v0.20+ (`pip install manim`), LaTeX (minimum: `texlive-base texlive-latex-base texlive-fonts-recommended dvisvgm` on Linux; `texlive-full` on macOS), and ffmpeg. Reference docs tested against Manim CE v0.20.1.
+
+**Linux minimal LaTeX install** (tested on Mint 22.3):
+```bash
+sudo apt-get install -y texlive-base texlive-latex-base texlive-latex-recommended texlive-fonts-recommended dvisvgm
+```
+This is ~200-300MB vs texlive-full's multiple GB. Sufficient for MathTex and formula rendering.
 
 ## Modes
 
 | Mode | Input | Output | Reference |
 |------|-------|--------|-----------|
+| **Briefing Natural (PT-BR)** | Descrição coloquial da narrativa visual em português | Código Manim + vídeo renderizado | `references/briefing-natural.md` |
 | **Concept explainer** | Topic/concept | Animated explanation with geometric intuition | `references/scene-planning.md` |
 | **Equation derivation** | Math expressions | Step-by-step animated proof | `references/equations.md` |
 | **Algorithm visualization** | Algorithm description | Step-by-step execution with data structures | `references/graphs-and-data.md` |
@@ -42,6 +49,8 @@ Run `scripts/setup.sh` to verify all dependencies. Requires: Python 3.10+, Manim
 | **Architecture diagram** | System description | Components building up with connections | `references/mobjects.md` |
 | **Paper explainer** | Research paper | Key findings and methods animated | `references/scene-planning.md` |
 | **3D visualization** | 3D concept | Rotating surfaces, parametric curves, spatial geometry | `references/camera-and-3d.md` |
+
+**Briefing Natural (PT-BR)** is the default mode for user Fábio. He describes the visual narrative in colloquial Portuguese — what appears first, what moves, what text/numbers/formulas are shown, how it ends. The agent translates directly into Manim code. See `references/briefing-natural.md` for the validated pattern and pitfalls.
 
 ## Stack
 
@@ -139,6 +148,8 @@ Never use identical config for all scenes. For each scene:
 
 Before any code, write `plan.md`. See `references/scene-planning.md` for the comprehensive template.
 
+**PITFALL — Briefing Natural mode:** When the user provides a clear, detailed narrative description in Briefing Natural mode, skip the plan.md step and go directly to code + render. The user's description IS the plan. Writing a separate plan.md before acting causes frustration ("tá dormindo?", "cadê?", "me envia"). Action > planning when the briefing is already complete.
+
 ### Step 2: Code (script.py)
 
 One class per scene. Every scene is independently renderable.
@@ -193,6 +204,25 @@ manim -ql --format=png -s script.py Scene2_CoreConcept  # preview still
 
 ## Critical Implementation Notes
 
+### LaTeX-Free Mode (When LaTeX Fails)
+
+When `texlive-full` is not installed or `standalone.cls` is missing, MathTex and Tex will fail with:
+```
+LaTeX Error: File `standalone.cls' not found.
+```
+
+**Workaround:** Use `Text` with monospace font for all formulas. This avoids LaTeX entirely:
+
+```python
+# Instead of:
+formula = MathTex(r"\text{LS} = \frac{\text{AC} - \text{Estoques}}{\text{PC}}")
+
+# Use:
+formula = Text("LS = (AC - Estoques) / PC", font_size=38, font=MONO, weight=BOLD)
+```
+
+Install fix: `sudo apt-get install -y texlive-latex-extra` adds `standalone.cls`.
+
 ### Raw Strings for LaTeX
 ```python
 # WRONG: MathTex("\frac{1}{2}")
@@ -230,6 +260,7 @@ Always iterate at `-ql`. Only render `-qh` for final output.
 
 | File | Contents |
 |------|----------|
+| `references/briefing-natural.md` | Briefing em português natural: padrão validado, exemplos, pitfalls |
 | `references/animations.md` | Core animations, rate functions, composition, `.animate` syntax, timing patterns |
 | `references/mobjects.md` | Text, shapes, VGroup/Group, positioning, styling, custom mobjects |
 | `references/visual-design.md` | 12 design principles, opacity layering, layout templates, color palettes |
@@ -238,7 +269,7 @@ Always iterate at `-ql`. Only render `-qh` for final output.
 | `references/camera-and-3d.md` | MovingCameraScene, ThreeDScene, 3D surfaces, camera control |
 | `references/scene-planning.md` | Narrative arcs, layout templates, scene transitions, planning template |
 | `references/rendering.md` | CLI reference, quality presets, ffmpeg, voiceover workflow, GIF export |
-| `references/troubleshooting.md` | LaTeX errors, animation errors, common mistakes, debugging |
+| `references/finance-videos.md` | Templates for financial education videos: balance sheet, liquidity ratios, Instagram feed format |
 | `references/animation-design-thinking.md` | When to animate vs show static, decomposition, pacing, narration sync |
 | `references/updaters-and-trackers.md` | ValueTracker, add_updater, always_redraw, time-based updaters, patterns |
 | `references/paper-explainer.md` | Turning research papers into animations — workflow, templates, domain patterns |

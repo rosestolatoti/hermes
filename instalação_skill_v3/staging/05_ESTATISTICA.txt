@@ -1,0 +1,379 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+ANÁLISE ESTATÍSTICA — Quando, Como e Por Quê
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Estatística é PODEROSA mas PERIGOSA em dados financeiros. Esta skill aplica
+estatística APENAS quando há justificativa estatística (n ≥ 4 idealmente, ou
+quando o usuário pede). Nunca por default, nunca para inflar análise.
+
+───────────────────────────────────────────────────────────────────────────────────────
+REGRA DE OURO: QUANDO APLICAR
+───────────────────────────────────────────────────────────────────────────────────────
+
+APLICAR quando:
+  ✓ Usuário tem ≥4 períodos históricos salvos (mínimo para tendência confiável)
+  ✓ Usuário pediu explicitamente (/stats, /estatistica, "análise estatística")
+  ✓ Detectou outlier (zscore > 2 ou < -2) — sinalizar e explicar
+  ✓ Quer comparar distribuições entre empresas ou períodos
+  ✓ Quer modelar/predizer (regressão)
+  ✓ Quer validar suposição (normalidade, independência)
+
+NÃO APLICAR quando:
+  ✗ Tem <4 períodos (mínimo estatístico insuficiente)
+  ✗ Indicador não tem variância (todos os valores iguais)
+  ✗ Série tem NA / gaps (interpolação pode distorcer)
+  ✗ Usuário pediu análise simples ("só a margem")
+  ✗ Indicador já é derivado (regressão sobre regressão é redundante)
+
+EM CASO DE DÚVIDA: aplicar a versão mais simples primeiro (zscore) e só ir para
+regressão se o usuário pedir explicitamente.
+
+───────────────────────────────────────────────────────────────────────────────────────
+CATÁLOGO DE TESTES ESTATÍSTICOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E1. Z-SCORE — Detecção de Outlier]
+Quando usar: SEMPRE que houver ≥3 períodos. Mais barato computacionalmente.
+Fórmula:
+  z_i = (x_i - μ) / σ
+  onde:
+    x_i = valor observado
+    μ = média da série
+    σ = desvio padrão
+Interpretação:
+  |z| < 1   = normal (dentro de 1 desvio padrão)
+  1 < |z| < 2 = atenção (entre 1 e 2 desvios)
+  |z| > 2   = outlier (mais de 2 desvios da média) — INVESTIGAR
+  |z| > 3   = outlier extremo — verificar erro de input
+
+Como apresentar:
+  "Margem EBITDA 1T26 = 9,5% está 2,3σ acima da média histórica (7,4%). Outlier."
+
+Snippet Python:
+  import numpy as np
+  valores = np.array([7.4, 7.6, 7.5, 7.8, 9.5])  # exemplo
+  media = np.mean(valores)
+  std = np.std(valores, ddof=1)  # amostral
+  zscore = (valores[-1] - media) / std
+
+CUIDADO COM N PEQUENO:
+  Com n=3, zscore é ruidoso. Use threshold |z|>1 como "atenção" e |z|>2 como
+  "muito fora do padrão".
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E2. BOXPLOT — Distribuição]
+Quando usar: para mostrar distribuição histórica completa de um indicador.
+Quando NÃO usar: com poucos dados (n<5 o boxplot é vazio/sem sentido).
+
+Como apresentar: SEMPRE via gráfico (06_GRAFICOS.txt). Texto no WhatsApp não
+                serve para boxplot.
+
+Snippet Python:
+  import matplotlib.pyplot as plt
+  fig, ax = plt.subplots(figsize=(8, 5))
+  ax.boxplot([valores_por_periodo], labels=['Margem EBITDA'])
+  ax.set_title('Distribuição Margem EBITDA — Últimos 8 trimestres')
+  ax.set_ylabel('%')
+  plt.savefig('boxplot_margem_ebitda.png', dpi=200, bbox_inches='tight')
+  plt.close()
+
+INTERPRETAÇÃO VISUAL:
+  - Caixa = 50% central dos dados (Q1 a Q3)
+  - Linha no meio = mediana
+  - Whiskers = alcance (~1,5×IQR)
+  - Pontos fora = outliers (candidatos a zscore > 2)
+
+VARIANTE — VIOLIN PLOT:
+  Mostra a DENSIDADE da distribuição (não só quartis). Bom para detectar
+  bimodalidade (dois "picos" de performance).
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E3. HEATMAP DE CORRELAÇÃO]
+Quando usar: para entender QUAIS MÉTRICAS ANDAM JUNTAS.
+Quando NÃO usar: com <5 períodos (correlações com n pequeno são espúrias).
+
+Fórmula (Pearson):
+  r(X, Y) = Σ((x_i - x̄)(y_i - ȳ)) / √(Σ(x_i - x̄)² × Σ(y_i - ȳ)²)
+
+INTERPRETAÇÃO:
+  r > 0,7  = forte correlação POSITIVA (andam juntas)
+  0,3 < r < 0,7 = moderada
+  -0,3 < r < 0,3 = fraca (basicamente independentes)
+  -0,7 < r < -0,3 = moderada negativa
+  r < -0,7 = forte correlação NEGATIVA (uma sobe, outra desce)
+
+CUIDADO: Correlação ≠ Causalidade. Sempre.
+
+Snippet Python:
+  import seaborn as sns
+  import pandas as pd
+  df = pd.DataFrame({'margem_ebitda': [...], 'roe': [...], 'cresc_rec': [...]})
+  corr = df.corr()
+  sns.heatmap(corr, annot=True, cmap='RdBu_r', center=0)
+  plt.title('Correlações — Assaí 1T24 a 1T26')
+
+PARA ESTA SKILL: gere heatmap quando tiver 6+ indicadores e 5+ períodos.
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E4. REGRESSÃO LINEAR SIMPLES]
+Quando usar: para modelar TENDÊNCIA ou projetar valor futuro.
+Quando NÃO usar: com <5 pontos (reta não confiável).
+
+Fórmula:
+  y = α + β × x + ε
+  onde:
+    α = intercepto
+    β = inclinação (efeito de X sobre Y)
+    ε = erro (resíduo)
+
+Estimadores:
+  β = Σ((x_i - x̄)(y_i - ȳ)) / Σ(x_i - x̄)²
+  α = ȳ - β × x̄
+
+Métricas de qualidade:
+  R² (coeficiente de determinação): 0 a 1, quanto mais perto de 1 melhor o ajuste
+  IC95% para β: mostra se a inclinação é ESTATISTICAMENTE SIGNIFICATIVA
+
+Snippet Python:
+  import numpy as np
+  from scipy import stats
+  x = np.array([1, 2, 3, 4, 5])  # trimestres 1T24=1, ..., 1T26=5
+  y = np.array([7.4, 7.5, 7.6, 7.8, 9.5])  # margens EBITDA
+  slope, intercept, r_value, p_value, std_err = stats.linregress(x, y)
+  r_squared = r_value ** 2
+  # projetar 1T27 (x=6):
+  projecao_1t27 = intercept + slope * 6
+
+INTERPRETAÇÃO:
+  R² > 0,7 = ajuste forte (tendência clara)
+  0,4 < R² < 0,7 = moderado
+  R² < 0,4 = fraco (outros fatores dominam)
+  p_value < 0,05 = inclinação significativa
+  p_value > 0,05 = não dá pra afirmar tendência
+
+PARA ESTA SKILL:
+  - SEMPRE reportar R² E p_value ao usuário.
+  - Se R² < 0,4, alertar: "tendência fraca, não use para projeção".
+  - Se p_value > 0,05, alertar: "inclinação não significativa".
+
+EXEMPLO DE OUTPUT:
+  "Regressão linear de Margem EBITDA vs tempo:
+   β = +0,55 p.p./trimestre, R² = 0,72, p = 0,03 (significativo).
+   Projeção 4T26: 9,5% + 0,55 = 10,1% (IC95%: 8,8% a 11,4%).
+   ⚠️ Projeção assume continuidade da tendência."
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E5. REGRESSÃO LOGÍSTICA]
+Quando usar: para CLASSIFICAÇÃO binária (ex: "empresa vai dar lucro ou prejuízo?").
+Quando NÃO usar: com poucos dados (precisa de ≥20 observações para convergir).
+
+Fórmula:
+  P(Y=1|X) = 1 / (1 + exp(-(α + β × X)))
+
+Snippet Python:
+  from sklearn.linear_model import LogisticRegression
+  X = np.array([[1,2], [2,3], ...])  # features
+  y = np.array([0, 1, 0, ...])  # 0=prejuízo, 1=lucro
+  model = LogisticRegression()
+  model.fit(X, y)
+  prob = model.predict_proba(novo_X)
+
+PARA ESTA SKILL:
+  - Use apenas se usuário pedir classificação explícita ("essa empresa vai quebrar?").
+  - Requer features bem definidas (não use "margem" sozinha — adicione endividamento,
+    cobertura de juros, etc.).
+  - SEMPRE reporte acurácia do modelo em dados de teste.
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E6. CAGR — Taxa de Crescimento Composta]
+Quando usar: para resumir crescimento em múltiplos períodos.
+Quando NÃO usar: com séries que cruzam zero (prejuízo → lucro) — pode distorcer.
+
+Fórmula:
+  CAGR = (V_FIM / V_INICIO) ^ (1/n) - 1
+  onde n = número de períodos (não anos necessariamente)
+
+CUIDADO:
+  - Com trimestral, "n" deve ser em trimestres. Para anualizar: CAGR_anual = (1+CAGR_trim)^4 - 1.
+  - Para 2T23 → 1T26 = 8 trimestres.
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E7. VOLATILIDADE / DESVIO PADRÃO]
+Quando usar: para medir "estabilidade" de uma métrica.
+
+Fórmula:
+  σ = √(Σ(x_i - μ)² / (n-1))  [amostral]
+  ou σ = √(Σ(x_i - μ)² / n)    [populacional]
+
+PARA ESTA SKILL:
+  - Use desvio padrão AMOSTRAL (ddof=1).
+  - Use para classificar "estável" (σ/μ < 10%) vs "volátil" (σ/μ > 30%).
+  - Volatilidade de margem EBITDA > 3 p.p. = empresa com resultado "ruidoso".
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E8. TESTE DE NORMALIDADE]
+Quando usar: ANTES de aplicar testes paramétricos (ex: regressão).
+Quando NÃO usar: com n<10 (Shapiro-Wilk perde poder).
+
+Testes comuns:
+  - Shapiro-Wilk: o mais comum para n<50.
+  - Anderson-Darling: mais robusto para caudas pesadas.
+  - Kolmogorov-Smirnov: para n>50.
+
+Snippet Python:
+  from scipy import stats
+  stat, p_value = stats.shapiro(valores)
+  if p_value < 0.05:
+      print("Rejeita normalidade — usar testes não-paramétricos")
+
+PARA ESTA SKILL:
+  - Rode Shapiro-Wilk ANTES de fazer regressão (aviso se violar).
+  - Se violar, reporte ao usuário: "distribuição não-normal, IC95% da regressão
+    pode estar subestimado".
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E9. CORRELAÇÃO MÓVEL (ROLLING)]
+Quando usar: para detectar MUDANÇA DE REGIME (ex: correlação que era alta e virou baixa).
+
+Fórmula:
+  Para cada janela de k períodos, calcular r_k entre X e Y.
+  Plotar r_k vs tempo.
+
+Snippet Python:
+  df['corr_movel'] = df['X'].rolling(window=4).corr(df['Y'])
+
+PARA ESTA SKILL:
+  - Use quando tiver ≥8 períodos.
+  - Janela típica: 4 trimestres (1 ano).
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E10. QQ PLOT]
+Quando usar: para VISUALIZAR normalidade (complementar ao Shapiro-Wilk).
+Como apresentar: SEMPRE via gráfico (06_GRAFICOS.txt).
+
+Snippet Python:
+  import scipy.stats as stats
+  fig, ax = plt.subplots(figsize=(6, 6))
+  stats.probplot(valores, dist="norm", plot=ax)
+  plt.title('QQ Plot — Margem EBITDA Assaí')
+
+INTERPRETAÇÃO:
+  - Pontos na diagonal = distribuição normal
+  - Pontos curvados para cima = cauda direita pesada
+  - Pontos curvados para baixo = cauda esquerda pesada
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E11. BANDA DE CONFIANÇA NA PROJEÇÃO]
+Quando usar: sempre que fizer regressão para projetar valor futuro.
+
+Fórmula (IC95% para valor previsto):
+  IC = ŷ ± t(α/2, n-2) × SE_pred
+  onde:
+    ŷ = valor previsto pela regressão
+    t(α/2, n-2) = valor crítico t-student
+    SE_pred = erro padrão da predição (função de x_pred e dados)
+
+Snippet Python:
+  from scipy import stats
+  # após rodar scipy.stats.linregress:
+  t_val = stats.t.ppf(0.975, df=len(x)-2)  # IC 95%
+  # erro padrão da predição no ponto x_pred:
+  se_pred = std_err * np.sqrt(1 + 1/len(x) + (x_pred - np.mean(x))**2 / np.sum((x - np.mean(x))**2))
+  ic_inferior = projecao - t_val * se_pred
+  ic_superior = projecao + t_val * se_pred
+
+PARA ESTA SKILL:
+  - SEMPRE fornecer IC95% junto com projeção.
+  - Se IC for amplo (>50% do valor central), alertar.
+
+EXEMPLO:
+  "Projeção 4T26: 10,1% (IC95%: 7,5% a 12,7%)
+   ⚠️ Intervalo amplo, baixa confiança."
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+[§E12. TESTE MANN-KENDALL (Tendência)]
+Quando usar: alternativa não-paramétrica ao teste t para tendência.
+Quando NÃO usar: com sazonalidade forte.
+
+Hipótese:
+  H0: não há tendência monotônica
+  H1: há tendência monotônica
+
+Snippet Python:
+  from scipy import stats
+  # não tem nativo; usar implementação própria ou pymannkendall
+  import pymannkendall as mk
+  result = mk.original_test(valores)
+  print(result.trend, result.p)
+
+PARA ESTA SKILL:
+  - Use quando regressão linear violar normalidade.
+  - Reporte: tendência (crescente/decrescente/sem), p-value, magnitude (Sen's slope).
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+WORKFLOW PADRÃO DE ANÁLISE ESTATÍSTICA
+───────────────────────────────────────────────────────────────────────────────────────
+
+Quando o usuário pede análise estatística, seguir esta ordem:
+
+  PASSO 1: SCAN DO HISTÓRICO
+    - Carregar todos os períodos salvos
+    - Reportar: "Tenho N trimestres salvos. Posso rodar:"
+      * zscore, CAGR (mínimo)
+      * heatmap correlação (≥5 períodos)
+      * regressão (≥5 períodos)
+      * boxplot (≥5 períodos)
+      * teste normalidade (≥10 períodos)
+
+  PASSO 2: ZSCORE RÁPIDO
+    - Para cada indicador, calcular zscore do último período vs histórico
+    - Destacar outliers com |z|>2
+
+  PASSO 3: HEATMAP (se aplicável)
+    - Calcular correlação entre os 6-10 indicadores principais
+    - Gerar imagem PNG
+
+  PASSO 4: TENDÊNCIA (se ≥5 períodos)
+    - Regressão linear de cada indicador-chave vs tempo
+    - Reportar R² e p-value
+    - Projetar próximo período com IC95%
+
+  PASSO 5: DISTRIBUIÇÃO (se ≥5 períodos)
+    - Boxplot dos indicadores mais importantes
+    - Marcar outliers visualmente
+
+  PASSO 6: SÍNTESE
+    - "Resumo estatístico:"
+    - "Outliers detectados: ..."
+    - "Tendências significativas: ..."
+    - "Projeções: ..."
+    - "Limitações: ..."
+
+───────────────────────────────────────────────────────────────────────────────────────
+
+LIMITAÇÕES E AVISOS OBRIGATÓRIOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+SEMPRE avisar quando:
+  ⚠️ n < 5: "Poucos dados, resultados têm alta incerteza."
+  ⚠️ Distribuição não-normal: "Regressão linear assume normalidade. Pode estar viesada."
+  ⚠️ R² baixo: "Tendência fraca, não usar para projeção."
+  ⚠️ p_value > 0,05: "Inclinação não significativa, pode ser acaso."
+  ⚠️ IC95% amplo: "Intervalo de confiança amplo, baixa confiança na projeção."
+  ⚠️ Quebra estrutural: "Mudança brusca em período X — verificar se há evento corporativo (aquisição, IPO, IFRS16)."
+  ⚠️ Sazonalidade: "Resultado pode ter efeito sazonal — comparar YoY, não QoQ."
+
+FIM DA ESTATÍSTICA.
+═══════════════════════════════════════════════════════════════════════════════════════

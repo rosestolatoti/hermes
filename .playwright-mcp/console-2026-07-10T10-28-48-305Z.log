@@ -1,0 +1,21 @@
+[    2913ms] [LOG] {id: 97268e36-674d-4396-86cd-f3dcff3c2699:1, method: cross-storage:get, params: Object} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    2919ms] [LOG] {id: 97268e36-674d-4396-86cd-f3dcff3c2699:2, method: cross-storage:set, params: Object} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    2921ms] [LOG] {method: cross_cookie, type: save_cookie, cookie_name: utm_params_obj_new, cookie_val: {"data":"eyJyZWZlcnJlciI6IihkaXJlY3QpIiwidXRtU291c…IjoiKG5vdCBzZXQpIn0=","expireTime":1786357731225}, expires_days: 31} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    2921ms] [LOG] try save/load cookie @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:9
+[    2921ms] [LOG] saving cookie @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:11
+[    3370ms] [WARNING] No routes matched location "/rdsc-widget.html"  @ https://chat.rdstation.com/assets/index-BkBAw44C.js:48
+[    3377ms] [WARNING] Parâmetro page_url não encontrado na URL do iframe. @ https://chat.rdstation.com/assets/index-BkBAw44C.js:50
+[    3456ms] [WARNING] No routes matched location "/rdsc-widget.html"  @ https://chat.rdstation.com/assets/index-BkBAw44C.js:48
+[    3521ms] [WARNING] Parâmetro page_url não encontrado na URL do iframe. @ https://chat.rdstation.com/assets/index-BkBAw44C.js:50
+[    3921ms] [LOG] null @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    3925ms] TypeError: Cannot read properties of null (reading 'method')
+    at https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:9:10
+[    3922ms] [LOG] null @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    3926ms] TypeError: Cannot read properties of null (reading 'method')
+    at https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:9:10
+[    3925ms] [LOG] {id: ff3b161f-093b-4499-85f3-1db3671cb737:1, method: cross-storage:get, params: Object} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    3927ms] [LOG] {id: ff3b161f-093b-4499-85f3-1db3671cb737:2, method: cross-storage:get, params: Object} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    4933ms] [LOG] null @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7
+[    4934ms] TypeError: Cannot read properties of null (reading 'method')
+    at https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:9:10
+[    4934ms] [LOG] {id: 2ea2d4a9-a4de-4a3e-ba3d-09eea70b0986:1, method: cross-storage:get, params: Object} @ https://resultadosdigitais.com.br/hubCS/js/cookie.js?v=2:7

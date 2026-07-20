@@ -1,0 +1,18 @@
+- banner [ref=f10e2]:
+  - button "Pular para o Conteúdo" [ref=f10e3] [cursor=pointer]
+  - button "Comentários sobre Acessibilidade" [ref=f10e6] [cursor=pointer]
+  - generic [ref=f10e9]:
+    - link [ref=f10e10] [cursor=pointer]:
+      - /url: /?FORM=Z9FD1
+      - heading "Voltar à pesquisa do Bing" [level=1] [ref=f10e11]
+    - search [ref=f10e12]:
+      - button "Pesquisar" [ref=f10e15] [cursor=pointer]
+      - searchbox "Insira sua pesquisa aqui ‒ Sugestões de pesquisa serão exibidas enquanto você digitar" [ref=f10e16]: "\"pandas vs excel\" benchmark million rows seconds faster"
+      - button "Pesquisar usando uma imagem" [ref=f10e19] [cursor=pointer]
+  - complementary "Recompensas e Preferências da Conta" [ref=f10e21]:
+    - button "Microsoft Rewards" [ref=f10e22] [cursor=pointer]
+    - link "Entrar" [ref=f10e23] [cursor=pointer]:
+      - /url: javascript:void(0)
+  - generic [ref=f10e25]:
+    - generic [ref=f10e26]: Uma última etapa...
+    - generic [ref=f10e27]: Resolva o desafio abaixo para continuar

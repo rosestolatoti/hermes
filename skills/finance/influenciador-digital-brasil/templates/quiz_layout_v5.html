@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    width: 1080px; height: 1350px;
+    background: #FFFBF5;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    display: flex; flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  /* MARCA D'ÁGUA — 3 posições, rotacionada */
+  .watermark {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%) rotate(-25deg);
+    font-size: 160px;
+    font-weight: 900;
+    color: rgba(234, 88, 12, 0.04);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+    letter-spacing: -2px;
+  }
+  .watermark2 {
+    position: absolute;
+    top: 15%; left: 5%;
+    transform: rotate(-25deg);
+    font-size: 100px;
+    font-weight: 900;
+    color: rgba(234, 88, 12, 0.03);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .watermark3 {
+    position: absolute;
+    bottom: 10%; right: 5%;
+    transform: rotate(-25deg);
+    font-size: 120px;
+    font-weight: 900;
+    color: rgba(234, 88, 12, 0.03);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+  }
+  
+  /* TAGS NO TOPO */
+  .tag-strip {
+    padding: 40px 70px 0 70px;
+    display: flex; gap: 14px;
+    z-index: 2;
+    position: relative;
+  }
+  .cat-tag {
+    background: #FFF7ED; color: #EA580C;
+    padding: 9px 20px; font-size: 18px; font-weight: 700;
+    border: 2px solid #EA580C;
+  }
+  .lvl-tag-facil {
+    background: #F0FDF4; color: #15803D;
+    padding: 9px 20px; font-size: 18px; font-weight: 700;
+    border: 2px solid #15803D;
+  }
+  .lvl-tag-medio {
+    background: #FEF3C7; color: #B45309;
+    padding: 9px 20px; font-size: 18px; font-weight: 700;
+    border: 2px solid #B45309;
+  }
+  .lvl-tag-dificil {
+    background: #FEF2F2; color: #B91C1C;
+    padding: 9px 20px; font-size: 18px; font-weight: 700;
+    border: 2px solid #B91C1C;
+  }
+  
+  /* GATILHO — serif itálico, ENORME, 2 linhas */
+  .trigger-zone {
+    padding: 38px 70px 0 70px;
+    z-index: 2;
+    position: relative;
+  }
+  .trigger-text {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 94px;
+    font-weight: 900;
+    color: #1C1917;
+    line-height: 1.0;
+    font-style: italic;
+    letter-spacing: -1.5px;
+  }
+  .trigger-highlight {
+    color: #EA580C;
+  }
+  
+  /* PERGUNTA + RESPOSTAS — no mesmo bloco */
+  .q-and-a {
+    flex: 1;
+    display: flex; flex-direction: column;
+    justify-content: center;
+    padding: 24px 70px 24px 70px;
+    z-index: 2;
+    position: relative;
+    gap: 16px;
+  }
+  .question-text {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #44403C;
+    line-height: 1.2;
+  }
+  
+  /* ALTERNATIVAS — neo-brutalistas */
+  .alt-card {
+    display: flex; align-items: stretch;
+    border: 2px solid #1C1917;
+    background: #FFFFFF;
+    box-shadow: 4px 4px 0px 0px rgba(28, 25, 23, 0.3);
+  }
+  .alt-letter-bar {
+    width: 58px;
+    min-width: 58px;
+    display: flex; align-items: center; justify-content: center;
+    background: #FFF7ED;
+    border-right: 2px solid #1C1917;
+    font-size: 26px;
+    font-weight: 900;
+    color: #EA580C;
+  }
+  .alt-text-area {
+    flex: 1;
+    padding: 22px 26px;
+    display: flex; align-items: center;
+    font-size: 26px;
+    font-weight: 700;
+    color: #1C1917;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  }
+  
+  /* RODAPÉ */
+  .footer {
+    padding: 16px 70px 32px 70px;
+    display: flex; justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+    position: relative;
+  }
+  .footer-hint {
+    font-size: 18px; color: #A8A29E; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+  .slide-count {
+    background: #FFF7ED; color: #EA580C;
+    padding: 8px 22px;
+    font-size: 18px; font-weight: 700;
+    border: 2px solid #EA580C;
+  }
+</style>
+</head>
+<body>
+  <div class="watermark">@quiz_financas</div>
+  <div class="watermark2">@quiz_financas</div>
+  <div class="watermark3">@quiz_financas</div>
+  
+  <div class="tag-strip">
+    <span class="cat-tag">{{CATEGORIA}}</span>
+    <span class="{{NIVEL_TAG_CLASS}}">{{NIVEL_LABEL}}</span>
+  </div>
+  
+  <div class="trigger-zone">
+    <div class="trigger-text">{{GATILHO_LINE1}}<br>{{GATILHO_LINE2_HIGHLIGHT}}</div>
+  </div>
+  
+  <div class="q-and-a">
+    <div class="question-text">{{PERGUNTA}}</div>
+    <div class="alt-card">
+      <div class="alt-letter-bar">A</div>
+      <div class="alt-text-area">{{ALT_A}}</div>
+    </div>
+    <div class="alt-card">
+      <div class="alt-letter-bar">B</div>
+      <div class="alt-text-area">{{ALT_B}}</div>
+    </div>
+    <div class="alt-card">
+      <div class="alt-letter-bar">C</div>
+      <div class="alt-text-area">{{ALT_C}}</div>
+    </div>
+    <div class="alt-card">
+      <div class="alt-letter-bar">D</div>
+      <div class="alt-text-area">{{ALT_D}}</div>
+    </div>
+  </div>
+  
+  <div class="footer">
+    <div class="footer-hint">Arraste para ver resposta</div>
+    <div class="slide-count">1 / 5</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "home": "/home/fabiorjvr/.hermes/profiles/fabricio",
+  "local_url": "http://127.0.0.1:41209/",
+  "tests": [
+    {
+      "name": "requirements",
+      "ok": true,
+      "elapsed_s": 0.066,
+      "details": {
+        "value": true
+      }
+    },
+    {
+      "name": "public_navigate",
+      "ok": true,
+      "elapsed_s": 8.484,
+      "details": {
+        "success": true,
+        "url": "https://example.com/",
+        "title": "Example Domain",
+        "stealth_warning": "Running WITHOUT residential proxies. Bot detection may be more aggressive. Consider upgrading Browserbase plan for proxy support.",
+        "stealth_features": [
+          "local"
+        ],
+        "snapshot": "- heading \"Example Domain\" [level=1, ref=e1]\n- paragraph\n  - link \"Learn more\" [ref=e2]",
+        "element_count": 2
+      }
+    },
+    {
+      "name": "public_snapshot",
+      "ok": true,
+      "elapsed_s": 0.253,
+      "details": {
+        "success": true,
+        "element_count": 2,
+        "snapshot_excerpt": "- heading \"Example Domain\" [level=1, ref=e1]\n- paragraph\n  - StaticText \"This domain is for use in documentation examples without needing permission. Avoid use in operations.\"\n- paragraph\n  - link \"Learn more\" [ref=e2]"
+      }
+    },
+    {
+      "name": "public_eval_title",
+      "ok": true,
+      "elapsed_s": 0.225,
+      "details": {
+        "success": true,
+        "result": "Example Domain",
+        "result_type": "str"
+      }
+    },
+    {
+      "name": "local_navigate",
+      "ok": true,
+      "elapsed_s": 18.351,
+      "details": {
+        "success": true,
+        "url": "http://127.0.0.1:41209/",
+        "title": "Fabricio Browser Step 5",
+        "stealth_warning": "Running WITHOUT residential proxies. Bot detection may be more aggressive. Consider upgrading Browserbase plan for proxy support.",
+        "stealth_features": [
+          "local"
+        ],
+        "snapshot": "- heading \"Fabricio Browser Step 5\" [level=1, ref=e1]\n- textbox \"Nome\" [ref=e2]\n- button \"Aplicar\" [ref=e3]",
+        "element_count": 3
+      }
+    },
+    {
+      "name": "local_snapshot",
+      "ok": true,
+      "elapsed_s": 0.227,
+      "details": {
+        "success": true,
+        "element_count": 3,
+        "input_ref": "@e2",
+        "button_ref": "@e3",
+        "snapshot_excerpt": "- heading \"Fabricio Browser Step 5\" [level=1, ref=e1]\n- LabelText\n  - StaticText \"Nome\"\n- textbox \"Nome\" [ref=e2]\n- button \"Aplicar\" [ref=e3]\n- paragraph\n  - StaticText \"vazio\""
+      }
+    },
+    {
+      "name": "local_interaction",
+      "ok": true,
+      "elapsed_s": 0.732,
+      "details": {
+        "type": {
+          "success": true,
+          "typed": "Fabio",
+          "element": "@e2"
+        },
+        "click": {
+          "success": true,
+          "clicked": "@e3"
+        },
+        "eval_status": {
+          "success": true,
+          "result": "Fabio",
+          "result_type": "str"
+        }
+      }
+    },
+    {
+      "name": "local_console",
+      "ok": true,
+      "elapsed_s": 0.449,
+      "details": {
+        "success": true,
+        "total_messages": 2,
+        "total_errors": 0,
+        "console_texts": "page-loaded | status:Fabio",
+        "js_errors": []
+      }
+    }
+  ],
+  "overall_ok": true
+}

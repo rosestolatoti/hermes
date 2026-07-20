@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-06-22T15:23:33.534221",
+  "updated_at": "2026-07-20T11:25:58.850297",
   "platforms": {
     "telegram": [],
     "discord": [],
@@ -8,6 +8,12 @@
         "id": "216792836399263@lid",
         "name": "Fábio Ferreira",
         "type": "dm",
+        "thread_id": null
+      },
+      {
+        "id": "120363406937246276@g.us",
+        "name": "120363406937246276",
+        "type": "group",
         "thread_id": null
       }
     ],

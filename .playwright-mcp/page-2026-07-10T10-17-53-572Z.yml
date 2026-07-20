@@ -1,0 +1,237 @@
+- generic [active] [ref=f133e1]:
+  - link "Parceiro CNN Brasil" [ref=f133e3] [cursor=pointer]:
+    - /url: https://www.cnnbrasil.com.br/?utm_source=canaltech&utm_medium=selo_lateral&utm_campaign=cnn_parceiros
+    - generic [ref=f133e4]: Parceiro
+    - img "CNN Brasil" [ref=f133e5]
+  - generic [ref=f133e6]:
+    - progressbar "Barra de carregamento" [ref=f133e7]
+    - generic [ref=f133e8]:
+      - navigation:
+        - link "Página Principal do Canaltech" [ref=f133e11] [cursor=pointer]:
+          - /url: https://canaltech.com.br/
+        - navigation [ref=f133e17]:
+          - list [ref=f133e18]:
+            - listitem [ref=f133e19]:
+              - img "Notícias" [ref=f133e20]
+            - listitem [ref=f133e22]:
+              - img "Vídeos" [ref=f133e23]
+            - listitem [ref=f133e25]:
+              - img "Podcasts" [ref=f133e26]
+            - listitem [ref=f133e28]:
+              - img "Produtos" [ref=f133e29]
+            - listitem [ref=f133e31]:
+              - img "Mais Canaltech" [ref=f133e32]
+            - listitem [ref=f133e34]:
+              - img "Canaltech Ofertas" [ref=f133e35]
+            - listitem [ref=f133e37]
+            - listitem [ref=f133e40]:
+              - img "Busca" [ref=f133e41]
+        - navigation [ref=f133e43]
+      - generic [ref=f133e44]: Publicidade
+      - iframe [ref=f133e50]:
+        - link [ref=f147e2] [cursor=pointer]:
+          - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjssolKv6fz-Ge8c2BHDktf0LyqOrfAlqHz77hbXvX1qiSCuEtMftfToRRxIcINIddeJZ8OwYenkyrwdgMZsTOV6yu2P2D11tJiHWnYxTSXL5ADwb0Ktd4yzvJqaGAgddjLx5i1EH_ZnGBN1fpJXjzNp4cQaXIzzbZlrxUsR4HDhFPPxLymtAlePDZ5F0gOjhCk6_el0WqcTvmLcMTUlhtGbjZMGbSEzDxaC4UC_nJHWWkJWPx4k0Hf0HUCoaprBbepSqAVbm3Csu-_-qEA3nYyKfOF0BTXYOqd2I8Qprxo4IUhW71afbPNYVRkzZxeS9VKzwrdoSA9eTsKkleC7xPfc9Qm4INnISZAe_AsJsNxLSisZe0ljyV1FZjXG0bLHo4LC3QTsJ9P_EmTtNKYA0qUwSQD-mqTaQZBbYSWK-WlyXwbx3qLlhrQ&sai=AMfl-YTV8DJ3x6Twrn1FCHpbSOc5vBjZCc9bU4sslcMSlm_UD9do4XAgIcBOpQRk_jGX-eO83hUojPViUUHG_G6jXM1RborpBwlt7Hp0xSNk35n8imm1t8Mq3ERJKDr8Jpu8lrRcM6Eyr1eAXpgUgnfspAktPQGQtqJ5M3JtYnwxS2rYM-Gag9FaZ7ckWrQ8EIR3ujlxI-yCDaueo0ug7mhVcy-h9ZTdDaaYubEX5NviHjf7BD9JBRwsa6r2ufF6KgYu1v0HHQqod2prk_qAoqSK3NiiKraku4vnasAvV9lHrZsq4b2CmHopXpCBDgBpe3-Ct4AnsGhde5Gwj1IJ9Sweh8k8QVz9u-e6fmvxw0gKo0Tvknm21zVGH1QKQBM0CPhQqJtSE2Qg0MROmaM_PG9LtkY&sig=Cg0ArKJSzHpcXKZFNrej&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c5psa/
+      - main [ref=f133e51]:
+        - generic [ref=f133e54]:
+          - generic [ref=f133e55]:
+            - link "Home" [ref=f133e57] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f133e58]:
+              - text: ›
+              - link "Colunas" [ref=f133e59] [cursor=pointer]:
+                - /url: /colunas/
+            - generic [ref=f133e60]:
+              - text: ›
+              - link "Inovação" [ref=f133e61] [cursor=pointer]:
+                - /url: /inovacao/
+            - generic [ref=f133e62]:
+              - text: ›
+              - link "Inteligência Artificial" [ref=f133e63] [cursor=pointer]:
+                - /url: /inteligencia-artificial/
+          - heading "A democratização da IA e a próxima onda de transformação das PMEs" [level=1] [ref=f133e64]
+          - paragraph [ref=f133e65]:
+            - text: Por
+            - link "Luiz Othero" [ref=f133e66] [cursor=pointer]:
+              - /url: https://canaltech.com.br/equipe/luiz-othero/
+            - text: "|"
+            - time [ref=f133e67]: 07/07/2026 às 09:48
+          - generic [ref=f133e70]:
+            - generic [ref=f133e72]:
+              - generic [ref=f133e73]: "Compartilhe:"
+              - generic [ref=f133e75]:
+                - link "Compartilhar com Whatsapp" [ref=f133e76] [cursor=pointer]:
+                  - /url: https://web.whatsapp.com/send?text=A%20democratiza%C3%A7%C3%A3o%20da%20IA%20e%20a%20pr%C3%B3xima%20onda%20de%20transforma%C3%A7%C3%A3o%20das%20PMEs https://canalte.ch/cp2/pbj2o
+                - link "Compartilhar com Facebook" [ref=f133e80] [cursor=pointer]:
+                  - /url: https://www.facebook.com/sharer/sharer.php?u=https://canalte.ch/cp2/pbj2o
+                - link "Compartilhar com E-mail" [ref=f133e84] [cursor=pointer]:
+                  - /url: mailto:?subject=A%20democratiza%C3%A7%C3%A3o%20da%20IA%20e%20a%20pr%C3%B3xima%20onda%20de%20transforma%C3%A7%C3%A3o%20das%20PMEs&body=A%20intelig%C3%AAncia%20artificial%20reduz%20barreiras%20hist%C3%B3ricas%20para%20PMEs%2C%20mas%20o%20diferencial%20competitivo%20estar%C3%A1%20na%20capacidade%20de%20integrar%20a%20tecnologia%20ao%20neg%C3%B3cio.%0D%0A%0D%0A Veja o conteúdo completo em https://canalte.ch/cp2/pbj2o
+                - button "Compartilhar com Link" [ref=f133e88] [cursor=pointer]
+            - dialog [ref=f133e92]:
+              - generic [ref=f133e98]:
+                - generic [ref=f133e99]: Seu resumo inteligente do mundo tech!
+                - generic [ref=f133e105]: Assine a newsletter do Canaltech e receba notícias e reviews sobre tecnologia em primeira mão.
+                - generic [ref=f133e106]:
+                  - generic [ref=f133e107]: E-mail
+                  - generic [ref=f133e108]:
+                    - textbox "Preencha seu e-mail" [ref=f133e110]
+                    - button "inscreva-se" [ref=f133e111] [cursor=pointer]
+                - generic [ref=f133e112]:
+                  - checkbox "Confirmo que li, aceito e concordo com os Termos de Uso e Política de Privacidade do Canaltech." [ref=f133e113]
+                  - generic [ref=f133e114] [cursor=pointer]:
+                    - text: Confirmo que li, aceito e concordo com os
+                    - link "Termos de Uso e Política de Privacidade do Canaltech." [ref=f133e115]:
+                      - /url: https://canaltech.com.br/privacidade/
+            - 'figure "Imagem: Pixabay/Tung Nguyen" [ref=f133e117]':
+              - img "Pixabay/Tung Nguyen" [ref=f133e118]
+            - generic [ref=f133e120]:
+              - paragraph [ref=f133e121]:
+                - text: Durante muitos anos, falar em uma
+                - strong [ref=f133e122]: efetiva transformação digital corporativa
+                - text: significava falar sobre investimentos vultosos, equipes especializadas de tecnologia e projetos complexos que, muitas vezes, estavam ao alcance apenas das grandes corporações. Enquanto organizações maiores avançavam com dados, automação e novos modelos de negócio, muitas empresas pequenas e médias acompanhavam esse movimento com mais dificuldade, limitadas por orçamento, estrutura ou falta de profissionais especializados. Agora, já em um novo cenário, a inteligência artificial está mudando essa dinâmica.
+              - paragraph [ref=f133e123]:
+                - text: Assim como a computação em nuvem reduziu barreiras de acesso a tecnologias que antes exigiam grandes infraestruturas,
+                - strong [ref=f133e124]: a IA generativa e os agentes inteligentes estão criando uma nova oportunidade para empresas de diferentes tamanhos acessarem capacidades antes restritas às grandes organizações
+                - text: – um novo fato relevante que democratiza o acesso para negócios com menos recursos e poder e investimento.
+              - paragraph [ref=f133e125]: E, se estamos falando da reinvenção do trabalho e ampliação da produtividade por meio da IA, essas empresas devem estar no centro da conversa. Isso porque representam uma parcela extremamente importante da economia, mas que, historicamente, ficaram atrás na adoção de tecnologias mais avançadas.
+              - heading "O início da experimentação nas PMEs – e o começo de um novo ciclo da IA" [level=2] [ref=f133e126]
+              - generic [ref=f133e127]:
+                - generic [ref=f133e128]:
+                  - img "Canaltech" [ref=f133e129]
+                  - generic [ref=f133e130]:
+                    - generic [ref=f133e131]: O Canaltech está no WhatsApp!
+                    - generic [ref=f133e132]: Entre no canal e acompanhe notícias e dicas de tecnologia
+                - link "WhatsApp" [ref=f133e134] [cursor=pointer]:
+                  - /url: https://canalte.ch/canaltech-no-whatsapp-site
+              - generic [ref=f133e139]:
+                - generic [ref=f133e140]: Continua após a publicidade
+                - iframe [ref=f133e144]:
+                  
+              - paragraph [ref=f133e145]:
+                - text: Um estudo recente do Goldman Sachs com pequenas empresas nos Estados Unidos mostrou que 75% delas já utilizam algum tipo de IA, sendo que 84% relatam ganhos de produtividade e eficiência. Porém, apenas 14% afirmam ter integrado a tecnologia às suas operações principais. O estudo “Transformação Digital nos Pequenos Negócios 2025”, do Sebrae, que traz um recorte brasileiro, aponta que
+                - strong [ref=f133e146]: 44% dos empreendedores de micro e pequenas empresas já utilizaram algum tipo de inteligência artificial em suas operações
+                - text: – mesmo que de forma dispersa.
+              - paragraph [ref=f133e147]:
+                - text: "Os números mostram um movimento claro: a experimentação, seja ela qual e como for, começou. O próximo desafio é justamente"
+                - strong [ref=f133e148]: transformar esse uso pontual em impacto real para o negócio
+                - text: ", e a diferença estará justamente na capacidade de ir além das ferramentas prontas."
+              - paragraph [ref=f133e149]:
+                - text: "Durante a primeira fase da transformação digital, muitas empresas adotaram softwares de mercado para organizar processos, centralizar informações e ganhar eficiência. Agora, a IA abre uma nova possibilidade: construir soluções personalizadas que se adaptem ao funcionamento específico de cada empresa. Isso significa desenvolver sistemas capazes de entender"
+                - strong [ref=f133e150]: processos internos, analisar dados próprios, automatizar tarefas repetitivas e apoiar decisões estratégicas
+                - text: de maneira contextualizada.
+              - paragraph [ref=f133e151]: Uma empresa pode, por exemplo, criar um agente de IA treinado para apoiar sua área comercial, analisando oportunidades e sugerindo próximos passos. Outra pode desenvolver uma solução para interpretar dados operacionais e antecipar demandas. Uma terceira pode automatizar processos administrativos que antes dependiam de horas de trabalho manual.
+              - paragraph [ref=f133e154]: O ponto central é que a tecnologia deixa de ser apenas uma ferramenta utilizada pelos colaboradores e passa a fazer parte da própria forma como a empresa opera.
+              - heading "Um mercado que acompanha a transformação (ou o contrário?)" [level=2] [ref=f133e155]
+              - paragraph [ref=f133e156]: Esse movimento já começa a aparecer no mercado. A Anthropic, por exemplo, avançou nessa direção ao lançar recentemente soluções de IA voltadas para pequenas empresas, com fluxos de trabalho, integrações e funcionalidades pensadas para demandas comuns desse público.
+              - paragraph [ref=f133e157]: "A iniciativa responde a uma dor importante: muitas empresas sabem que precisam utilizar IA, mas não sabem exatamente como aplicá-la aos seus desafios específicos. Segundo a própria empresa, uma parcela significativa dos profissionais de pequenas e médias empresas ainda não sabe quando ou como utilizar inteligência artificial além dos chatbots tradicionais."
+              - generic [ref=f133e158]: Continua após a publicidade
+              - paragraph [ref=f133e163]:
+                - text: Esse é um ponto fundamental. A democratização da IA não depende apenas de disponibilizar modelos mais poderosos, mas de transformar essa tecnologia em algo aplicável ao dia a dia dos negócios. Nesse sentido, as soluções prontas têm um papel importante porque reduzem a barreira inicial, mas
+                - strong [ref=f133e164]: a vantagem competitiva estará nas empresas que conseguirem personalizar a IA conforme suas necessidades, qualidade dos dados e objetivos
+                - text: .
+              - generic [ref=f133e165]:
+                - paragraph [ref=f133e166]: Mais Lidas
+                - listitem [ref=f133e167] [cursor=pointer]:
+                  - link "Por que o próximo ciclo computacional precisa ser construído para todos" [ref=f133e169]:
+                    - /url: https://canaltech.com.br/colunas/por-que-o-proximo-ciclo-computacional-precisa-ser-construido-para-todos/
+                  - img "Por que o próximo ciclo computacional precisa ser construído para todos" [ref=f133e171]
+                - listitem [ref=f133e172] [cursor=pointer]:
+                  - link "Quando o go-to-market vira produto" [ref=f133e174]:
+                    - /url: https://canaltech.com.br/colunas/quando-o-go-to-market-vira-produto/
+                  - img "Quando o go-to-market vira produto" [ref=f133e176]
+              - paragraph [ref=f133e177]: É de se esperar, logo, que a próxima etapa da transformação digital não seja definida por quais empresas têm acesso à inteligência artificial, já que o acesso está se tornando cada vez mais amplo. O diferencial estará em quem consegue integrar essa tecnologia ao próprio modelo de negócio, seguindo suas próprias necessidades.
+              - paragraph [ref=f133e178]:
+                - text: E, para além da discussão acerca da implementação, a grande mudança trazida pela IA provavelmente está sobretudo na possibilidade de
+                - strong [ref=f133e179]: empresas menores deixarem de ser apenas consumidoras de serviços e passarem a construir suas próprias soluções internas
+                - text: . Assim, a partir de agora, espera-se que a vantagem competitiva desses negócios passe a estar mais relacionada à sua própria capacidade de transformar desafios específicos em oportunidades de inovação – e menos ao tamanho de sua estrutura organizacional e tecnológica.
+              - paragraph [ref=f133e180]:
+                - text: Confira também
+                - link "como a geração de receita será a próxima fronteira da escalabilidade com IA" [ref=f133e181] [cursor=pointer]:
+                  - /url: https://canaltech.com.br/colunas/geracao-de-receita-a-proxima-fronteira-da-escalabilidade-com-ia/
+                - text: .
+            - generic [ref=f133e182]:
+              - heading "Recomendados para você" [level=2] [ref=f133e183]
+              - list [ref=f133e184]:
+                - listitem [ref=f133e185]:
+                  - link [ref=f133e186] [cursor=pointer]:
+                    - /url: https://canaltech.com.br/smartphone/quais-celulares-vao-funcionar-com-starlink-sem-antena-lista-atualizada/
+                    - img "Quais celulares vão funcionar com Starlink sem antena? Lista atualizada" [ref=f133e188]
+                    - paragraph [ref=f133e189]: Quais celulares vão funcionar com Starlink sem antena? Lista atualizada
+                - listitem [ref=f133e190]:
+                  - link [ref=f133e191] [cursor=pointer]:
+                    - /url: https://canaltech.com.br/inteligencia-artificial/o-que-e-gemini-spark-conheca-o-agente-de-ia-pessoal-do-google/
+                    - img "O que é Gemini Spark? Conheça o agente de IA pessoal do Google" [ref=f133e193]
+                    - paragraph [ref=f133e194]: O que é Gemini Spark? Conheça o agente de IA pessoal do Google
+        - generic [ref=f133e199]:
+          - heading "Mais no Canaltech" [level=2] [ref=f133e200]
+          - generic [ref=f133e201]:
+            - link [ref=f133e202] [cursor=pointer]:
+              - /url: https://canaltech.com.br/telecom/anatel-liberou-operadora-vai-ressuscitar-oi-no-mercado-telefonia-movel/
+              - figure [ref=f133e203]:
+                - 'img "Anatel liberou: operadora vai \"ressuscitar Oi\" no mercado de telefonia móvel" [ref=f133e204]'
+              - 'heading "Anatel liberou: operadora vai \"ressuscitar Oi\" no mercado de telefonia móvel" [level=3] [ref=f133e205]'
+            - link [ref=f133e206] [cursor=pointer]:
+              - /url: https://canaltech.com.br/apps/google-fotos-lotado-libere-espaco-sem-apagar-suas-melhores-fotos/
+              - figure [ref=f133e207]:
+                - img "Google Fotos lotado? Libere espaço sem apagar suas melhores fotos" [ref=f133e208]
+              - heading "Google Fotos lotado? Libere espaço sem apagar suas melhores fotos" [level=3] [ref=f133e209]
+            - link [ref=f133e210] [cursor=pointer]:
+              - /url: https://canaltech.com.br/smartphone/iphone-18-o-que-esperar-do-proximo-lancamento-da-apple/
+              - figure [ref=f133e211]:
+                - 'img "iPhone 18: o que esperar do próximo lançamento da Apple?" [ref=f133e212]'
+              - 'heading "iPhone 18: o que esperar do próximo lançamento da Apple?" [level=3] [ref=f133e213]'
+            - link [ref=f133e214] [cursor=pointer]:
+              - /url: https://canaltech.com.br/hardware/steam-machine-tem-quase-20-de-perda-de-performance-com-um-pente-de-memoria-ram/
+              - figure [ref=f133e215]:
+                - img "Steam Machine tem quase 20% de perda de performance com um pente de memória RAM" [ref=f133e216]
+              - heading "Steam Machine tem quase 20% de perda de performance com um pente de memória RAM" [level=3] [ref=f133e217]
+            - link [ref=f133e218] [cursor=pointer]:
+              - /url: https://canaltech.com.br/tablet/tablet-gamer-redmagic-astra-2-chega-com-tela-oled-185-hz-e-e-luzes-rgb/
+              - figure [ref=f133e219]:
+                - img "Tablet gamer Redmagic Astra 2 chega com tela OLED 185 Hz e luzes RGB" [ref=f133e220]
+              - heading "Tablet gamer Redmagic Astra 2 chega com tela OLED 185 Hz e luzes RGB" [level=3] [ref=f133e221]
+            - link [ref=f133e222] [cursor=pointer]:
+              - /url: https://canaltech.com.br/inteligencia-artificial/notebooklm-do-google-tem-solucao-para-acabar-com-o-brain-rot/
+              - figure [ref=f133e223]:
+                - img "NotebookLM do Google tem solução para acabar com o brain rot" [ref=f133e224]
+              - heading "NotebookLM do Google tem solução para acabar com o brain rot" [level=3] [ref=f133e225]
+            - link [ref=f133e226] [cursor=pointer]:
+              - /url: https://canaltech.com.br/telecom/advogada-processa-a-tim-mais-de-mil-vezes-e-acaba-condenada-a-pagar-r-100-mil/
+              - figure [ref=f133e227]:
+                - img "Advogada processa TIM mais de mil vezes e acaba condenada a pagar R$ 100 mil" [ref=f133e228]
+              - heading "Advogada processa TIM mais de mil vezes e acaba condenada a pagar R$ 100 mil" [level=3] [ref=f133e229]
+            - link [ref=f133e230] [cursor=pointer]:
+              - /url: https://canaltech.com.br/inteligencia-artificial/12-comandos-para-criar-ou-editar-imagens-no-chatgpt/
+              - figure [ref=f133e231]:
+                - img "12 comandos para criar ou editar imagens no ChatGPT" [ref=f133e232]
+              - heading "12 comandos para criar ou editar imagens no ChatGPT" [level=3] [ref=f133e233]
+            - link [ref=f133e234] [cursor=pointer]:
+              - /url: https://canaltech.com.br/telecom/vivo-e-punida-com-multa-de-r-500-mil-por-cobrancas-indevidas-de-clientes/
+              - figure [ref=f133e235]:
+                - img "Vivo é punida com multa de R$ 500 mil por cobranças indevidas de clientes" [ref=f133e236]
+              - heading "Vivo é punida com multa de R$ 500 mil por cobranças indevidas de clientes" [level=3] [ref=f133e237]
+            - link [ref=f133e238] [cursor=pointer]:
+              - /url: https://canaltech.com.br/seguranca/sinais-meu-celular-foi-hackeado-o-que-fazer/
+              - figure [ref=f133e239]:
+                - img "Meu celular foi hackeado? 9 sinais e o que fazer agora" [ref=f133e240]
+              - heading "Meu celular foi hackeado? 9 sinais e o que fazer agora" [level=3] [ref=f133e241]
+            - link [ref=f133e242] [cursor=pointer]:
+              - /url: https://canaltech.com.br/entretenimento/a-casa-do-dragao-atores-comentam-morte-tragica-e-beijo-polemico-da-temporada-3/
+              - figure [ref=f133e243]:
+                - 'img "A Casa do Dragão: atores comentam morte trágica e beijo polêmico da temporada 3" [ref=f133e244]'
+              - 'heading "A Casa do Dragão: atores comentam morte trágica e beijo polêmico da temporada 3" [level=3] [ref=f133e245]'
+            - link [ref=f133e246] [cursor=pointer]:
+              - /url: https://canaltech.com.br/meio-ambiente/qual-e-a-diferenca-entre-uma-lhama-e-uma-alpaca/
+              - figure [ref=f133e247]:
+                - img "Qual é a diferença entre uma lhama e uma alpaca?" [ref=f133e248]
+              - heading "Qual é a diferença entre uma lhama e uma alpaca?" [level=3] [ref=f133e249]
+      - iframe [ref=f133e253]:
+        - generic [ref=f148e5]:
+          - link [ref=f148e7] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsud2xXAKvab5uAiq0rBKiQ1HmtYuK48cTVI-RoVsDMaMjIbNXU-ExKJb2pIQc853IulrKm_6P9QzwLGweg8Z7IjTTkEADNMSSl07v7ED9hSBmN3w9zh0B-Xtj5NbDjlb5Sf-GQUYCe3GFRkum4VGS5puJN3wTx7xTLUuzy8yParaM_muRmMpq7dBSgszLiq2IQ-9Kf6DeuvHsNMcPo7LE6TWKRPGLa_DQd7FML4opFuztYQ3obTuakz8DyQgVhXnRQnj0SjgFOvCN9JsN9KSDjftNhtoC6mI0AcSOM_x0K4qR2gjrGvHDQW09mpBC_z_Hc6YT2bH_ktdm0w8Dosf7CUvXKte8VE-MS38On9vFfw1kb5iLgtwg-KSemI4VsTFrTkAkOKw_731Cu4QfjSFl4wfkYQmnKs&sai=AMfl-YRDlBiDlX7oqZgvweyLluOIEBh-lokxkKbQUSlxCxPBHvpGXUb1PJgiz4s0n554g7efo0D0qjbvfemAz6jhvNZk9TgxIChdp28RnPUpX-b4ph5PvJjP8jrGRzZLe_-ykt-JvdkNLuHe47GZZj6nlNnmOG4TdlCZHvL26_9QrwRWHZlgd_w3LgLw6yt6jXpaXZEh94lBCx9QrmcWKr90ZA9PbxFL9OXyRFryIoWeKoeC1s84VqlpM4Mcm03iGpzfMzGLGu1tru3Y_0Q77-jJH1q5sf4tCN7ua26Rc4AXDDveuG7jCiRqp728P3XL71Dg8LmqYtSkQX49wQSU7wFW-AM52LFuBzti70f4NJmt5oFmcLMmUDNkHE8BBmEOJbL0nM-95vmnsV7peF_vKBvNdss&sig=Cg0ArKJSzHsWhkOIisfhEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Signature eleva o padrão da Motorola" [ref=f148e10] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsud2xXAKvab5uAiq0rBKiQ1HmtYuK48cTVI-RoVsDMaMjIbNXU-ExKJb2pIQc853IulrKm_6P9QzwLGweg8Z7IjTTkEADNMSSl07v7ED9hSBmN3w9zh0B-Xtj5NbDjlb5Sf-GQUYCe3GFRkum4VGS5puJN3wTx7xTLUuzy8yParaM_muRmMpq7dBSgszLiq2IQ-9Kf6DeuvHsNMcPo7LE6TWKRPGLa_DQd7FML4opFuztYQ3obTuakz8DyQgVhXnRQnj0SjgFOvCN9JsN9KSDjftNhtoC6mI0AcSOM_x0K4qR2gjrGvHDQW09mpBC_z_Hc6YT2bH_ktdm0w8Dosf7CUvXKte8VE-MS38On9vFfw1kb5iLgtwg-KSemI4VsTFrTkAkOKw_731Cu4QfjSFl4wfkYQmnKs&sai=AMfl-YRDlBiDlX7oqZgvweyLluOIEBh-lokxkKbQUSlxCxPBHvpGXUb1PJgiz4s0n554g7efo0D0qjbvfemAz6jhvNZk9TgxIChdp28RnPUpX-b4ph5PvJjP8jrGRzZLe_-ykt-JvdkNLuHe47GZZj6nlNnmOG4TdlCZHvL26_9QrwRWHZlgd_w3LgLw6yt6jXpaXZEh94lBCx9QrmcWKr90ZA9PbxFL9OXyRFryIoWeKoeC1s84VqlpM4Mcm03iGpzfMzGLGu1tru3Y_0Q77-jJH1q5sf4tCN7ua26Rc4AXDDveuG7jCiRqp728P3XL71Dg8LmqYtSkQX49wQSU7wFW-AM52LFuBzti70f4NJmt5oFmcLMmUDNkHE8BBmEOJbL0nM-95vmnsV7peF_vKBvNdss&sig=Cg0ArKJSzHsWhkOIisfhEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Motorola" [ref=f148e12] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsud2xXAKvab5uAiq0rBKiQ1HmtYuK48cTVI-RoVsDMaMjIbNXU-ExKJb2pIQc853IulrKm_6P9QzwLGweg8Z7IjTTkEADNMSSl07v7ED9hSBmN3w9zh0B-Xtj5NbDjlb5Sf-GQUYCe3GFRkum4VGS5puJN3wTx7xTLUuzy8yParaM_muRmMpq7dBSgszLiq2IQ-9Kf6DeuvHsNMcPo7LE6TWKRPGLa_DQd7FML4opFuztYQ3obTuakz8DyQgVhXnRQnj0SjgFOvCN9JsN9KSDjftNhtoC6mI0AcSOM_x0K4qR2gjrGvHDQW09mpBC_z_Hc6YT2bH_ktdm0w8Dosf7CUvXKte8VE-MS38On9vFfw1kb5iLgtwg-KSemI4VsTFrTkAkOKw_731Cu4QfjSFl4wfkYQmnKs&sai=AMfl-YRDlBiDlX7oqZgvweyLluOIEBh-lokxkKbQUSlxCxPBHvpGXUb1PJgiz4s0n554g7efo0D0qjbvfemAz6jhvNZk9TgxIChdp28RnPUpX-b4ph5PvJjP8jrGRzZLe_-ykt-JvdkNLuHe47GZZj6nlNnmOG4TdlCZHvL26_9QrwRWHZlgd_w3LgLw6yt6jXpaXZEh94lBCx9QrmcWKr90ZA9PbxFL9OXyRFryIoWeKoeC1s84VqlpM4Mcm03iGpzfMzGLGu1tru3Y_0Q77-jJH1q5sf4tCN7ua26Rc4AXDDveuG7jCiRqp728P3XL71Dg8LmqYtSkQX49wQSU7wFW-AM52LFuBzti70f4NJmt5oFmcLMmUDNkHE8BBmEOJbL0nM-95vmnsV7peF_vKBvNdss&sig=Cg0ArKJSzHsWhkOIisfhEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Saiba mais" [ref=f148e14] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsud2xXAKvab5uAiq0rBKiQ1HmtYuK48cTVI-RoVsDMaMjIbNXU-ExKJb2pIQc853IulrKm_6P9QzwLGweg8Z7IjTTkEADNMSSl07v7ED9hSBmN3w9zh0B-Xtj5NbDjlb5Sf-GQUYCe3GFRkum4VGS5puJN3wTx7xTLUuzy8yParaM_muRmMpq7dBSgszLiq2IQ-9Kf6DeuvHsNMcPo7LE6TWKRPGLa_DQd7FML4opFuztYQ3obTuakz8DyQgVhXnRQnj0SjgFOvCN9JsN9KSDjftNhtoC6mI0AcSOM_x0K4qR2gjrGvHDQW09mpBC_z_Hc6YT2bH_ktdm0w8Dosf7CUvXKte8VE-MS38On9vFfw1kb5iLgtwg-KSemI4VsTFrTkAkOKw_731Cu4QfjSFl4wfkYQmnKs&sai=AMfl-YRDlBiDlX7oqZgvweyLluOIEBh-lokxkKbQUSlxCxPBHvpGXUb1PJgiz4s0n554g7efo0D0qjbvfemAz6jhvNZk9TgxIChdp28RnPUpX-b4ph5PvJjP8jrGRzZLe_-ykt-JvdkNLuHe47GZZj6nlNnmOG4TdlCZHvL26_9QrwRWHZlgd_w3LgLw6yt6jXpaXZEh94lBCx9QrmcWKr90ZA9PbxFL9OXyRFryIoWeKoeC1s84VqlpM4Mcm03iGpzfMzGLGu1tru3Y_0Q77-jJH1q5sf4tCN7ua26Rc4AXDDveuG7jCiRqp728P3XL71Dg8LmqYtSkQX49wQSU7wFW-AM52LFuBzti70f4NJmt5oFmcLMmUDNkHE8BBmEOJbL0nM-95vmnsV7peF_vKBvNdss&sig=Cg0ArKJSzHsWhkOIisfhEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+  - alert [ref=f133e254]

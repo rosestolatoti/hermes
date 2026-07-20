@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fabricio Browser Step 5</title>
+  </head>
+  <body>
+    <h1>Fabricio Browser Step 5</h1>
+    <label for="nome">Nome</label>
+    <input id="nome" aria-label="Nome" />
+    <button
+      id="aplicar"
+      aria-label="Aplicar"
+      onclick="const v=document.getElementById('nome').value;document.getElementById('status').textContent=v||'vazio';console.log('status:'+(v||'vazio'));"
+    >
+      Aplicar
+    </button>
+    <p id="status">vazio</p>
+    <script>console.log('page-loaded');</script>
+  </body>
+</html>

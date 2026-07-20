@@ -1,0 +1,58 @@
+[2:2:0625/115301.961149:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:208] open /home/fabiorjvr/.config/google-chrome/Crash Reports/settings.dat: Sistema de arquivos somente para leitura (30)
+[2:2:0625/115301.961537:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:208] open /home/fabiorjvr/.config/google-chrome/Crash Reports/settings.dat: Sistema de arquivos somente para leitura (30)
+
+(process:2): dconf-CRITICAL **: 11:53:02.101: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.105: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.106: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.106: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.106: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.106: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.106: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.122: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+[2:39:0625/115302.150404:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 41: Sistema de arquivos somente para leitura (30)
+[2:21:0625/115302.189958:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:208] open /home/fabiorjvr/.config/google-chrome/Crash Reports/settings.dat: Sistema de arquivos somente para leitura (30)
+
+(process:2): dconf-CRITICAL **: 11:53:02.298: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+[2:39:0625/115302.299151:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 58: Arquivo ou diretório inexistente (2)
+
+(process:2): dconf-CRITICAL **: 11:53:02.300: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(process:2): dconf-CRITICAL **: 11:53:02.346: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+[2:39:0625/115302.423401:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 73: Sistema de arquivos somente para leitura (30)
+[2:39:0625/115302.424803:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 74: Sistema de arquivos somente para leitura (30)
+[2:39:0625/115302.440932:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 90: Sistema de arquivos somente para leitura (30)
+[2:39:0625/115302.452971:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 92: Sistema de arquivos somente para leitura (30)
+[2:2:0625/115302.467567:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.InvalidArgs: Process 2 is a kernel thread, refusing.
+[2:39:0625/115302.474781:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 107: Arquivo ou diretório inexistente (2)
+[2:39:0625/115302.514925:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 121: Arquivo ou diretório inexistente (2)
+[2:39:0625/115302.606324:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 130: Arquivo ou diretório inexistente (2)
+
+(example.com:2): dconf-CRITICAL **: 11:53:02.625: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(example.com:2): dconf-CRITICAL **: 11:53:02.626: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+
+(example.com:2): dconf-CRITICAL **: 11:53:02.636: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+[2:39:0625/115302.642215:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:279] Failed to adjust OOM score of renderer with pid 139: Arquivo ou diretório inexistente (2)
+[2:22:0625/115302.653232:ERROR:crypto/nss_util.cc:225] Error initializing NSS with a persistent database (sql:/home/fabiorjvr/.pki/nssdb): NSS error code: -8126
+
+(example.com:2): dconf-CRITICAL **: 11:53:02.678: unable to create file '/run/user/1000/dconf/user': Sistema de arquivos somente para leitura.  dconf will not work properly.
+<!DOCTYPE html>
+<html lang="en"><head><title>Example Domain</title><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style></head><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.</p><p><a href="https://iana.org/domains/example">Learn more</a></p></div>
+</body></html>

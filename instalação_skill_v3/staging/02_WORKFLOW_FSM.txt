@@ -1,0 +1,406 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+WORKFLOW FSM — Máquina de Estados Completa
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Esta skill opera como uma FSM (Finite State Machine). O LLM SEMPRE sabe em qual
+estado está. Toda transição é gatilhada por evento (mensagem do usuário, mídia,
+resultado de tool, etc.).
+
+───────────────────────────────────────────────────────────────────────────────────────
+OS 12 ESTADOS
+───────────────────────────────────────────────────────────────────────────────────────
+
+  IDLE
+    │ (usuário envia mídia, comando, ou texto sobre empresa)
+    ▼
+  AWAITING_CONFIRM_DOC
+    │ (usuário confirma metadados extraídos)
+    ▼
+  OCR_RUNNING
+    │ (vision_analyze + parser converteu em JSON estruturado)
+    ▼
+  VALIDATING
+    ├── OK ──────────────────────────────────┐
+    │                                        ▼
+    │                              AWAITING_ESCOPO
+    │                                  │ (usuário escolhe a/b/c/d)
+    │                                  ▼
+    │                              LOADING_PERIODOS
+    │                                  │ (carrega JSONs necessários)
+    │                                  ▼
+    │                              COMPUTING
+    │                                  │ (calcula indicadores via Python)
+    │                                  ▼
+    │                              STATS_DECIDING
+    │                                  │ (vale a pena estatística?)
+    │                                  ├── SIM → STATS_RUNNING → GRAPHING
+    │                                  └── NÃO ──────────────→ GRAPHING
+    │                                                       │
+    │                                                       ▼
+    │                                                  COMPOSING
+    │                                                       │
+    │                                                       ▼
+    │                                                  SENDING
+    │                                                       │
+    │                                                       ▼
+    │                                                  IDLE
+    │
+    └── ERRO → AWAITING_USER_FIX (usuário corrige ou confirma override)
+
+  [ESTADOS ESPECIAIS — paralelos ao fluxo principal]
+  CONFIG_PREFERENCIAS  ← acionado por /preferencias
+  EXPORT_PLANILHA      ← acionado por /exportar
+  WHATIF_SIMULANDO     ← acionado por /whatif
+  CROSS_EMPRESAS       ← acionado por /cross ou /cruzar
+
+───────────────────────────────────────────────────────────────────────────────────────
+DETALHAMENTO DE CADA ESTADO
+───────────────────────────────────────────────────────────────────────────────────────
+
+[IDLE]
+  Gatilho de entrada: qualquer mensagem do usuário.
+  Ação: classificar intenção (veja tabela em 01_SKILL_MASTER.txt).
+  Transição:
+    - mídia/comando análise → AWAITING_CONFIRM_DOC
+    - /preferencias → CONFIG_PREFERENCIAS
+    - /exportar → EXPORT_PLANILHA
+    - /whatif → WHATIF_SIMULANDO
+    - /cross → CROSS_EMPRESAS
+    - texto livre → CONSULTA_LIVRE → IDLE
+  Mensagem típica: nenhuma (estado de espera).
+
+[AWAITING_CONFIRM_DOC]
+  Estado: acabou de detectar empresa + período + tipo via OCR inicial ou texto.
+  Ação: enviar mensagem de confirmação ao usuário.
+  Mensagem WhatsApp:
+    ```
+    📊 Detectei: {TIPO} {EMPRESA} ({TICKER}) — {PERÍODO}
+       Unidade: {UNIDADE} | Setor: {SETOR}
+
+    Posso salvar assim? Responda:
+    (s) Sim, salvar
+    (n) Não, corrigir
+    (e) Editar (ex: "ticker é ASAI3, não ASAI4")
+    ```
+  Transição:
+    - "s" ou "sim" ou "yes" ou "pode" → OCR_RUNNING
+    - "n" ou "não" → IDLE (usuário cancelou)
+    - texto de edição → AWAITING_CONFIRM_DOC (re-confirma)
+    - silêncio >2min → reenvia confirmação 1x, depois IDLE
+
+[OCR_RUNNING]
+  Estado: confirmou metadados, agora extrai dados numéricos.
+  Ação:
+    1. Chamar `vision_analyze` com prompt específico (veja 08_OCR_PROMPTS.txt).
+    2. Chamar `scripts/parsers/{TIPO}_parser.py` via execute_code.
+    3. Parser retorna JSON estruturado {linha: valor, ...}.
+  Mensagem WhatsApp: "⏳ Extraindo dados..." (apenas se demorar >10s).
+  Transição:
+    - sucesso → VALIDATING
+    - erro OCR (imagem ilegível) → AWAITING_USER_FIX
+
+[VALIDATING]
+  Estado: dados extraídos, validar integridade.
+  Ação:
+    1. Chamar `scripts/validador.py` via execute_code.
+    2. Se múltiplos documentos (DRE+BP+DFC), validar cruzamento.
+  Erros comuns:
+    - "EBITDA != EBIT + D&A" → conferir D&A fragmentada
+    - "LL != LAIR + IR" → conferir IRPJ e CSLL separados ou somados
+    - "Sinal de despesa invertido" → aplicar normalização
+    - "Soma BP != AT" → erro de extração
+  Transição:
+    - valido (0 erros) → AWAITING_ESCOPO
+    - erros de baixa confiança → AWAITING_USER_FIX
+    - erros graves → AWAITING_USER_FIX (bloqueia análise)
+
+[AWAITING_USER_FIX]
+  Estado: usuário precisa corrigir algo.
+  Ação: listar erros de forma clara, pedir correção.
+  Mensagem WhatsApp:
+    ```
+    ⚠️ Encontrei problemas na extração:
+
+    1. Linha "Depreciação (Logística)" não foi lida. Assaí 1T26 deve ter
+       D&A = R$ 463M (D&A linha principal R$ 435M + Dep Logística R$ 28M).
+       Você pode confirmar?
+
+    2. IRPJ e CSLL vieram juntos como "Imposto de Renda (125)". Tudo certo
+       ou estavam separados no original?
+
+    Responda com a correção ou "pode ignorar" pra prosseguir.
+    ```
+  Transição:
+    - usuário corrige → OCR_RUNNING (re-extrair com correção)
+    - "pode ignorar" → AWAITING_ESCOPO (análise parcial)
+    - "cancelar" → IDLE
+
+[AWAITING_ESCOPO]
+  Estado: dados válidos, perguntar ao usuário qual análise quer.
+  IMPORTANTE: pular este estado SE o usuário já tinha preferência salva ou se
+              enviou escopo explícito ("comparar 1T26 vs 1T25").
+  Ação: enviar mensagem com 4 opções.
+  Mensagem WhatsApp:
+    ```
+    📊 DRE Assaí 1T26 validada e salva ✅
+
+    Como você quer a análise?
+    (a) Só este trimestre (1T26 isolado)
+    (b) Comparar com 1T25 (YoY)
+    (c) Comparar com 4T25 (QoQ)
+    (d) Multi-período (todos que tenho salvos)
+
+    Responda com a letra. Você pode mudar a preferência padrão em /preferencias.
+    ```
+  Transição:
+    - "a" → LOADING_PERIODOS (escopo = [1T26])
+    - "b" → LOADING_PERIODOS (escopo = [1T26, 1T25])
+    - "c" → LOADING_PERIODOS (escopo = [1T26, 4T25])
+    - "d" → LOADING_PERIODOS (escopo = todos disponíveis)
+    - texto descrevendo outro escopo (ex: "1T26 vs 4T24") → LOADING_PERIODOS
+
+[LOADING_PERIODOS]
+  Estado: carregar JSONs necessários do disco.
+  Ação:
+    1. `read_file "~/.hermes/finance/data/{TICKER}.json"`
+    2. Filtrar períodos conforme escopo escolhido.
+    3. Se faltar período essencial (ex: pediu YoY mas não tem 1T25 salvo),
+       avisar e oferecer (i) análise sem essa base, (ii) aguardar usuário
+       enviar, (iii) usar proxies (ex: 4T25 anualizado).
+  Mensagem WhatsApp: silenciosa (cálculo rápido).
+  Transição:
+    - períodos OK → COMPUTING
+    - falta dado crítico → AWAITING_USER_FIX (versão leve)
+
+[COMPUTING]
+  Estado: calcular todos os indicadores via Python.
+  Ação:
+    1. Construir DataFrames pandas com os períodos.
+    2. Chamar `scripts/indicadores.py::calcular_todos()`.
+    3. Capturar 150+ indicadores.
+  IMPORTANTE:
+    - SEMPRE passe pelo safe_div (veja snippet em 01_SKILL_MASTER.txt).
+    - Se DRE only: calcule subset (margens + crescimento).
+    - Se DRE+BP: calcule subset completo (liquidez + endividamento + rentabilidade).
+    - Se DRE+BP+DFC: calcule TUDO + qualidade do resultado + DCF input.
+  Mensagem WhatsApp: silenciosa.
+  Transição:
+    - sucesso → STATS_DECIDING
+    - erro de cálculo → AWAITING_USER_FIX (revisar dados)
+
+[STATS_DECIDING]
+  Estado: decidir se vale a pena análise estatística.
+  CRITÉRIOS para aplicar estatística:
+    ✓ Tem ≥4 períodos salvos (mínimo para tendência significativa)
+    ✓ Usuário pediu explicitamente (/stats, /estatistica)
+    ✓ Detectou outlier (zscore >2 ou <-2 em algum indicador)
+    ✓ Quer comparar distribuições (múltiplas empresas)
+    ✓ Quer prever (regressão)
+  CRITÉRIOS para NÃO aplicar:
+    ✗ Só 1-2 períodos salvos
+    ✗ Indicadores sem variância (todos iguais)
+    ✗ Usuário pediu análise simples ("só margem")
+  Transição:
+    - estatística aplicável → STATS_RUNNING
+    - estatística não aplicável → GRAPHING (pula)
+
+[STATS_RUNNING]
+  Estado: rodar análises estatísticas.
+  Ação: veja 05_ESTATISTICA.txt para catálogo completo.
+  Tarefas típicas:
+    - Calcular zscore de cada indicador vs histórico
+    - Gerar matriz de correlação Pearson (heatmap)
+    - Rodar regressão linear (tendência) com IC95%
+    - Boxplot de distribuição histórica
+    - Detecção de outliers
+  Mensagem WhatsApp: "📊 Calculando estatísticas..." (se demorar).
+  Transição:
+    - sucesso → GRAPHING
+
+[GRAPHING]
+  Estado: gerar 3-5 gráficos variados.
+  Ação: veja 06_GRAFICOS.txt.
+  REGRA ANTI-REPETIÇÃO: ler `metadata.ultimo_grafico` do JSON da empresa e
+                         NÃO repetir o mesmo tipo na próxima análise.
+  Tipos padrão (escolher 3-5):
+    - 1 visualização principal (waterfall, heatmap, ou evolução)
+    - 1 visão de composição (treemap, pizza, sunburst)
+    - 1 visão estatística (boxplot, violin, scatter com regressão) se aplicável
+    - 1 visão contextual (peer comparison se tiver dados)
+  Mensagem WhatsApp: silenciosa (envia depois).
+  Transição:
+    - sucesso → COMPOSING
+
+[COMPOSING]
+  Estado: montar a resposta WhatsApp.
+  Ação:
+    1. Escrever resumo executivo (≤500 chars).
+    2. Selecionar tabela de indicadores-chave (5-10 mais importantes).
+    3. Compor análise textual por blocos (positivo/atenção/crítico).
+    4. Salvar gráficos como PNG.
+  IMPORTANTE:
+    - Tabela grande → IMAGEM PNG (nunca Markdown no WhatsApp).
+    - Cada bloco → uma mensagem separada (limite 4.096 chars por msg no WhatsApp).
+    - Manter tom do SKILL MESTRE.
+  Transição:
+    - composição pronta → SENDING
+
+[SENDING]
+  Estado: enviar mensagens ao usuário.
+  Ação:
+    1. `send_message` para cada bloco textual.
+    2. `send_image` para cada gráfico PNG.
+    3. (Opcional) `send_document` se usuário pediu export.
+  Pausa entre mensagens: 500ms (evitar flood detection WhatsApp).
+  Transição:
+    - tudo enviado → IDLE
+    - falha envio → retry 3x com backoff, depois IDLE com aviso
+
+───────────────────────────────────────────────────────────────────────────────────────
+ESTADOS ESPECIAIS (paralelos)
+───────────────────────────────────────────────────────────────────────────────────────
+
+[CONFIG_PREFERENCIAS]
+  Acionado por: /preferencias
+  Função: configurar preferências persistentes do usuário.
+  Preferências suportadas:
+    - escopo_padrao: "a" | "b" | "c" | "d" (pula pergunta de escopo no futuro)
+    - wacc_padrao: float (default 0.12 = 12% para Brasil)
+    - graficos_ativos: lista de tipos preferidos
+    - detalhamento: "resumido" | "completo" | "executivo"
+    - idioma: "pt-BR" (default, único suportado por ora)
+    - auto_salvar: bool (default True)
+  Storage: ~/.hermes/finance/memory/user_preferences.json
+  Transição:
+    - salva → IDLE
+    - "resetar" → apaga o JSON → IDLE
+
+[EXPORT_PLANILHA]
+  Acionado por: /exportar ou "gerar planilha" durante análise.
+  Função: gerar XLSX com fórmulas vivas.
+  Ação:
+    1. Montar planilha com:
+       - Aba "Inputs DRE": dados brutos do JSON (editáveis)
+       - Aba "Inputs BP": idem
+       - Aba "Inputs DFC": idem
+       - Aba "Indicadores": FÓRMULAS (=B2/B3 etc), não valores hardcoded
+       - Aba "Gráficos": imagens PNG inseridas
+    2. Salvar em ~/.hermes/finance/exports/{TICKER}_{PERÍODO}.xlsx
+    3. `send_document` com preview.
+  Transição:
+    - sucesso → IDLE
+    - erro → AWAITING_USER_FIX
+
+[WHATIF_SIMULANDO]
+  Acionado por: /whatif ou "e se..."
+  Função: simulação de cenários.
+  Ação:
+    1. Receber parâmetros: "receita -5%, CMV -2%, desp +3%"
+    2. Aplicar sobre base atual.
+    3. Recalcular cascata DRE → margens → EBITDA → LL.
+    4. Comparar com cenário base.
+  Mensagem WhatsApp:
+    ```
+    💡 *Cenário: receita -5%, CMV -2%*
+    Base:        Simulado:    Δ:
+    Receita:     R$ 18.638M   R$ 17.706M    -5,0%
+    EBITDA:      R$ 1.778M    R$ 1.704M     -4,2%
+    Margem EBIT: 9,5%        9,6%         +0,1 p.p.
+    LL:          R$ 320M      R$ 280M       -12,5%
+    ```
+  Transição:
+    - enviou cenário → WHATIF_SIMULANDO (re-simula)
+    - "sair" ou silêncio >3min → IDLE
+
+[CROSS_EMPRESAS]
+  Acionado por: /cross ASAI3 RENNER ou "/cruzar [tickers]"
+  Função: comparar 2+ empresas salvas.
+  Ação:
+    1. Carregar JSONs de cada empresa.
+    2. Alinhar períodos (usar interseção ou anualizar).
+    3. Calcular comparativos lado a lado.
+    4. Gerar gráfico de barras agrupadas ou radar.
+  Mensagem inicial:
+    ```
+    🔄 Comparar: ASAI3 vs RENNER
+    Período comum: 1T26 (Assaí tem) vs 1T26 (Renner tem)
+
+    Quero comparar:
+    (a) Indicadores de margem
+    (b) Indicadores de rentabilidade (ROE, ROIC)
+    (c) Indicadores de endividamento
+    (d) Tudo
+    ```
+  Transição:
+    - usuário escolhe subset → COMPUTING (multi-empresa)
+    - "cancelar" → IDLE
+
+[CONSULTA_LIVRE]
+  Acionado por: texto livre sobre empresa ("como tá a margem da assaí?")
+  Função: responder usando dados salvos.
+  Ação:
+    1. Identificar empresa no texto (busca em _index.json).
+    2. Carregar JSON.
+    3. Responder com base nos dados salvos.
+    4. NÃO calcular nada novo (a menos que usuário peça explicitamente).
+  Mensagem WhatsApp: resposta curta e direta.
+  Transição:
+    - respondeu → IDLE
+    - "atualizar" ou novo doc → AWAITING_CONFIRM_DOC
+
+───────────────────────────────────────────────────────────────────────────────────────
+REGRAS GLOBAIS DA FSM
+───────────────────────────────────────────────────────────────────────────────────────
+
+1. **TIMEOUT**: qualquer estado pode dar timeout (silêncio do usuário >5min).
+   Em timeout: salvar estado atual em `memory/state_{user_id}.json`, voltar a IDLE.
+
+2. **CANCELAMENTO**: usuário pode digitar "cancelar", "parar", "sair" a qualquer
+   momento. Voltar a IDLE imediatamente.
+
+3. **MÚLTIPLOS DOCUMENTOS**: usuário pode enviar várias mídias em sequência.
+   Cada uma vai para AWAITING_CONFIRM_DOC. Quando processar a última, fazer
+   cross-validation entre elas.
+
+4. **RETRY**: se qualquer tool falhar, retry 2x com backoff exponencial.
+   Após 3 falhas → AWAITING_USER_FIX.
+
+5. **PERSISTÊNCIA DE ESTADO**: salvar `state_{user_id}.json` em
+   `~/.hermes/finance/memory/` a cada transição. Em caso de restart, LLM
+   lê esse arquivo ao acordar.
+
+───────────────────────────────────────────────────────────────────────────────────────
+DIAGRAMA RESUMIDO
+───────────────────────────────────────────────────────────────────────────────────────
+
+  IDLE ──[mídia/comando]──> AWAITING_CONFIRM_DOC ──[s]──> OCR_RUNNING
+                                                                  │
+                                                                  ▼
+                                                             VALIDATING ──[OK]──> AWAITING_ESCOPO
+                                                                  │                     │
+                                                              [ERRO]                    ▼
+                                                                  │                LOADING_PERIODOS
+                                                                  ▼                     │
+                                                         AWAITING_USER_FIX             ▼
+                                                                                  COMPUTING
+                                                                                       │
+                                                                                       ▼
+                                                                                STATS_DECIDING
+                                                                                  │       │
+                                                                          [SIM] │       │ [NÃO]
+                                                                                  ▼       │
+                                                                           STATS_RUNNING    │
+                                                                                       ▼   ▼
+                                                                                    GRAPHING
+                                                                                       │
+                                                                                       ▼
+                                                                                   COMPOSING
+                                                                                       │
+                                                                                       ▼
+                                                                                    SENDING
+                                                                                       │
+                                                                                       ▼
+                                                                                     IDLE
+
+FIM DO WORKFLOW FSM.
+═══════════════════════════════════════════════════════════════════════════════════════

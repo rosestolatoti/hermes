@@ -1,0 +1,338 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - link [ref=f6e5] [cursor=pointer]:
+        - /url: /
+        - img "Kiwify" [ref=f6e6]
+      - button [ref=f6e7]
+    - generic [ref=f6e10]:
+      - generic [ref=f6e11]:
+        - link [ref=f6e12] [cursor=pointer]:
+          - /url: /
+          - img "Kiwify" [ref=f6e13]
+        - button [ref=f6e14]
+      - navigation [ref=f6e17]:
+        - list [ref=f6e18]:
+          - listitem [ref=f6e19]:
+            - link "Taxas" [ref=f6e20] [cursor=pointer]:
+              - /url: /#taxas
+          - listitem [ref=f6e21]:
+            - link "FAQ" [ref=f6e22] [cursor=pointer]:
+              - /url: /#faq
+          - listitem [ref=f6e23]:
+            - link "Ajuda" [ref=f6e24] [cursor=pointer]:
+              - /url: https://ajuda.kiwify.com.br
+          - listitem [ref=f6e25]:
+            - link "Sobre nós" [ref=f6e26] [cursor=pointer]:
+              - /url: /sobre-nos
+          - listitem [ref=f6e27]:
+            - link "Curso Kiwify" [ref=f6e28] [cursor=pointer]:
+              - /url: https://youtu.be/UIpxc2nn8QA?feature=shared
+          - listitem [ref=f6e29]:
+            - link "Login" [ref=f6e30] [cursor=pointer]:
+              - /url: https://dashboard.kiwify.com/login?lang=pt
+          - listitem [ref=f6e31]:
+            - link "Cadastrar agora" [ref=f6e32] [cursor=pointer]:
+              - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+      - contentinfo [ref=f6e33]:
+        - separator [ref=f6e34]
+        - generic [ref=f6e37]:
+          - link "instagram.com" [ref=f6e38] [cursor=pointer]:
+            - /url: https://www.instagram.com/kiwify
+          - link "youtube.com" [ref=f6e41] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/KiwifyBrasil
+          - link "tiktok.com" [ref=f6e44] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@kiwify.oficial
+          - link "facebook.com" [ref=f6e47] [cursor=pointer]:
+            - /url: https://facebook.com/kiwify.br
+  - main [ref=f6e50]:
+    - generic [ref=f6e52]:
+      - generic [ref=f6e53]:
+        - generic [ref=f6e55]:
+          - heading "Venda seu curso online" [level=1] [ref=f6e56]
+          - paragraph [ref=f6e57]: Transforme o seu conhecimento em um curso online e crie seu negócio na internet
+        - figure [ref=f6e58]:
+          - img "Venda seu curso online" [ref=f6e59]
+      - link "Cadastrar agora" [ref=f6e61] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+      - generic [ref=f6e62]:
+        - separator [ref=f6e63]
+        - heading "Confira os benefícios exclusivos da Kiwify para ajudar a aumentar suas vendas e escalar seu negócio." [level=3] [ref=f6e64]
+    - generic [ref=f6e66]:
+      - generic [ref=f6e67]:
+        - generic [ref=f6e69]:
+          - 'heading "Área de Membros Premium: seu curso com design cinematográfico" [level=2] [ref=f6e70]'
+          - paragraph [ref=f6e71]: A Kiwify oferece uma área de membros premium personalizável, que conta com um layout cinematográfico, similar a sua plataforma de streaming favorita.
+          - paragraph [ref=f6e72]: Trazendo um diferencial para a identidade visual do seu curso e proporcionando uma experiência única para seu aluno.
+          - paragraph [ref=f6e73]:
+            - text: Hospede e gerencie o seu curso online na nossa plataforma,
+            - strong [ref=f6e74]: sem custos extras
+            - text: .
+        - figure [ref=f6e75]:
+          - 'img "Área de Membros Premium: seu curso com design cinematográfico" [ref=f6e76]'
+      - link "Cadastrar agora" [ref=f6e78] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e80]:
+      - generic [ref=f6e81]:
+        - generic [ref=f6e83]:
+          - heading "Mais vendas aprovadas" [level=2] [ref=f6e84]
+          - paragraph [ref=f6e85]: Através do KiwiPay, o processador de pagamentos próprio da Kiwify, não dependemos de intermediários que poderiam recusar suas vendas. Desta forma, oferecemos altas taxas de aprovação.
+          - paragraph [ref=f6e86]: "Alguns de nossos clientes chegam a ter taxa de aprovação de cartão de mais de 90%:"
+        - figure [ref=f6e87]:
+          - img "Mais vendas aprovadas" [ref=f6e88]
+      - link "Cadastrar agora" [ref=f6e90] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e92]:
+      - generic [ref=f6e93]:
+        - generic [ref=f6e95]:
+          - heading "Grave seu próprio episódio do Kiwicast" [level=2] [ref=f6e96]
+          - paragraph [ref=f6e97]: O Kiwicast é o podcast oficial da Kiwify, que conta com milhões de visualizações mensais.
+          - paragraph [ref=f6e98]:
+            - text: Ao faturar R$1 milhão na plataforma, você ganha uma viagem com um acompanhante e tudo pago a Balneário Camboriú para gravar seu episódio, ser
+            - strong [ref=f6e99]: visto como referência no mercado
+            - text: e viver experiências únicas.
+          - paragraph [ref=f6e100]: Diversos produtores aumentaram consideravelmente suas vendas após participar do Kiwicast.
+        - figure [ref=f6e101]:
+          - img "Grave seu próprio episódio do Kiwicast" [ref=f6e102]
+      - generic [ref=f6e103]:
+        - separator [ref=f6e104]
+        - heading "Confira alguns depoimentos de quem participou:" [level=3] [ref=f6e105]
+    - generic [ref=f6e112]:
+      - generic [ref=f6e113]:
+        - generic [ref=f6e115]:
+          - heading "Ganhe uma viagem a Dubai com tudo pago" [level=2] [ref=f6e116]
+          - paragraph [ref=f6e117]: Quando você atingir R$10 milhões na Kiwify, além de uma placa exclusiva, você e + 1 acompanhante vão ganhar uma viagem de 7 dias a Dubai, com tudo pago.
+          - paragraph [ref=f6e118]: "A viagem inclui experiências únicas como: andar de Lamborghini, iate, jantar nos melhores restaurantes, se hospedar em hotéis de luxo, entre outras."
+        - figure [ref=f6e119]:
+          - img "Ganhe uma viagem a Dubai com tudo pago" [ref=f6e120]
+      - generic [ref=f6e121]:
+        - separator [ref=f6e122]
+        - heading "Confira a experiência em Dubai de alguns dos nossos clientes:" [level=3] [ref=f6e123]
+    - generic [ref=f6e131]:
+      - generic [ref=f6e132]:
+        - generic [ref=f6e133]:
+          - heading "Atendimento em 1 minuto, 7 dias por semana" [level=2] [ref=f6e134]
+          - paragraph [ref=f6e135]: Na Kiwify você tem suporte especializado 7 dias por semana, das 08h00 até às 21h00, através de chat ao vivo. Com uma equipe que te responde em apenas um minuto. Sem robôs ou automações, você tem sempre uma pessoa especializada pronta para te ajudar.
+        - figure [ref=f6e136]:
+          - img "Atendimento em 1 minuto, 7 dias por semana" [ref=f6e137]
+      - link "Cadastrar agora" [ref=f6e139] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e141]:
+      - generic [ref=f6e142]:
+        - generic [ref=f6e144]:
+          - heading "Saque rápido" [level=2] [ref=f6e145]
+          - paragraph [ref=f6e146]: As suas vendas via Pix são liberadas em 2 dias.
+          - paragraph [ref=f6e147]: Para as vendas via cartão, opte por receber em 15 ou 2 dias.
+        - figure [ref=f6e148]:
+          - img "Saque rápido" [ref=f6e149]
+      - link "Cadastrar agora" [ref=f6e151] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e156]:
+      - heading "Rede de compradores 1-click" [level=2] [ref=f6e157]
+      - paragraph [ref=f6e158]: Toda vez que um comprador compra pela Kiwify, ele tem a opção de salvar os dados do cartão para fazer as próximas compras (em qualquer checkout) com 1-click.
+      - paragraph [ref=f6e159]: Atualmente a Kiwify tem milhões de compradores já cadastrados. Isso significa que você tem um aumento instantâneo na taxa de conversão ao vender pela plataforma, através desta funcionalidade exclusiva.
+      - paragraph [ref=f6e160]: As vendas por 1-click no checkout representam em até 25% do volume de vendas dos nossos clientes.
+    - generic [ref=f6e169]:
+      - generic [ref=f6e172]:
+        - heading "Tenha acesso a eventos exclusivo" [level=2] [ref=f6e173]
+        - paragraph [ref=f6e174]: A Kiwify proporciona eventos exclusivos para os seus clientes, onde você poderá ganhar cortesias e acesso especial.
+        - paragraph [ref=f6e175]: Em 2024, realizamos a segunda edição do Kiwify Festival, um evento para mais de 3000 criadores de conteúdo, com palestrantes como Elainne Ourives, Natália Beauty, Paulo Cuenca, Dani Noce, Bruno Perini, Samer Agi, entre outros.
+        - paragraph [ref=f6e176]: "Confira como foi:"
+      - link "Cadastrar agora" [ref=f6e181] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e183]:
+      - generic [ref=f6e186]:
+        - heading "A Kiwify tem a melhor tecnologia" [level=2] [ref=f6e187]
+        - paragraph [ref=f6e188]: Nossa plataforma é simples e fácil de usar. Crie uma conta e comece a vender em 2 minutos.
+        - paragraph [ref=f6e189]: "Temos todas as funcionalidades que você precisa para vender o seu infoproduto:"
+      - generic [ref=f6e190]:
+        - generic [ref=f6e191]:
+          - figure [ref=f6e192]
+          - heading "Receba cartão e Pix em até 2 dias" [level=3] [ref=f6e197]
+        - generic [ref=f6e198]:
+          - figure [ref=f6e199]
+          - heading "Liberação do produto imediata" [level=3] [ref=f6e219]
+        - generic [ref=f6e220]:
+          - figure [ref=f6e221]
+          - heading "Checkout builder" [level=3] [ref=f6e229]
+        - generic [ref=f6e230]:
+          - figure [ref=f6e231]
+          - heading "Co-produção" [level=3] [ref=f6e239]
+        - generic [ref=f6e240]:
+          - figure [ref=f6e241]
+          - heading "Marketplace de Afiliados" [level=3] [ref=f6e244]
+        - generic [ref=f6e245]:
+          - figure [ref=f6e246]
+          - heading "Área de membros personalizável" [level=3] [ref=f6e265]
+        - generic [ref=f6e266]:
+          - figure [ref=f6e267]
+          - heading "Mobile app para os seus alunos assistirem às aulas" [level=3] [ref=f6e272]
+        - generic [ref=f6e273]:
+          - figure [ref=f6e274]
+          - heading "E muito mais..." [level=3] [ref=f6e282]
+    - generic [ref=f6e284]:
+      - generic [ref=f6e287]:
+        - heading "Veja o que nossos clientes estão falando" [level=2] [ref=f6e288]
+        - paragraph [ref=f6e289]: "Confira alguns depoimentos em vídeo de nossos clientes:"
+      - generic [ref=f6e290]:
+        - generic [ref=f6e293]:
+          - heading "KAYKY JANISZEWSKI" [level=4] [ref=f6e294]
+          - paragraph [ref=f6e295]: "@kaykyjaniszewski"
+        - generic [ref=f6e298]:
+          - heading "VICTOR BARBOSA" [level=4] [ref=f6e299]
+          - paragraph [ref=f6e300]: "@eusanchao"
+        - generic [ref=f6e303]:
+          - heading "JOÃO PEDRO" [level=4] [ref=f6e304]
+          - paragraph [ref=f6e305]: "@joaopalves"
+      - link "Cadastrar agora" [ref=f6e307] [cursor=pointer]:
+        - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e309]:
+      - generic [ref=f6e312]:
+        - heading "FAQ" [level=2] [ref=f6e313]
+        - paragraph [ref=f6e314]: Dúvidas frequentes
+      - generic [ref=f6e315]:
+        - group [ref=f6e317]:
+          - button "Qual é o prazo de recebimento?" [ref=f6e318] [cursor=pointer]:
+            - generic [ref=f6e320]: +
+        - group [ref=f6e322]:
+          - button "Vocês disponibilizam área de membros? Como funciona?" [ref=f6e323] [cursor=pointer]:
+            - generic [ref=f6e325]: +
+        - group [ref=f6e327]:
+          - button "Vocês têm sistema de coprodução?" [ref=f6e328] [cursor=pointer]:
+            - generic [ref=f6e330]: +
+        - group [ref=f6e332]:
+          - button "Tem upsell de 1 clique?" [ref=f6e333] [cursor=pointer]:
+            - generic [ref=f6e335]: +
+        - group [ref=f6e337]:
+          - button "É possível vender produtos por recorrência (assinatura)?" [ref=f6e338] [cursor=pointer]:
+            - generic [ref=f6e340]: +
+        - group [ref=f6e342]:
+          - 'button "Posso usar para vender serviços digitais? (ex: Mentoria)" [ref=f6e343] [cursor=pointer]':
+            - generic [ref=f6e345]: +
+        - group [ref=f6e347]:
+          - button "Aceita produtos físicos também?" [ref=f6e348] [cursor=pointer]:
+            - generic [ref=f6e350]: +
+        - group [ref=f6e352]:
+          - button "Tem sistema de afiliados?" [ref=f6e353] [cursor=pointer]:
+            - generic [ref=f6e355]: +
+        - group [ref=f6e357]:
+          - button "Comprei um produto na Kiwify e preciso de ajuda, como proceder?" [ref=f6e358] [cursor=pointer]:
+            - generic [ref=f6e360]: +
+    - generic [ref=f6e362]:
+      - generic [ref=f6e365]:
+        - heading "Quanto custa?" [level=2] [ref=f6e366]
+        - paragraph [ref=f6e367]: Você só paga se vender
+      - generic [ref=f6e368]:
+        - heading "8,99% + R$2,49" [level=2] [ref=f6e369]
+        - list [ref=f6e370]:
+          - listitem [ref=f6e371]:
+            - figure [ref=f6e372]
+            - generic [ref=f6e375]: Receba em cartão em 15 dias, boletos e Pix em 2 dias
+          - listitem [ref=f6e376]:
+            - figure [ref=f6e377]
+            - generic [ref=f6e380]: Possibilidade de receber cartões em 2 dias
+        - link "Cadastrar agora" [ref=f6e382] [cursor=pointer]:
+          - /url: https://dashboard.kiwify.com/signup?lang=pt&country=br
+    - generic [ref=f6e386]:
+      - link [ref=f6e387] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=app.mobile.kiwify&utm_source=homepage&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1
+        - img "Get it on Google Play" [ref=f6e388]
+      - link [ref=f6e389] [cursor=pointer]:
+        - /url: https://apps.apple.com/br/app/kiwify/id1533272574?l=en&itsct=apps_box&itscg=30200
+        - img "Download on the App Store" [ref=f6e390]
+  - contentinfo [ref=f6e391]:
+    - generic [ref=f6e392]:
+      - article [ref=f6e393]:
+        - paragraph [ref=f6e395]: © 2026 Todos os direitos reservados
+        - generic [ref=f6e396]:
+          - paragraph [ref=f6e397]: Kiwify Tecnologia e Serviços Ltda.
+          - paragraph [ref=f6e398]: "CNPJ: 36.149.947/0001-06"
+          - paragraph [ref=f6e399]: Avenida do Estado Dalmo Vieira, nº 4.295, Sala 03, Parte A, Centro, Balneário Camboriú/SC
+          - paragraph [ref=f6e400]: "CEP: 88330-659"
+        - generic [ref=f6e401]:
+          - paragraph [ref=f6e402]: "Contato:"
+          - paragraph [ref=f6e403]:
+            - text: "Se você comprou um produto:"
+            - link "compradores@kiwify.com.br" [ref=f6e404] [cursor=pointer]:
+              - /url: mailto:compradores@kiwify.com.br
+          - paragraph [ref=f6e405]:
+            - text: "Se você é infoprodutor:"
+            - link "infoprodutores@kiwify.com.br" [ref=f6e406] [cursor=pointer]:
+              - /url: mailto:infoprodutores@kiwify.com.br
+      - article [ref=f6e407]:
+        - generic [ref=f6e408]:
+          - heading "Plataforma" [level=3] [ref=f6e409]
+          - navigation [ref=f6e410]:
+            - list [ref=f6e411]:
+              - listitem [ref=f6e412]:
+                - link "Taxas" [ref=f6e413] [cursor=pointer]:
+                  - /url: /#taxas
+              - listitem [ref=f6e414]:
+                - link "FAQ" [ref=f6e415] [cursor=pointer]:
+                  - /url: /#faq
+              - listitem [ref=f6e416]:
+                - link "Ajuda" [ref=f6e417] [cursor=pointer]:
+                  - /url: https://ajuda.kiwify.com.br
+              - listitem [ref=f6e418]:
+                - link "Curso Kiwify" [ref=f6e419] [cursor=pointer]:
+                  - /url: https://curso.kiwify.com.br/curso-kiwify/
+              - listitem [ref=f6e420]:
+                - link "Página de Status" [ref=f6e421] [cursor=pointer]:
+                  - /url: https://status.kiwify.com.br
+              - listitem [ref=f6e422]:
+                - link "Comunicações Oficiais de Autoridades" [ref=f6e423] [cursor=pointer]:
+                  - /url: /comunicacoes-oficiais-de-autoridades
+        - generic [ref=f6e424]:
+          - heading "A Empresa" [level=3] [ref=f6e425]
+          - navigation [ref=f6e426]:
+            - list [ref=f6e427]:
+              - listitem [ref=f6e428]:
+                - link "Contato" [ref=f6e429] [cursor=pointer]:
+                  - /url: /contato
+              - listitem [ref=f6e430]:
+                - link "Sobre nós" [ref=f6e431] [cursor=pointer]:
+                  - /url: /sobre-nos
+              - listitem [ref=f6e432]:
+                - link "Denúncias de Produto Proibido e Plágio/Pirataria" [ref=f6e433] [cursor=pointer]:
+                  - /url: /denuncias
+              - listitem [ref=f6e434]:
+                - link "Transparência Salarial" [ref=f6e435] [cursor=pointer]:
+                  - /url: /relatorio-de-transparencia-e-igualdade-salarial-2026
+              - listitem [ref=f6e436]:
+                - link "Canal de Denúncias (Linha Ética)" [ref=f6e437] [cursor=pointer]:
+                  - /url: https://www.contatoseguro.com.br/kiwify
+              - listitem [ref=f6e438]:
+                - link "Ouvidoria" [ref=f6e439] [cursor=pointer]:
+                  - /url: https://www.contatoseguro.com.br/ouvidoriakiwify
+        - generic [ref=f6e440]:
+          - heading "Legal" [level=3] [ref=f6e441]
+          - navigation [ref=f6e442]:
+            - list [ref=f6e443]:
+              - listitem [ref=f6e444]:
+                - link "Termos de uso" [ref=f6e445] [cursor=pointer]:
+                  - /url: /termos-de-uso
+              - listitem [ref=f6e446]:
+                - link "Termos de uso Kiwipay" [ref=f6e447] [cursor=pointer]:
+                  - /url: /termos-de-uso-kiwipay
+              - listitem [ref=f6e448]:
+                - link "Termos de licença de software" [ref=f6e449] [cursor=pointer]:
+                  - /url: /licenca-de-uso-de-software
+              - listitem [ref=f6e450]:
+                - link "Política de conteúdo" [ref=f6e451] [cursor=pointer]:
+                  - /url: /politica-de-conteudo
+              - listitem [ref=f6e452]:
+                - link "Política de privacidade" [ref=f6e453] [cursor=pointer]:
+                  - /url: /politica-de-privacidade
+    - separator [ref=f6e454]
+    - generic [ref=f6e456]:
+      - generic [ref=f6e457]:
+        - link "instagram.com" [ref=f6e458] [cursor=pointer]:
+          - /url: https://www.instagram.com/kiwify
+        - link "youtube.com" [ref=f6e461] [cursor=pointer]:
+          - /url: https://www.youtube.com/c/KiwifyBrasil
+        - link "tiktok.com" [ref=f6e464] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@kiwify.oficial
+        - link "facebook.com" [ref=f6e467] [cursor=pointer]:
+          - /url: https://facebook.com/kiwify.br
+      - figure [ref=f6e470]:
+        - img "Kiwify" [ref=f6e471]

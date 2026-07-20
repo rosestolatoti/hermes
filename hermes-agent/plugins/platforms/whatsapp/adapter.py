@@ -268,6 +268,44 @@ from gateway.platforms.base import (
 from utils import env_int
 
 
+def _whatsapp_debug_event(hypothesis_id: str, location: str, msg: str, data: Optional[Dict[str, Any]] = None) -> None:
+    """Best-effort runtime debug reporting for the WhatsApp no-response issue."""
+    try:
+        import json
+        import urllib.request
+
+        env_path = "/home/fabiorjvr/Fabricio/.dbg/whatsapp-no-response.env"
+        debug_url = "http://127.0.0.1:7777/event"
+        session_id = "whatsapp-no-response"
+        try:
+            with open(env_path, "r", encoding="utf-8") as fh:
+                for line in fh:
+                    if line.startswith("DEBUG_SERVER_URL="):
+                        debug_url = line.split("=", 1)[1].strip() or debug_url
+                    elif line.startswith("DEBUG_SESSION_ID="):
+                        session_id = line.split("=", 1)[1].strip() or session_id
+        except Exception:
+            pass
+        payload = {
+            "sessionId": session_id,
+            "runId": "pre-fix",
+            "hypothesisId": hypothesis_id,
+            "location": location,
+            "msg": msg,
+            "data": data or {},
+        }
+        urllib.request.urlopen(
+            urllib.request.Request(
+                debug_url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+            ),
+            timeout=1,
+        ).read()
+    except Exception:
+        pass
+
+
 def _file_content_hash(path: Path) -> str:
     """Return the first 16 hex chars of the SHA-256 of *path*'s contents.
 
@@ -802,6 +840,18 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
             return SendResult(success=True, message_id=None)
 
         chat_id = to_whatsapp_jid(chat_id)
+        # #region debug-point D:send-start
+        _whatsapp_debug_event(
+            "D",
+            "plugins/platforms/whatsapp/adapter.py:send",
+            "[DEBUG] attempting whatsapp send",
+            {
+                "chat_id": chat_id,
+                "reply_to": reply_to,
+                "content_len": len(content or ""),
+            },
+        )
+        # #endregion
 
         try:
             import aiohttp
@@ -828,8 +878,33 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                     if resp.status == 200:
                         data = await resp.json()
                         last_message_id = data.get("messageId")
+                        # #region debug-point D:send-ok
+                        _whatsapp_debug_event(
+                            "D",
+                            "plugins/platforms/whatsapp/adapter.py:send",
+                            "[DEBUG] whatsapp send chunk accepted",
+                            {
+                                "chat_id": chat_id,
+                                "status": resp.status,
+                                "message_id": last_message_id,
+                                "chunk_len": len(chunk),
+                            },
+                        )
+                        # #endregion
                     else:
                         error = await resp.text()
+                        # #region debug-point D:send-http-error
+                        _whatsapp_debug_event(
+                            "D",
+                            "plugins/platforms/whatsapp/adapter.py:send",
+                            "[DEBUG] whatsapp send returned http error",
+                            {
+                                "chat_id": chat_id,
+                                "status": resp.status,
+                                "error": error,
+                            },
+                        )
+                        # #endregion
                         return SendResult(success=False, error=error)
 
                 # Small delay between chunks to avoid rate limiting
@@ -842,6 +917,17 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                 message_id=last_message_id,
             )
         except Exception as e:
+            # #region debug-point D:send-exception
+            _whatsapp_debug_event(
+                "D",
+                "plugins/platforms/whatsapp/adapter.py:send",
+                "[DEBUG] whatsapp send raised exception",
+                {
+                    "chat_id": chat_id,
+                    "error": str(e),
+                },
+            )
+            # #endregion
             return SendResult(success=False, error=str(e))
 
     async def edit_message(
@@ -1063,6 +1149,18 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                 ) as resp:
                     if resp.status == 200:
                         messages = await resp.json()
+                        # #region debug-point A:bridge-poll
+                        _whatsapp_debug_event(
+                            "A",
+                            "plugins/platforms/whatsapp/adapter.py:_poll_messages",
+                            "[DEBUG] polled bridge messages",
+                            {
+                                "count": len(messages),
+                                "bridge_port": self._bridge_port,
+                                "running": self._running,
+                            },
+                        )
+                        # #endregion
                         for msg_data in messages:
                             event = await self._build_message_event(msg_data)
                             if event:
@@ -1077,6 +1175,14 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                 if bridge_exit:
                     print(f"[{self.name}] {bridge_exit}")
                     break
+                # #region debug-point A:poll-error
+                _whatsapp_debug_event(
+                    "A",
+                    "plugins/platforms/whatsapp/adapter.py:_poll_messages",
+                    "[DEBUG] bridge poll failed",
+                    {"error": str(e), "bridge_port": self._bridge_port},
+                )
+                # #endregion
                 print(f"[{self.name}] Poll error: {e}")
                 await asyncio.sleep(5)
             
@@ -1146,6 +1252,18 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
         """Build a MessageEvent from bridge message data, downloading images to cache."""
         try:
             if not self._should_process_message(data):
+                # #region debug-point B:filtered-message
+                _whatsapp_debug_event(
+                    "B",
+                    "plugins/platforms/whatsapp/adapter.py:_build_message_event",
+                    "[DEBUG] message filtered before event build",
+                    {
+                        "chatId": data.get("chatId"),
+                        "senderId": data.get("senderId"),
+                        "messageId": data.get("messageId"),
+                    },
+                )
+                # #endregion
                 return None
 
             # Determine message type
@@ -1267,7 +1385,7 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                         except Exception as e:
                             print(f"[{self.name}] Failed to read document text: {e}", flush=True)
 
-            return MessageEvent(
+            event = MessageEvent(
                 text=body,
                 message_type=msg_type,
                 source=source,
@@ -1276,7 +1394,36 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
                 media_urls=cached_urls,
                 media_types=media_types,
             )
+            # #region debug-point B:event-built
+            _whatsapp_debug_event(
+                "B",
+                "plugins/platforms/whatsapp/adapter.py:_build_message_event",
+                "[DEBUG] built message event",
+                {
+                    "chatId": data.get("chatId"),
+                    "senderId": data.get("senderId"),
+                    "messageId": data.get("messageId"),
+                    "message_type": getattr(msg_type, "name", str(msg_type)),
+                    "text_len": len(body or ""),
+                    "media_count": len(cached_urls),
+                },
+            )
+            # #endregion
+            return event
         except Exception as e:
+            # #region debug-point B:event-build-error
+            _whatsapp_debug_event(
+                "B",
+                "plugins/platforms/whatsapp/adapter.py:_build_message_event",
+                "[DEBUG] failed to build message event",
+                {
+                    "chatId": data.get("chatId"),
+                    "senderId": data.get("senderId"),
+                    "messageId": data.get("messageId"),
+                    "error": str(e),
+                },
+            )
+            # #endregion
             print(f"[{self.name}] Error building event: {e}")
             return None
 
@@ -1285,6 +1432,20 @@ class WhatsAppAdapter(WhatsAppBehaviorMixin, BasePlatformAdapter):
         if event and event.text:
             sender = event.source.user_id if event.source else "unknown"
             self._log_conversation_event("IN", sender, event.text)
+        # #region debug-point C:handle-message
+        _whatsapp_debug_event(
+            "C",
+            "plugins/platforms/whatsapp/adapter.py:handle_message",
+            "[DEBUG] dispatching message to gateway",
+            {
+                "chat_id": event.source.chat_id if event and event.source else None,
+                "sender_id": event.source.user_id if event and event.source else None,
+                "message_id": event.message_id if event else None,
+                "message_type": getattr(event.message_type, "name", str(event.message_type)) if event else None,
+                "text_len": len(event.text or "") if event else 0,
+            },
+        )
+        # #endregion
         await super().handle_message(event)
 
     def _log_conversation_event(self, direction: str, peer: str, text: str) -> None:

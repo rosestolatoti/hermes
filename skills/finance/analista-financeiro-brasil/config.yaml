@@ -1,0 +1,29 @@
+# Configuração da Skill Analista Financeiro Brasil
+skill:
+  name: analista-financeiro-brasil
+  version: "3.1.0
+  author: Fabricio
+  platforms: ["linux", "macos", "windows"]
+  
+  # Roteamento de Modelos
+  models:
+    # Vision/OCR: Nemotron (precisão para números financeiros
+    vision:
+      model: nvidia/nemotron-nano-12b-v2-vl
+      provider: nvidia
+      temperature: 0.1
+      max_tokens: 4096
+    # Análise textual: DeepSeek via Groq
+    analysis:
+      model: deepseek-r1-distill-llama-70b
+      provider: groq
+      temperature: 0.7
+      max_tokens: 2048
+    # Execução/cálculos: Gemini Flash (rápido, barato)
+    execution:
+      model: gemini-2.5-flash
+      provider: gemini
+      temperature: 0.1
+  
+  # Canais: whatsapp
+  language: pt-BR

@@ -1,0 +1,12 @@
+[     811ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://towardsdatascience.com/pandas-vs-excel-f76e0c0c6e07:0
+[    2948ms] [LOG] [IMGJS] INFO IMGJS is initialized @ https://towardsdatascience.com/wp-content/plugins/tds-plugin/dist/js/imgjs-init.js?ver=ce4ec76a64b9643c6dc9:0
+[    3063ms] [WARNING] [GPT] PubAdsService.setTargeting is deprecated, use googletag.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js:18
+[    3070ms] [WARNING] [GPT] Slot.setTargeting is deprecated, use Slot.setConfig({targeting: ...}) instead.
+https://goo.gle/gpt-message#171 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js:18
+[    3401ms] [WARNING] [GPT] Invalid value encountered when calling: googletag.setConfig.targeting: {"b_totalvisittimeonch":[0]}
+https://goo.gle/gpt-message#159 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202607070101/pubads_impl.js:18
+[    3552ms] [LOG] [BC]Item will not be scraped due to missing item ID @ https://h030.towardsdatascience.com/script.js:141
+[    3819ms] [LOG] {user: null} @ https://towardsdatascience.com/wp-content/plugins/tds-plugin/dist/js/imgjs-init.js?ver=ce4ec76a64b9643c6dc9:0
+[    4617ms] [ERROR] Attestation check for Shared Storage on https://www.googleadservices.com failed. @ https://www.googleadservices.com/pagead/managed/js/activeview/current/reach_worklet.html:0
+[   25672ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://static.ads-twitter.com/uwt.js:0

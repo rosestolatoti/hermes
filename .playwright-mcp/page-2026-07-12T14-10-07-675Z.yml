@@ -1,0 +1,14 @@
+- generic [ref=f2e2]:
+  - separator [ref=f2e3]
+  - iframe [ref=f2e8]:
+    - generic [ref=f3e2]:
+      - generic [ref=f3e3]:
+        - checkbox "Não sou um robô" [ref=f3e7]
+        - generic [ref=f3e9]: Não sou um robô
+      - generic [ref=f3e12]: reCAPTCHA
+  - separator [ref=f2e9]
+  - generic [ref=f2e10]:
+    - text: Sobre esta página Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações.
+    - link "Por que isso aconteceu?" [ref=f2e11] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f2e12]: "Endereço IP: 2804:14d:b483:9db7:6dbb:c77d:be69:cc2cHora: 2026-07-12T14:10:07ZURL: https://www.google.com/search?q=python+adoption+finance+BI+Brazil+market+statistics+2024+2025&sei=PqBTaqHWHd6r1sQP5_Tf2QE"

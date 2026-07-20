@@ -1,0 +1,474 @@
+- generic [active] [ref=f228e1]:
+  - banner [ref=f228e2]:
+    - navigation [ref=f228e3]:
+      - generic [ref=f228e4]:
+        - link "fast.ai" [ref=f228e6] [cursor=pointer]:
+          - /url: https://www.fast.ai/
+        - generic "Search" [ref=f228e7]:
+          - combobox "Search" [ref=f228e8]:
+            - button "Search" [ref=f228e9] [cursor=pointer]
+        - menu "Toggle navigation" [ref=f228e13] [cursor=pointer]
+        - text:   
+        - link "Toggle dark mode" [ref=f228e16] [cursor=pointer]:
+          - /url: https://www.fast.ai/
+  - banner [ref=f228e18]:
+    - heading "fast.ai—Making neural nets uncool again" [level=1] [ref=f228e21]
+  - generic [ref=f228e22]:
+    - generic [ref=f228e23]:
+      - heading "Categories" [level=5] [ref=f228e24] [cursor=pointer]
+      - generic [ref=f228e25]:
+        - generic [ref=f228e26] [cursor=pointer]: All (161)
+        - generic [ref=f228e27] [cursor=pointer]: advice (25)
+        - generic [ref=f228e28] [cursor=pointer]: ai-in-society (46)
+        - generic [ref=f228e29] [cursor=pointer]: courses (42)
+        - generic [ref=f228e30] [cursor=pointer]: education (10)
+        - generic [ref=f228e31] [cursor=pointer]: health (15)
+        - generic [ref=f228e32] [cursor=pointer]: technical (51)
+    - main [ref=f228e33]:
+      - list [ref=f228e34]:
+        - listitem [ref=f228e35]:
+          - strong [ref=f228e36]: Courses
+          - text: ":"
+          - link "How to Solve it With Code" [ref=f228e37] [cursor=pointer]:
+            - /url: https://solve.it.com/
+          - text: ;
+          - link "Practical Deep Learning for Coders" [ref=f228e38] [cursor=pointer]:
+            - /url: https://course.fast.ai/
+        - listitem [ref=f228e39]:
+          - strong [ref=f228e40]: Software
+          - text: ":"
+          - link "fastai for PyTorch" [ref=f228e41] [cursor=pointer]:
+            - /url: https://docs.fast.ai/
+          - text: ;
+          - link "nbdev" [ref=f228e42] [cursor=pointer]:
+            - /url: https://nbdev.fast.ai/
+        - listitem [ref=f228e43]:
+          - strong [ref=f228e44]: Book
+          - text: ":"
+          - link "Practical Deep Learning for Coders with fastai and PyTorch" [ref=f228e45] [cursor=pointer]:
+            - /url: https://www.amazon.com/Deep-Learning-Coders-fastai-PyTorch/dp/1492045527
+        - listitem [ref=f228e46]:
+          - strong [ref=f228e47]: In the news
+          - text: ":"
+          - link "The Economist" [ref=f228e48] [cursor=pointer]:
+            - /url: https://www.economist.com/business/2018/10/25/new-schemes-teach-the-masses-to-build-ai
+          - text: ;
+          - link "The New York Times" [ref=f228e49] [cursor=pointer]:
+            - /url: https://www.nytimes.com/2018/11/18/technology/artificial-intelligence-language.html
+          - text: ;
+          - link "MIT Tech Review" [ref=f228e50] [cursor=pointer]:
+            - /url: https://www.technologyreview.com/s/611858/small-team-of-ai-coders-beats-googles-code/
+      - separator [ref=f228e51]
+      - generic [ref=f228e52]:
+        - heading [level=3] [ref=f228e53]:
+          - text: Blog
+          - link "Anchor" [ref=f228e54] [cursor=pointer]:
+            - /url: "#blog"
+            - text: 
+        - separator [ref=f228e55]
+      - generic [ref=f228e56]:
+        - generic [ref=f228e57]:
+          - generic [ref=f228e58]:
+            - link [ref=f228e60] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-02-17-education/
+            - generic [ref=f228e62]:
+              - heading [level=3] [ref=f228e63]:
+                - link "I Don’t Want a Learning Dashboard for My Child" [ref=f228e64] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2026-02-17-education/
+              - generic [ref=f228e65]:
+                - generic [ref=f228e66] [cursor=pointer]: education
+                - generic [ref=f228e67] [cursor=pointer]: technical
+              - link [ref=f228e69] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2026-02-17-education/
+                - paragraph [ref=f228e70]: What analog and AI education both get wrong
+            - link "Feb 17, 2026 Rachel Thomas" [ref=f228e72] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-02-17-education/
+              - generic [ref=f228e73]: Feb 17, 2026
+              - generic [ref=f228e74]: Rachel Thomas
+          - generic [ref=f228e75]:
+            - link [ref=f228e77] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-01-28-dark-flow/
+            - generic [ref=f228e79]:
+              - heading [level=3] [ref=f228e80]:
+                - link "Breaking the Spell of Vibe Coding" [ref=f228e81] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2026-01-28-dark-flow/
+              - generic [ref=f228e82]:
+                - generic [ref=f228e83] [cursor=pointer]: ai-in-society
+                - generic [ref=f228e84] [cursor=pointer]: technical
+              - link [ref=f228e86] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2026-01-28-dark-flow/
+                - paragraph [ref=f228e87]: Sinister variations on the positive state of flow
+            - link "Jan 28, 2026 Rachel Thomas" [ref=f228e89] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-01-28-dark-flow/
+              - generic [ref=f228e90]: Jan 28, 2026
+              - generic [ref=f228e91]: Rachel Thomas
+          - generic [ref=f228e92]:
+            - link [ref=f228e94] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-01-21-reading-LLMs/
+            - generic [ref=f228e96]:
+              - heading [level=3] [ref=f228e97]:
+                - link "How To Use AI for the Ancient Art of Close Reading" [ref=f228e98] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2026-01-21-reading-LLMs/
+              - generic [ref=f228e99]:
+                - generic [ref=f228e100] [cursor=pointer]: education
+                - generic [ref=f228e101] [cursor=pointer]: technical
+              - link [ref=f228e103] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2026-01-21-reading-LLMs/
+                - paragraph [ref=f228e104]: Experiments in reading with LLMs
+            - link "Jan 21, 2026 Rachel Thomas" [ref=f228e106] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2026-01-21-reading-LLMs/
+              - generic [ref=f228e107]: Jan 21, 2026
+              - generic [ref=f228e108]: Rachel Thomas
+          - generic [ref=f228e109]:
+            - link [ref=f228e111] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-12-03-boredom/
+            - generic [ref=f228e113]:
+              - heading [level=3] [ref=f228e114]:
+                - link "Stop Saying Boredom is Good for Kids" [ref=f228e115] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2025-12-03-boredom/
+              - generic [ref=f228e116]: education
+              - link [ref=f228e119] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-12-03-boredom/
+                - paragraph [ref=f228e120]: Chronic boredom causes stress, disengagement, and poor well-being in adults. So why do we glorify it for children?
+            - link "Dec 3, 2025 Rachel Thomas" [ref=f228e122] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-12-03-boredom/
+              - generic [ref=f228e123]: Dec 3, 2025
+              - generic [ref=f228e124]: Rachel Thomas
+          - generic [ref=f228e125]:
+            - link [ref=f228e127] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-11-07-solveit-features.html
+            - generic [ref=f228e129]:
+              - heading [level=3] [ref=f228e130]:
+                - link "A Guide to Solveit Features" [ref=f228e131] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2025-11-07-solveit-features.html
+              - generic [ref=f228e132]: technical
+              - link [ref=f228e135] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-11-07-solveit-features.html
+                - paragraph [ref=f228e136]: An overview of the features of the Solveit platform, which is designed to make exploration and iterative development easier and faster.
+            - link "Nov 7, 2025 Solveit and Kerem Turgutlu" [ref=f228e138] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-11-07-solveit-features.html
+              - generic [ref=f228e139]: Nov 7, 2025
+              - generic [ref=f228e140]: Solveit and Kerem Turgutlu
+          - generic [ref=f228e141]:
+            - link [ref=f228e143] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-30-build-to-last.html
+            - generic [ref=f228e144]:
+              - heading [level=3] [ref=f228e145]:
+                - link "Build to Last" [ref=f228e146] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2025-10-30-build-to-last.html
+              - generic [ref=f228e147]:
+                - generic [ref=f228e148] [cursor=pointer]: advice
+                - generic [ref=f228e149] [cursor=pointer]: technical
+              - link [ref=f228e151] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-10-30-build-to-last.html
+                - paragraph [ref=f228e152]: Chris Lattner on software craftsmanship and AI
+            - link "Oct 30, 2025 Jeremy Howard" [ref=f228e154] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-30-build-to-last.html
+              - generic [ref=f228e155]: Oct 30, 2025
+              - generic [ref=f228e156]: Jeremy Howard
+          - generic [ref=f228e157]:
+            - link [ref=f228e159] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html
+            - generic [ref=f228e161]:
+              - heading [level=3] [ref=f228e162]:
+                - 'link "Let’s Build the GPT Tokenizer: A Complete Guide to Tokenization in LLMs" [ref=f228e163] [cursor=pointer]':
+                  - /url: https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html
+              - generic [ref=f228e164]: technical
+              - link [ref=f228e167] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html
+                - paragraph [ref=f228e168]: A text and code version of Karpathy’s famous tokenizer video.
+            - link "Oct 16, 2025 Andrej Karpathy, via Solveit and Kerem Turgutlu" [ref=f228e170] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-16-karpathy-tokenizers.html
+              - generic [ref=f228e171]: Oct 16, 2025
+              - generic [ref=f228e172]: Andrej Karpathy, via Solveit and Kerem Turgutlu
+          - generic [ref=f228e173]:
+            - link [ref=f228e175] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-15-solveit2.html
+            - generic [ref=f228e176]:
+              - heading [level=3] [ref=f228e177]:
+                - link "How to Solve it With Code course now available" [ref=f228e178] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2025-10-15-solveit2.html
+              - generic [ref=f228e179]: courses
+              - link [ref=f228e182] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-10-15-solveit2.html
+                - paragraph [ref=f228e183]: An email sent to all fast.ai forum users.
+            - link "Oct 15, 2025 Jeremy Howard" [ref=f228e185] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-10-15-solveit2.html
+              - generic [ref=f228e186]: Oct 15, 2025
+              - generic [ref=f228e187]: Jeremy Howard
+          - generic [ref=f228e188]:
+            - link [ref=f228e190] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-02-20-fasttransform.html
+            - generic [ref=f228e191]:
+              - heading [level=3] [ref=f228e192]:
+                - 'link "fasttransform: Reversible Pipelines Made Simple" [ref=f228e193] [cursor=pointer]':
+                  - /url: https://www.fast.ai/posts/2025-02-20-fasttransform.html
+              - generic [ref=f228e194]: technical
+              - link [ref=f228e197] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-02-20-fasttransform.html
+                - paragraph [ref=f228e198]: Introducing fasttransform, a Python library that makes data transformations reversible and extensible through the power of multiple dispatch.
+            - link "Feb 20, 2025 Rens Dimmendaal, Hamel Husain, & Jeremy Howard" [ref=f228e200] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-02-20-fasttransform.html
+              - generic [ref=f228e201]: Feb 20, 2025
+              - generic [ref=f228e202]: Rens Dimmendaal, Hamel Husain, & Jeremy Howard
+          - generic [ref=f228e203]:
+            - link [ref=f228e205] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-02-03-cpath-foundation/
+            - generic [ref=f228e206]:
+              - heading [level=3] [ref=f228e207]:
+                - link "What AI can tell us about microscope slides" [ref=f228e208] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2025-02-03-cpath-foundation/
+              - generic [ref=f228e209]:
+                - generic [ref=f228e210] [cursor=pointer]: health
+                - generic [ref=f228e211] [cursor=pointer]: technical
+              - link [ref=f228e213] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2025-02-03-cpath-foundation/
+                - paragraph [ref=f228e214]: A friendly introduction to Foundation Models for Computational Pathology
+            - link "Feb 3, 2025 Rachel Thomas" [ref=f228e216] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2025-02-03-cpath-foundation/
+              - generic [ref=f228e217]: Feb 3, 2025
+              - generic [ref=f228e218]: Rachel Thomas
+          - generic [ref=f228e219]:
+            - link [ref=f228e221] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2024-11-07-solveit.html
+            - generic [ref=f228e222]:
+              - heading [level=3] [ref=f228e223]:
+                - 'link "A New Chapter for fast.ai: How To Solve It With Code" [ref=f228e224] [cursor=pointer]':
+                  - /url: https://www.fast.ai/posts/2024-11-07-solveit.html
+              - generic [ref=f228e225]:
+                - generic [ref=f228e226] [cursor=pointer]: education
+                - generic [ref=f228e227] [cursor=pointer]: courses
+              - link [ref=f228e229] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2024-11-07-solveit.html
+                - paragraph [ref=f228e230]: fast.ai is joining Answer.AI, and we’re announcing a new kind of educational experience, ‘How To Solve It With Code’
+            - link "Nov 7, 2024 Jeremy Howard" [ref=f228e232] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2024-11-07-solveit.html
+              - generic [ref=f228e233]: Nov 7, 2024
+              - generic [ref=f228e234]: Jeremy Howard
+          - generic [ref=f228e235]:
+            - link [ref=f228e237] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2024-10-29-screen-time/
+            - generic [ref=f228e238]:
+              - heading [level=3] [ref=f228e239]:
+                - link "In defense of screen time" [ref=f228e240] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2024-10-29-screen-time/
+              - generic [ref=f228e241]: education
+              - link [ref=f228e244] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2024-10-29-screen-time/
+                - paragraph [ref=f228e245]: Pundits say my husband and I are parenting wrong.
+            - link "Oct 29, 2024 Rachel Thomas" [ref=f228e247] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2024-10-29-screen-time/
+              - generic [ref=f228e248]: Oct 29, 2024
+              - generic [ref=f228e249]: Rachel Thomas
+          - generic [ref=f228e250]:
+            - link [ref=f228e252] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-12-12-launch.html
+            - generic [ref=f228e253]:
+              - heading [level=3] [ref=f228e254]:
+                - link "A new old kind of R&D lab" [ref=f228e255] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-12-12-launch.html
+              - generic [ref=f228e256]:
+                - generic [ref=f228e257] [cursor=pointer]: ai-in-society
+                - generic [ref=f228e258] [cursor=pointer]: technical
+              - link [ref=f228e260] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-12-12-launch.html
+                - paragraph [ref=f228e261]: Answer.AI is a new kind of AI R&D lab which creates practical end-user products based on foundational research breakthroughs.
+            - link "Dec 12, 2023 Jeremy Howard" [ref=f228e263] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-12-12-launch.html
+              - generic [ref=f228e264]: Dec 12, 2023
+              - generic [ref=f228e265]: Jeremy Howard
+          - generic [ref=f228e266]:
+            - link [ref=f228e268] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-09-04-learning-jumps/
+            - generic [ref=f228e269]:
+              - heading [level=3] [ref=f228e270]:
+                - link "Can LLMs learn from a single example?" [ref=f228e271] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-09-04-learning-jumps/
+              - generic [ref=f228e272]: technical
+              - link [ref=f228e275] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-09-04-learning-jumps/
+                - paragraph [ref=f228e276]: We’ve noticed an unusual training pattern in fine-tuning LLMs. At first we thought it’s a bug, but now we think it shows LLMs can learn effectively from a single example.
+            - link "Sep 4, 2023 Jeremy Howard and Jonathan Whitaker" [ref=f228e278] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-09-04-learning-jumps/
+              - generic [ref=f228e279]: Sep 4, 2023
+              - generic [ref=f228e280]: Jeremy Howard and Jonathan Whitaker
+          - generic [ref=f228e281]:
+            - link [ref=f228e283] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-07-29-ai-centralizes-power/
+            - generic [ref=f228e284]:
+              - heading [level=3] [ref=f228e285]:
+                - link "The real risk of AI is how it concentrates power" [ref=f228e286] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-07-29-ai-centralizes-power/
+              - generic [ref=f228e287]: ai-in-society
+              - link [ref=f228e290] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-07-29-ai-centralizes-power/
+                - paragraph [ref=f228e291]: Moving AI ethics beyond explainability and fairness to justice
+            - link "Jul 29, 2023 Rachel Thomas" [ref=f228e293] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-07-29-ai-centralizes-power/
+              - generic [ref=f228e294]: Jul 29, 2023
+              - generic [ref=f228e295]: Rachel Thomas
+          - generic [ref=f228e296]:
+            - link [ref=f228e298] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-11-07-dislightenment.html
+            - generic [ref=f228e299]:
+              - heading [level=3] [ref=f228e300]:
+                - link "AI Safety and the Age of Dislightenment" [ref=f228e301] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-11-07-dislightenment.html
+              - generic [ref=f228e302]: ai-in-society
+              - link [ref=f228e305] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-11-07-dislightenment.html
+                - paragraph [ref=f228e306]: Model licensing & surveillance will likely be counterproductive by concentrating power in unsustainable ways
+            - link "Jul 10, 2023 Jeremy Howard" [ref=f228e308] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-11-07-dislightenment.html
+              - generic [ref=f228e309]: Jul 10, 2023
+              - generic [ref=f228e310]: Jeremy Howard
+          - generic [ref=f228e311]:
+            - link [ref=f228e313] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-05-31-extinction.html
+            - generic [ref=f228e314]:
+              - heading [level=3] [ref=f228e315]:
+                - link "Is Avoiding Extinction from AI Really an Urgent Priority?" [ref=f228e316] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-05-31-extinction.html
+              - generic [ref=f228e317]: ai-in-society
+              - link [ref=f228e320] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-05-31-extinction.html
+                - paragraph [ref=f228e321]: The history of technology suggests that the greatest risks come not from the tech, but from the people who control it
+            - link "May 30, 2023 Seth Lazar, Jeremy Howard, & Arvind Narayanan" [ref=f228e323] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-05-31-extinction.html
+              - generic [ref=f228e324]: May 30, 2023
+              - generic [ref=f228e325]: Seth Lazar, Jeremy Howard, & Arvind Narayanan
+          - generic [ref=f228e326]:
+            - link [ref=f228e328] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-05-03-mojo-launch.html
+            - generic [ref=f228e329]:
+              - heading [level=3] [ref=f228e330]:
+                - link "Mojo may be the biggest programming language advance in decades" [ref=f228e331] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-05-03-mojo-launch.html
+              - generic [ref=f228e332]: technical
+              - link [ref=f228e335] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-05-03-mojo-launch.html
+                - paragraph [ref=f228e336]: Mojo is a new programming language, based on Python, which fixes Python’s performance and deployment problems.
+            - link "May 4, 2023 Jeremy Howard" [ref=f228e338] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-05-03-mojo-launch.html
+              - generic [ref=f228e339]: May 4, 2023
+              - generic [ref=f228e340]: Jeremy Howard
+          - generic [ref=f228e341]:
+            - link [ref=f228e343] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-04-04-part2-2023.html
+            - generic [ref=f228e344]:
+              - heading [level=3] [ref=f228e345]:
+                - link "From Deep Learning Foundations to Stable Diffusion" [ref=f228e346] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-04-04-part2-2023.html
+              - generic [ref=f228e347]: courses
+              - link [ref=f228e350] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-04-04-part2-2023.html
+                - paragraph [ref=f228e351]: We’ve released our new course with over 30 hours of video content.
+            - link "Apr 4, 2023 Jeremy Howard" [ref=f228e353] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-04-04-part2-2023.html
+              - generic [ref=f228e354]: Apr 4, 2023
+              - generic [ref=f228e355]: Jeremy Howard
+          - generic [ref=f228e356]:
+            - link [ref=f228e358] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-03-20-wittgenstein.html
+            - generic [ref=f228e359]:
+              - heading [level=3] [ref=f228e360]:
+                - link "GPT 4 and the Uncharted Territories of Language" [ref=f228e361] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-03-20-wittgenstein.html
+              - generic [ref=f228e362]: ai-in-society
+              - link [ref=f228e365] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-03-20-wittgenstein.html
+                - paragraph [ref=f228e366]: Language is a source of limitation and liberation. GPT 4 pushes this idea to the extreme by giving us access to unlimited language.
+            - link "Mar 20, 2023 Jeremy Howard" [ref=f228e368] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-03-20-wittgenstein.html
+              - generic [ref=f228e369]: Mar 20, 2023
+              - generic [ref=f228e370]: Jeremy Howard
+          - generic [ref=f228e371]:
+            - link [ref=f228e373] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-02-07-school-immunology/
+            - generic [ref=f228e374]:
+              - heading [level=3] [ref=f228e375]:
+                - link "I was an AI researcher. Now, I am an immunology student." [ref=f228e376] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2023-02-07-school-immunology/
+              - generic [ref=f228e377]: education
+              - link [ref=f228e380] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2023-02-07-school-immunology/
+                - paragraph [ref=f228e381]: Last year, I became captivated by a new topic in a way that I hadn’t felt since I first discovered machine learning
+            - link "Feb 7, 2023 Rachel Thomas" [ref=f228e383] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2023-02-07-school-immunology/
+              - generic [ref=f228e384]: Feb 7, 2023
+              - generic [ref=f228e385]: Rachel Thomas
+          - generic [ref=f228e386]:
+            - link [ref=f228e388] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-10-19-part2-2022-preview.html
+            - generic [ref=f228e389]:
+              - heading [level=3] [ref=f228e390]:
+                - link "1st Two Lessons of From Deep Learning Foundations to Stable Diffusion" [ref=f228e391] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2022-10-19-part2-2022-preview.html
+              - generic [ref=f228e392]: courses
+              - link [ref=f228e395] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2022-10-19-part2-2022-preview.html
+                - paragraph [ref=f228e396]: 4 videos from Practical Deep Learning for Coders Part 2, 2022 have been released as a special early preview of the new course.
+            - link "Oct 19, 2022 Jeremy Howard" [ref=f228e398] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-10-19-part2-2022-preview.html
+              - generic [ref=f228e399]: Oct 19, 2022
+              - generic [ref=f228e400]: Jeremy Howard
+          - generic [ref=f228e401]:
+            - link [ref=f228e403] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-23-part2-2022-signup.html
+            - generic [ref=f228e404]:
+              - heading [level=3] [ref=f228e405]:
+                - link "Deep Learning Foundations Signup, Open Source Scholarships, & More" [ref=f228e406] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2022-09-23-part2-2022-signup.html
+              - generic [ref=f228e407]: courses
+              - link [ref=f228e410] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2022-09-23-part2-2022-signup.html
+                - paragraph [ref=f228e411]: Signups are now open for Practical Deep Learning for Coders Part 2, 2022. Scholarships are available for fast.ai community contributors, open source developers, and diversity scholars.
+            - link "Sep 23, 2022 Jeremy Howard" [ref=f228e413] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-23-part2-2022-signup.html
+              - generic [ref=f228e414]: Sep 23, 2022
+              - generic [ref=f228e415]: Jeremy Howard
+          - generic [ref=f228e416]:
+            - link [ref=f228e418] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-16-part2-2022.html
+              - paragraph [ref=f228e419]
+            - generic [ref=f228e420]:
+              - heading [level=3] [ref=f228e421]:
+                - link "From Deep Learning Foundations to Stable Diffusion" [ref=f228e422] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2022-09-16-part2-2022.html
+              - generic [ref=f228e423]: courses
+              - link [ref=f228e426] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2022-09-16-part2-2022.html
+                - paragraph [ref=f228e427]: Practical Deep Learning for Coders part 2, 2022
+            - link "Sep 16, 2022 Jeremy Howard" [ref=f228e429] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-16-part2-2022.html
+              - generic [ref=f228e430]: Sep 16, 2022
+              - generic [ref=f228e431]: Jeremy Howard
+          - generic [ref=f228e432]:
+            - link [ref=f228e434] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-06-homeschooling.html
+            - generic [ref=f228e435]:
+              - heading [level=3] [ref=f228e436]:
+                - link "My family’s unlikely homeschooling journey" [ref=f228e437] [cursor=pointer]:
+                  - /url: https://www.fast.ai/posts/2022-09-06-homeschooling.html
+              - generic [ref=f228e438]: education
+              - link [ref=f228e441] [cursor=pointer]:
+                - /url: https://www.fast.ai/posts/2022-09-06-homeschooling.html
+                - paragraph [ref=f228e442]: Prior to 2020, we never expected to homeschool, and now we have committed to it long-term.
+            - link "Sep 6, 2022 Rachel Thomas" [ref=f228e444] [cursor=pointer]:
+              - /url: https://www.fast.ai/posts/2022-09-06-homeschooling.html
+              - generic [ref=f228e445]: Sep 6, 2022
+              - generic [ref=f228e446]: Rachel Thomas
+        - navigation "Page Navigation" [ref=f228e447]:
+          - list [ref=f228e448]:
+            - listitem [ref=f228e449]:
+              - link "1" [ref=f228e450] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f228e451]:
+              - link "2" [ref=f228e452] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f228e453]:
+              - link "3" [ref=f228e454] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f228e455]:
+              - link "...":
+                - /url: "#"

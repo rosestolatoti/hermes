@@ -1,0 +1,407 @@
+═══════════════════════════════════════════════════════════════════════════════════════
+CONVENÇÕES BRASILEIRAS — CPC, IRPJ/CSLL, JCP, Sinais
+═══════════════════════════════════════════════════════════════════════════════════════
+
+Este arquivo documenta todas as convenções contábeis brasileiras que esta skill assume.
+QUANDO EM DÚVIDA, SEMPRE use a convenção aqui documentada (NÃO a do GAAP US).
+
+───────────────────────────────────────────────────────────────────────────────────────
+§1. CPC (Comitê de Pronunciamentos Contábeis) — REFERÊNCIA
+───────────────────────────────────────────────────────────────────────────────────────
+
+CPC 00  — Estrutura Conceitual
+CPC 01  — Redução ao Valor Recuperável de Ativos (Impairment)
+CPC 02  — Efeitos das Mudanças nas Taxas de Câmbio e Conversão de DFC
+CPC 03  — Demonstração dos Fluxos de Caixa (DFC) — método indireto padrão BR
+CPC 04  — Ativo Intangível
+CPC 05  — Divulgação sobre Partes Relacionadas
+CPC 06  — Operações de Arrendamento Mercantil (Leasing) — IFRS 16
+CPC 07  — Subvenção e Assistência Governamentais
+CPC 08  — Pagamento Baseado em Ações
+CPC 09  — Demonstração do Valor Adicionado (DVA) — OBRIGATÓRIA p/ S.A. abertas
+CPC 10  — Pagamento Baseado em Ações (Ressalva)
+CPC 11  — Contratos de Seguro
+CPC 12  — Ajuste a Valor Presente (AVP)
+CPC 13  — Adoção Inicial da Lei 11.638/07
+CPC 14  — Instrumentos Financeiros: Reconhecimento, Mensuração e Evidenciação
+CPC 15  — Combinação de Negócios (Goodwill)
+CPC 16  — Estoques
+CPC 17  — Contratos de Construção
+CPC 18  — Investimento em Coligada e Controlada (Equivalência Patrimonial)
+CPC 19  — Negócios em Conjunto (Joint Ventures)
+CPC 20  — Custos de Empréstimos
+CPC 21  — Demonstração Intermediária (ITR)
+CPC 22  — Informações por Segmento
+CPC 23  — Políticas Contábeis, Mudança de Estimativa e Retificação de Erro
+CPC 24  — Evento Subsequente
+CPC 25  — Provisões, Passivos Contingentes e Ativos Contingentes
+CPC 26  — Apresentação das Demonstrações Contábeis (DRE)
+CPC 27  — Ativo Imobilizado
+CPC 28  — Propriedade para Investimento
+CPC 29  — Ativo Biológico / Produto Agrícola
+CPC 30  — Receitas (IFRS 15)
+CPC 31  — Ativo Não Circulante Mantido para Venda e Operação Descontinuada
+CPC 32  — Tributos sobre o Lucro
+CPC 33  — Benefícios a Empregados
+CPC 35  — Demonstração dos Fluxos de Caixa (substituiu CPC 03)
+CPC 36  — Demonstrações Consolidadas
+CPC 37  — Adoção Inicial dos CPCs 36 e 38
+CPC 38  — Instrumentos Financeiros: Reconhecimento e Mensuração (IFRS 9)
+CPC 39  — Instrumentos Financeiros: Apresentação
+CPC 40  — Instrumentos Financeiros: Evidenciação
+CPC 41  — Resultado por Ação
+CPC 42  — Contabilidade em Economias Hiperinflacionárias
+CPC 43  — Adoção Inicial dos CPCs 36, 37, 38 e 39
+CPC 44  — Demonstrações Combinadas
+CPC 45  — Divulgação de Participações em Outras Entidades
+CPC 46  — Mensuração do Valor Justo
+CPC 47  — Receita de Contrato com Cliente (substituiu CPC 30)
+CPC 48  — Instrumentos Financeiros (substituiu CPC 38)
+CPC 49  — Contabilização e Relatório Contábil de Planos de Benefícios de Aposentadoria
+CPC 50  — Contratos de Seguro (IFRS 17)
+
+NOTA: Esta skill usa as CONVENÇÕES CPC como padrão. Se o documento usar norma
+internacional pura (IFRS sem adoção BR), adapte.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§2. DRE — CONVENÇÃO BR (CPC 26)
+───────────────────────────────────────────────────────────────────────────────────────
+
+ORDEM CANÔNICA DE LINHAS NO DRE BRASILEIRO:
+
+  (+) Receita Bruta
+  (-) Deduções da Receita Bruta (impostos, devoluções, descontos)
+  (=) RECEITA LÍQUIDA
+  (-) Custo dos Produtos/Serviços Vendidos (CPV / CMV / CSP)
+  (=) LUCRO BRUTO
+  (-) Despesas com Vendas (comerciais)
+  (-) Despesas Gerais e Administrativas
+  (+) Resultado de Equivalência Patrimonial
+  (+) Outras Receitas Operacionais
+  (-) Outras Despesas Operacionais
+  (-) Depreciação e Amortização
+  (=) EBIT (Lucro Operacional antes do Resultado Financeiro)
+  (+) Receitas Financeiras
+  (-) Despesas Financeiras
+  (=) RESULTADO FINANCEIRO LÍQUIDO (negativo, em geral)
+  (=) LUCRO ANTES DO IMPOSTO DE RENDA (LAIR)
+  (-) IRPJ
+  (-) CSLL
+  (-) Tributos Diferidos
+  (=) LUCRO LÍQUIDO DO PERÍODO
+  (-) Participações de Minoritários
+  (=) LUCRO LÍQUIDO ATRIBUÍDO A CONTROLADORA
+
+VARIAÇÕES LEGÍTIMAS QUE VOCÊ VAI ENCONTRAR:
+  - Algumas empresas separam "Depreciação Logística" dentro do CMV (Assaí faz isso)
+  - Algumas incluem D&A na linha "Despesas com Vendas" (sub-agregada)
+  - Algumas usam "Despesas Operacionais" como umbrella
+  - "Lucro antes do IR" pode vir como "LAIR", "EBT" (earnings before tax) ou "Resultado Antes dos Tributos"
+  - "Lucro Líquido do Período" = "Lucro Líquido do Exercício" = "LL" (mesma coisa)
+
+───────────────────────────────────────────────────────────────────────────────────────
+§3. SINAL DOS NÚMEROS — REGRA CRÍTICA
+───────────────────────────────────────────────────────────────────────────────────────
+
+No DRE BRASILEIRO PUBLICADO (impresso/PDF):
+
+  RECEITAS, EBITDA, EBIT, LL, etc.       → POSITIVO (número natural)
+  CUSTOS, DESPESAS, IMPOSTOS              → POSITIVO entre parênteses, ex: (15.087)
+
+Exemplo Assaí 1T26:
+  CMV = (15.087)     [POSITIVO 15.087, sinal SEMÂNTICO = subtrair]
+  Desp Vendas = (1.534)
+  LB = 3.523         [POSITIVO, sem parêntese]
+
+EXCEÇÕES — quando o número pode aparecer NEGATIVO (sinal de menos):
+  - DFC: FCI tipicamente é negativo (é "uso" de caixa)
+  - Variações de balanço (Δ Estoque): pode ser negativo
+  - Operações descontinuadas
+  - Ajustes de exercícios anteriores
+
+REGRA DE NORMALIZAÇÃO DO PARSER:
+  - Detectar parêntese "()" ou colchete "[]" → sinal negativo
+  - Detectar prefixo "-" ou "−" (unicode) → sinal negativo
+  - Sem indicador → assume positivo (default BR)
+  - EM CASO DE DÚVIDA: perguntar ao usuário
+
+NUNCA:
+  - Assumir que despesas são negativas por convenção contábil
+  - Reverter sinal de valores já processados pelo parser
+  - Misturar convenções (ex: assumir -15.087 para CMV E +1.534 para Desp Vendas no mesmo doc)
+
+SEMPRE:
+  - Processar TODOS os valores com a MESMA regra de sinal
+  - Validar soma (LB = RL - CMV - outras deduções, deve fechar)
+  - Documentar a convenção usada no JSON da empresa
+
+───────────────────────────────────────────────────────────────────────────────────────
+§4. IRPJ + CSLL — REGIME TRIBUTÁRIO BRASILEIRO
+───────────────────────────────────────────────────────────────────────────────────────
+
+NOMINAL (Lucro Real, regime padrão):
+  IRPJ = 15% sobre LAIR
+       + 10% adicional sobre o que exceder R$ 240.000/ano (R$ 20.000/mês)
+       = alíquota marginal de 25% (após o adicional)
+  CSLL = 9% sobre LAIR
+  TOTAL NOMINAL = 34%
+
+OUTROS REGIMES:
+  - Lucro Presumido: presunção sobre receita (8%, 16% ou 32% conforme atividade)
+  - Simples Nacional: alíquota única progressiva (não é "imposto sobre lucro")
+  - Lucro Arbitrado: quando não-Lucro-Real é aplicável
+
+DEDUÇÕES DA BASE (LAIR):
+  - JCP (Juros sobre Capital Próprio) — limitado à TJLP × PL
+  - Prejuízos fiscais anteriores (limitado a 30%)
+  - Incentivos fiscais (PAT, culturais, etc.)
+  - Doações a fundos da criança e idoso
+
+POR ISSO A TAXA EFETIVA RARAMENTE É 34% EXATO:
+  - Pode ser menor (efeito de JCP, créditos, incentivos)
+  - Pode ser maior (multas, juros sobre tributos)
+
+TRIBUTOS DIFERIDOS:
+  - Ativo fiscal diferido: IRPJ/CSLL a recuperar no futuro
+    Ex: prejuízo fiscal, provisões não dedutíveis, AVP
+  - Passivo fiscal diferido: IRPJ/CSLL a pagar no futuro
+    Ex: receita reconhecida antes do tributável (regime de competência)
+
+───────────────────────────────────────────────────────────────────────────────────────
+§5. EQUIVALÊNCIA PATRIMONIAL (CPC 18)
+───────────────────────────────────────────────────────────────────────────────────────
+
+DEFINIÇÃO: Investimentos em coligadas e controladas são contabilizados pelo MEP
+(Método de Equivalência Patrimonial).
+
+NO DRE:
+  (+) RESULTADO DE EQUIVALÊNCIA PATRIMONIAL
+  = proporção do LL da investida × % participação
+
+EXEMPLO:
+  Assaí detém 30% de empresa X.
+  X teve LL = R$ 100M no trimestre.
+  Assaí registra: Resultado de Equiv. Patrimonial = R$ 30M (positivo, contribuição).
+
+NO BP:
+  (-) Investimentos = valor contabilizado pelo MEP
+  ATUALIZADO todo trimestre com a nova proporção do LL.
+
+CUIDADO:
+  - "Resultado de Equivalência Patrimonial" é NÃO-OPERACIONAL na essência
+    (não é caixa da controladora), mas entra no EBIT por convenção CPC.
+  - Para análise de geração de caixa, EXCLUA do EBITDA (debate acadêmico, mas
+    conservadora).
+
+───────────────────────────────────────────────────────────────────────────────────────
+§6. JCP — JUROS SOBRE CAPITAL PRÓPRIO (Lei 9.249/95)
+───────────────────────────────────────────────────────────────────────────────────────
+
+DEFINIÇÃO: Distribuição disfarçada de lucro, contabilizada como DESPESA FINANCEIRA
+(permitido deduzir do LAIR, até o limite TJLP × PL).
+
+CÁLCULO:
+  JCP_MÁX = TJLP_ANUAL × PL_INÍCIO_PERÍODO  ÷ 12 × meses (se trimestral)
+  LIMITADO a 50% do LL do exercício (regra antiga, parcialmente revogada)
+
+IMPACTO FISCAL:
+  - IRRF de 15% na fonte (sobre o valor bruto do JCP)
+
+NO DRE:
+  Aparece tipicamente em "Despesas Financeiras" (sublinha) OU em linha própria
+  "Juros sobre Capital Próprio" entre LAIR e LL.
+
+PARA ANÁLISE:
+  - JCP é DESPESA FINANCEIRA (não operacional) — entra no Resultado Financeiro.
+  - É DEDUTÍVEL do IRPJ/CSLL.
+  - Para empresas maduras pagadoras (Taesa, CTEEP, bancos), JCP pode ser
+    20-40% do LL.
+
+CUIDADO COM PAYOUT:
+  - "Dividend Yield" em site de market data geralmente inclui JCP + dividendos.
+  - Payout puro = DIVIDENDOS / LL (sem JCP).
+
+───────────────────────────────────────────────────────────────────────────────────────
+§7. EBITDA vs EBITDA AJUSTADO
+───────────────────────────────────────────────────────────────────────────────────────
+
+EBITDA "PUBLICADO":
+  = EBIT + D&A
+  = definido pela própria empresa em seu release
+  = nem sempre é exatamente EBIT + D&A (empresas podem excluir outros itens)
+
+EBITDA AJUSTADO:
+  = EBITDA + exclusões de itens NÃO RECORRENTES
+  Exemplos comuns:
+    - Resultado de alienação de ativos
+    - Provisões para reestruturação
+    - Multas e processos judiciais não-recorrentes
+    - Efeitos de variação cambial não-operacional
+    - Stock options pontuais
+    - Créditos tributários não-recorrentes (ex: PIS/COFINS — Assaí 1T26)
+
+COMO IDENTIFICAR:
+  - Ler release/press release para ver a "tabela de reconciliação"
+  - Assaí mostra: EBITDA (1.778) → (+) Outras Desp/Rec Operacionais (41) = EBITDA Ajustado (1.819)
+
+PARA ANÁLISE:
+  - Use EBITDA AJUSTADO para valuation e comparabilidade.
+  - Use EBITDA PUBLICADO para checar tendência e "qualidade do ajuste".
+
+───────────────────────────────────────────────────────────────────────────────────────
+§8. IFRS 16 / CPC 06 — ARRENDAMENTO (Pós-2019)
+───────────────────────────────────────────────────────────────────────────────────────
+
+REGRA:
+  - Arrendamentos operacionais viraram ATIVO (direito de uso) + PASSIVO (obrigação).
+  - ANTES: despesa de aluguel no DRE.
+  - DEPOIS: D&A do ativo + Juros sobre passivo.
+
+IMPACTO:
+  - EBITDA aumenta (D&A do direito de uso vai abaixo do EBIT).
+  - EBIT levemente impactado.
+  - LAIR impactado pelos juros (despesa financeira maior).
+  - LL similar (no médio prazo).
+
+SETORES MAIS AFETADOS:
+  - Varejo (lojas alugadas): Locamerica, Renner, Assaí, Magazine Luiza
+  - Telecom (torres)
+  - Aviação (aeronaves)
+
+COMO IDENTIFICAR NO DRE:
+  - "Pós-IFRS16" no cabeçalho → está aplicado.
+  - Linha "Depreciação (Logística)" separada → típica de IFRS16.
+
+CUIDADO COM COMPARABILIDADE:
+  - Comparar Assaí Pós-IFRS16 (atual) com Assaí Pré-IFRS16 (até 2018) é INVÁLIDO.
+  - Use empresas do mesmo setor que adotaram IFRS16 no mesmo período.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§9. LUCRO ABRANGENTE (CPC 26)
+───────────────────────────────────────────────────────────────────────────────────────
+
+DEFINIÇÃO:
+  Lucro Abrangente = LL + Outros Resultados Abrangentes (ORA)
+  ORA inclui (mas não se limita a):
+    - Variação de ajuste a valor presente de PP&E
+    - Variação de conversão de investimentos no exterior
+    - Hedge accounting (câmbio, juros)
+    - Ganhos/perdas atuariais de planos de previdência
+
+NO DRE BRASILEIRO:
+  Aparece COMO EXTENSÃO após o LL:
+    "Lucro Líquido do Período" → (+) ORA → (=) "Resultado Abrangente Total"
+
+PARA ANÁLISE:
+  - Em geral, LL ≈ Lucro Abrangente (ORA pequeno).
+  - Se diverge muito (>10%): empresa tem exposição cambial relevante ou hedge ativo.
+
+CUIDADO COM O LPA:
+  - LPA_básico = LL / ações
+  - LPA_diluído = (LL + ajustes diluidores) / (ações + opções exercíveis)
+  - Sempre use LPA_básico exceto quando usuário pedir diluído.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§10. DMPL — DEMONSTRAÇÃO DAS MUTAÇÕES DO PL (CPC 26)
+───────────────────────────────────────────────────────────────────────────────────────
+
+OBRIGATÓRIA para S.A. abertas.
+
+LINHAS TÍPICAS:
+  Saldo Início do Período
+  (+) Lucro Líquido do Período
+  (+) Ajustes de exercícios anteriores
+  (-) Dividendos Propostos / JCP
+  (-) Transferência para Reservas
+  (+/-) Ajustes de Avaliação Patrimonial (cumulativo)
+  (=) Saldo Final do Período
+
+USO PARA ANÁLISE:
+  - Verificar se distribuição de dividendos é compatível com LL.
+  - Identificar recompras de ações (redução de capital / tesouraria).
+  - Identificar AVP cumulativo (asset revaluation reserve).
+
+───────────────────────────────────────────────────────────────────────────────────────
+§11. DVA — DEMONSTRAÇÃO DO VALOR ADICIONADO (CPC 09)
+───────────────────────────────────────────────────────────────────────────────────────
+
+OBRIGATÓRIA para S.A. abertas.
+
+MOSTRA QUEM RECEBE O VALOR CRIADO PELA EMPRESA:
+  (+) Pessoal (salários + encargos + benefícios)
+  (+) Impostos (federais, estaduais, municipais)
+  (+) Juros (sobre dívida + JCP)
+  (+) Aluguéis
+  (+) Dividendos
+  (+) Lucro Retido
+  (=) VALOR ADICIONADO TOTAL DISTRIBUÍDO
+
+USO:
+  - Mensurar impacto social da empresa.
+  - Comparar com peers do mesmo setor.
+  - Acompanhar tendência ao longo dos anos.
+
+PARA ESTA SKILL:
+  - DVA não é usada para valuation.
+  - Pode ser citada em análise ESG ou setorial.
+  - Para simplificar, deixar como opcional no parser.
+
+───────────────────────────────────────────────────────────────────────────────────────
+§12. SETORES — CONVENÇÕES ESPECÍFICAS
+───────────────────────────────────────────────────────────────────────────────────────
+
+VAREJO / ATACAREJO:
+  - EBITDA margin típico: 5-10%
+  - Receita divulgada SSS (Same Store Sales)
+  - IFRS16 MUITO relevante (lojas alugadas)
+  - Indicadores chave: SSS, Ticket Médio, Frequência, Conversão
+
+BANCOS:
+  - DRE tem estrutura completamente diferente (Receita Financeira, Despesa de Captação, etc.)
+  - Indicadores próprios: NIM, Cost-to-Income, NPL, Basel Index
+  - Esta skill tem indicadores específicos em §11 do DICIONARIO
+
+ENERGIA / UTILITIES:
+  - Receita regulada (não é "preço de mercado")
+  - EBITDA Ajustado exclui itens não-regulatórios
+  - Indicador chave: DL/EBITDAreg (limite ANEEL)
+  - Esta skill tem placeholder; cobertura completa é Sprint 3
+
+SAÚDE:
+  - Operadoras: sinistralidade (despesa assistencial / receita)
+  - Indústria farmacêutica: R&D / Receita (>5% esperado)
+  - Hospitais: taxa de ocupação
+
+TECH / SAAS:
+  - ARR, NRR, Churn são OBRIGATÓRIOS (não opcionais)
+  - EBITDA pode ser negativo (fase de crescimento)
+  - Magic Number, Rule of 40 são KPIs setoriais
+  - Esta skill tem indicadores específicos em §11 do DICIONARIO
+
+TELECOM:
+  - ARPU, Churn, ARPU blended vs pós-pago
+  - Capex/Subscriber (investimento por usuário)
+  - Pós-pago vs pré-pago (mix de receita)
+
+───────────────────────────────────────────────────────────────────────────────────────
+§13. AUDITORIA — SINAIS DE ALERTA
+───────────────────────────────────────────────────────────────────────────────────────
+
+EMPRESAS AUDITADAS POR BIG FOUR (PwC, EY, Deloitte, KPMG):
+  - Geralmente mais confiáveis.
+  - Releases seguem padrão CVM/CPC.
+
+EMPRESAS COM AUDITORIA REVISADA (auditor menos conhecido):
+  - Requer mais cuidado na interpretação.
+  - Verificar se há ressalvas no parecer.
+
+EMPRESAS SEM AUDITORIA (companhias fechadas, pré-IPO):
+  - Dados podem ter mais "gerenciamento de resultado".
+  - Use indicadores de qualidade (Sloan accrual, Benish M-Score) com mais rigor.
+
+PARA ESTA SKILL:
+  - Salvar campo "auditor" no JSON quando disponível.
+  - Se ressalva, marcar a análise com ⚠️ "auditoria com ressalva".
+
+FIM DAS CONVENÇÕES BR.
+═══════════════════════════════════════════════════════════════════════════════════════

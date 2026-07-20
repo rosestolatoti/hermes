@@ -1,0 +1,727 @@
+- generic [active] [ref=f8e1]:
+  - link "Parceiro CNN Brasil" [ref=f8e3] [cursor=pointer]:
+    - /url: https://www.cnnbrasil.com.br/?utm_source=canaltech&utm_medium=selo_lateral&utm_campaign=cnn_parceiros
+    - generic [ref=f8e4]: Parceiro
+    - img "CNN Brasil" [ref=f8e5]
+  - generic [ref=f8e6]:
+    - progressbar "Barra de carregamento" [ref=f8e7]
+    - generic [ref=f8e8]:
+      - navigation:
+        - link "Página Principal do Canaltech" [ref=f8e11] [cursor=pointer]:
+          - /url: https://canaltech.com.br/
+        - navigation [ref=f8e17]:
+          - list [ref=f8e18]:
+            - listitem [ref=f8e19]:
+              - img "Notícias" [ref=f8e20]
+            - listitem [ref=f8e22]:
+              - img "Vídeos" [ref=f8e23]
+            - listitem [ref=f8e25]:
+              - img "Podcasts" [ref=f8e26]
+            - listitem [ref=f8e28]:
+              - img "Produtos" [ref=f8e29]
+            - listitem [ref=f8e31]:
+              - img "Mais Canaltech" [ref=f8e32]
+            - listitem [ref=f8e34]:
+              - img "Canaltech Ofertas" [ref=f8e35]
+            - listitem [ref=f8e37]
+            - listitem [ref=f8e40]:
+              - img "Busca" [ref=f8e41]
+        - navigation [ref=f8e43]
+      - generic [ref=f8e44]: Publicidade
+      - iframe [ref=f8e49]:
+        - link [ref=f18e2] [cursor=pointer]:
+          - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjsucs1REhoVr4mAQ_HvdiUSGpzqKMhPJGP-z3iBIzYJ1gim5SAkh18YGeC3ULiLxzVFI_sf9UfLQi2GMKvu_VNuy44LKy0cFLqKZnFD5xke3wJltujAiMl6y7yqtEMRMieJArRm3sSwJPmcTAa1vzI2MemjtRaL29AIl6OTygESxOuoZiszCh5mmdcarTjIVxlSAccpQM2tMmaOpmk0S5LEahpYEc-XfGXurAlYH8gJVS_C4Z0AVO8N8POuNBPzatvP5IGMjVzRXfmMPvr9yS7mw_jsPMQbXNF20BIU_Al7XUVrlT8DLAroPZylZd5EcR5K8sWr7aK0QASXssDt2rn9CCKizk0i2TsTLrNOLoygDo3ivJaQwR5r-HFlaxeldyk8Q7jqKSYc-ODnhU8A7BVQW1tMOUvJhttzszi4rNHHiOjeOLdV43g&sai=AMfl-YRqLZ9a0OuTVYP6wxGPyI-u4_xnZXphKwGKdnO_37eK4ccWcVXLtUcagnWfbYH3KT9L222AB71AZ5q1-uielgkExrBi3_7MS1-fURMZSV4eh3w8R1eF6xIt0PbZgY9YieQnOK7xsbWibx8JPL91roG2_5go0WDBk8TRbSD8abzqvUcAt6rkPrp20XfGhtJ6nSU0H-CyPP0XFgStkYjXTpzMeRTZGYd2EIfm1hvsPSy9weyvY6lzABd_ppHQdbSF5EzCDMsi9S0_tyPCJ7SW6zuspuGkDNZTICrSTE7J76nv8hXNXWcqWSiEMLVykyQQnQlV_axJhCUytI2kl5qQqaRcRAKyIklc4EI4vAf43lfnmK3mM_AN_ZKSkA6RCK963V7KLAuKb9TT_vL6WchGQco&sig=Cg0ArKJSzD-HAm13mj96&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.lg.com/br/tvs-e-soundbars/oled-evo/oled55c5psa/
+      - main [ref=f8e50]:
+        - generic [ref=f8e53]:
+          - generic [ref=f8e54]: Siga o Canal do CT no WhatsApp
+          - link "Entrar" [ref=f8e55] [cursor=pointer]:
+            - /url: https://canalte.ch/canaltech-no-whatsapp-site
+        - generic [ref=f8e66]:
+          - article [ref=f8e68]:
+            - 'link "Lembra dele? Celular com tela circular da Motorola: por que deu errado?" [ref=f8e69] [cursor=pointer]':
+              - /url: /smartphone/celular-com-tela-circular-da-motorola-por-que-deu-errado/
+              - generic [ref=f8e70]:
+                - generic [ref=f8e71]: Lembra dele?
+                - 'heading "Celular com tela circular da Motorola: por que deu errado?" [level=2] [ref=f8e72]'
+              - figure [ref=f8e74]:
+                - 'img "Celular com tela circular da Motorola: por que deu errado?" [ref=f8e76]'
+          - article [ref=f8e78]:
+            - link "Queima de estoque Toyota derrete preços do Corolla Cross para renovar linha do SUV" [ref=f8e79] [cursor=pointer]:
+              - /url: /carros/toyota-derrete-precos-do-corolla-cross-para-renovar-linha-do-suv/
+              - generic [ref=f8e80]:
+                - generic [ref=f8e81]: Queima de estoque
+                - heading "Toyota derrete preços do Corolla Cross para renovar linha do SUV" [level=2] [ref=f8e82]
+              - figure [ref=f8e84]:
+                - img "Toyota derrete preços do Corolla Cross para renovar linha do SUV" [ref=f8e86]
+          - article [ref=f8e88]:
+            - link "Seu @ no Mensageiro Como proteger nome de usuário com senha no WhatsApp" [ref=f8e89] [cursor=pointer]:
+              - /url: /apps/como-proteger-nome-de-usuario-com-senha-no-whatsapp/
+              - generic [ref=f8e90]:
+                - generic [ref=f8e91]: Seu @ no Mensageiro
+                - heading "Como proteger nome de usuário com senha no WhatsApp" [level=2] [ref=f8e92]
+              - figure [ref=f8e94]:
+                - img "Como proteger nome de usuário com senha no WhatsApp" [ref=f8e96]
+          - article [ref=f8e98]:
+            - link "BYD Sealion 7 BYD lança carro no Brasil que já está fora de linha na China" [ref=f8e99] [cursor=pointer]:
+              - /url: /carros/byd-lanca-carro-no-brasil-que-ja-esta-fora-de-linha-na-china/
+              - generic [ref=f8e100]:
+                - generic [ref=f8e101]: BYD Sealion 7
+                - heading "BYD lança carro no Brasil que já está fora de linha na China" [level=2] [ref=f8e102]
+              - figure [ref=f8e104]:
+                - img "BYD lança carro no Brasil que já está fora de linha na China" [ref=f8e106]
+          - article [ref=f8e108]:
+            - link "Oferta na Amazon TV de 50 polegadas 4K com Roku atinge preço imperdível de R$ 1.550" [ref=f8e109] [cursor=pointer]:
+              - /url: /tv/tv-de-50-polegadas-4k-com-roku-atinge-preco-imperdivel-de-r-1550-na-amazon/
+              - generic [ref=f8e110]:
+                - generic [ref=f8e111]: Oferta na Amazon
+                - heading "TV de 50 polegadas 4K com Roku atinge preço imperdível de R$ 1.550" [level=2] [ref=f8e112]
+              - figure [ref=f8e114]:
+                - img "TV de 50 polegadas 4K com Roku atinge preço imperdível de R$ 1.550" [ref=f8e116]
+          - article [ref=f8e118]:
+            - link "Novo dobrável Samsung mostra Galaxy Z Fold 8 pela primeira vez em teaser do Homem-Aranha; veja" [ref=f8e119] [cursor=pointer]:
+              - /url: /smartphone/samsung-mostra-galaxy-z-fold-8-pela-primeira-vez-em-teaser-do-homem-aranha-veja/
+              - generic [ref=f8e120]:
+                - generic [ref=f8e121]: Novo dobrável
+                - heading "Samsung mostra Galaxy Z Fold 8 pela primeira vez em teaser do Homem-Aranha; veja" [level=2] [ref=f8e122]
+              - figure [ref=f8e124]:
+                - img "Samsung mostra Galaxy Z Fold 8 pela primeira vez em teaser do Homem-Aranha; veja" [ref=f8e126]
+          - article [ref=f8e128]:
+            - link "Hall Effect vs TMR Entenda as diferenças nos controles antidrift" [ref=f8e129] [cursor=pointer]:
+              - /url: /games/hall-effect-vs-tmr-entenda-as-diferencas-nos-controles-antidrift/
+              - generic [ref=f8e130]:
+                - generic [ref=f8e131]: Hall Effect vs TMR
+                - heading "Entenda as diferenças nos controles antidrift" [level=2] [ref=f8e132]
+              - figure [ref=f8e134]:
+                - img "Entenda as diferenças nos controles antidrift" [ref=f8e136]
+          - article [ref=f8e138]:
+            - link "Oferta no Mercado Livre Monitor AOC AGON G50 de 144Hz atinge menor preço histórico por R$ 561" [ref=f8e139] [cursor=pointer]:
+              - /url: /hardware/monitor-aoc-agon-g50-de-144hz-atinge-menor-preco-historico-por-r-561/
+              - generic [ref=f8e140]:
+                - generic [ref=f8e141]: Oferta no Mercado Livre
+                - heading "Monitor AOC AGON G50 de 144Hz atinge menor preço histórico por R$ 561" [level=2] [ref=f8e142]
+              - figure [ref=f8e144]:
+                - img "Monitor AOC AGON G50 de 144Hz atinge menor preço histórico por R$ 561" [ref=f8e146]
+        - generic [ref=f8e148]:
+          - generic [ref=f8e150]:
+            - heading "Vídeos" [level=2] [ref=f8e151]
+            - link "ver tudo" [ref=f8e152] [cursor=pointer]:
+              - /url: /video/
+          - generic [ref=f8e167]:
+            - link [ref=f8e170] [cursor=pointer]:
+              - /url: /video/materias-especiais/altstore-pal-lanca-mercado-de-aplicativos-alternativo-para-ios-no-brasil-23811/
+              - figure [ref=f8e172]
+              - heading "AltStore PAL lança mercado de aplicativos alternativo para iOS no Brasil" [level=3] [ref=f8e175]
+            - link [ref=f8e178] [cursor=pointer]:
+              - /url: /video/canaltech-responde/apple-restringe-suporte-do-watchos-27-e-exclui-modelos-recentes-23731/
+              - figure [ref=f8e180]
+              - heading "Apple restringe suporte do watchOS 27 e exclui modelos recentes" [level=3] [ref=f8e183]
+            - link [ref=f8e186] [cursor=pointer]:
+              - /url: /video/canaltech-responde/plataformas-de-inteligencia-artificial-reduzem-limites-e-elevam-precos-23639/
+              - figure [ref=f8e188]
+              - heading "Plataformas de inteligência artificial reduzem limites e elevam preços" [level=3] [ref=f8e191]
+            - link [ref=f8e194] [cursor=pointer]:
+              - /url: /video/canaltech-responde/por-que-as-marcas-insistem-em-lancar-celular-com-4-gb-de-ram-23589/
+              - figure [ref=f8e196]
+              - heading "Por que as marcas insistem em lançar celular com 4 GB de RAM?" [level=3] [ref=f8e199]
+            - link [ref=f8e202] [cursor=pointer]:
+              - /url: /video/canaltech-responde/chatgpt-esta-pior-claude-e-gemini-tambem-23539/
+              - figure [ref=f8e204]
+              - heading "ChatGPT está pior? Claude e Gemini também?" [level=3] [ref=f8e207]
+            - link [ref=f8e210] [cursor=pointer]:
+              - /url: /video/canaltech-responde/xiaomi-17-ultra-um-cameraphone-que-nao-e-para-todo-mundo-23451/
+              - figure [ref=f8e212]
+              - 'heading "Xiaomi 17 Ultra: um \"cameraphone\" que não é para todo mundo" [level=3] [ref=f8e215]'
+            - link [ref=f8e218] [cursor=pointer]:
+              - /url: /video/ct-eletro/eficiencia-e-baixo-custo-mantem-tanquinhos-como-opcao-no-mercado-brasileiro-23339/
+              - figure [ref=f8e220]
+              - heading "Eficiência e baixo custo mantêm tanquinhos como opção no mercado brasileiro" [level=3] [ref=f8e223]
+            - link [ref=f8e226] [cursor=pointer]:
+              - /url: /video/canaltech-responde/samsung-galaxy-a57-excelente-e-praticamente-igual-a-seu-antecessor-23331/
+              - figure [ref=f8e228]
+              - 'heading "Samsung Galaxy A57: excelente e praticamente igual a seu antecessor" [level=3] [ref=f8e231]'
+            - link [ref=f8e234] [cursor=pointer]:
+              - /url: /video/canaltech-responde/desafios-tecnicos-impedem-substituicao-de-portas-usb-c-em-celulares-23289/
+              - figure [ref=f8e236]
+              - heading "Desafios técnicos impedem substituição de portas USB-C em celulares" [level=3] [ref=f8e239]
+            - link [ref=f8e242] [cursor=pointer]:
+              - /url: /video/canaltech-responde/redes-de-radio-lora-permitem-comunicacao-de-texto-sem-internet-ou-celular-23221/
+              - figure [ref=f8e244]
+              - heading "Redes de rádio LoRa permitem comunicação de texto sem internet ou celular" [level=3] [ref=f8e247]
+            - link [ref=f8e250] [cursor=pointer]:
+              - /url: /video/canaltech-responde/quick-share-chega-ao-iphone-e-amplia-transferencia-entre-sistemas-moveis-23149/
+              - figure [ref=f8e252]
+              - heading "Quick Share chega ao iPhone e amplia transferência entre sistemas móveis" [level=3] [ref=f8e255]
+            - link [ref=f8e258] [cursor=pointer]:
+              - /url: /video/canaltech-responde/como-impedir-que-apps-de-operadoras-ativem-a-tela-e-gastem-bateria-23145/
+              - figure [ref=f8e260]
+              - heading "Como impedir que apps de operadoras ativem a tela e gastem bateria" [level=3] [ref=f8e263]
+        - link [ref=f8e275] [cursor=pointer]:
+          - /url: /oppo
+          - generic [ref=f8e276]:
+            - figure [ref=f8e278]
+            - generic [ref=f8e281]:
+              - figure [ref=f8e283]
+              - paragraph [ref=f8e287]: Junte-se à OPPO e transforme cada momento em algo extraordinário.
+              - link "Sobre OPPO" [ref=f8e288]:
+                - /url: /oppo/
+        - iframe [ref=f8e295]:
+          - iframe [ref=f20e5]:
+            - iframe [ref=f47e3]:
+              - generic [ref=f48e8]:
+                - generic [ref=f48e9]:
+                  - link [ref=f48e10] [cursor=pointer]:
+                    - /url: https://links.fresh8.co/?targetUrl=https%3A%2F%2Fgo.aff.esportesdasorte.bet.br%2Flzvf3uj9%3Fcampaign_id%3D24442&clickUrl=https%3A%2F%2Fadclick.g.doubleclick.net%2Fpcs%2Fclick%253Fxai%253DAKAOjsvyvFIcOHFi_1QtrLBd3dW8oWL2n54T3duzjti2T4HzgMjZTsqVPbiXBN6IgB091oTJQKvA8w6EIWmvtHoCRCsBzP7VyghfW7hrOzgaoEl8n7qCqtmRi19phkFnTKTWWN1JZB7zO6pH0gNmoei1swyhjayr2piXHC1yFJ3CrX4UwhJ73eumfjzHOhJTN_MLc9ADtot81glOwPzLD14Ad5LBut5HKGs00AmYXPX7wJpey2OsNz0iZ_xiJLTdcxWAiHzXeCSzTuIOeqHApcuoJBCLIkAb_vyIGyVrJ1THodPfQ_6UV2WYG9UC1wh-YE48CqKe8zNkqVB6Uog40NxV43iDO5SaF7XX10VykdKSbV651uaSqGIUKdPxLmPq5rqrHdkgRLSCmqsgPxT1vRu-RiNOoZKQ5oPWMLY6Dyh7Tq7TQg%2526sai%253DAMfl-YQg5GYx7bdyml5H0L-g8XJsAVf9lXYOtEq14L1hFkuC5bKroVIuktaG7EwEbF3jc9QZwa9sHJnYKhtr5hkUpdskNF9c6fUYMgE9Or9TBrX8Huvezuq3l4qKmCPwaX_y-EYJk6YFV754G56Zl-0ZwigUcGCVZ-0PS344gPTPYOajxiHI70Vk1XVs3RAn4hcxfayJelXuoHc77UqYpa6JUYhHYy81dGeUwfIkkZ7YrpB8zdGPdGs8BPbNl-jmmcjJcKYOb5bp2KWJ6mHlVwRVbi1OEJ_8b7S0mMOSJ6RF_ohXtTkRBYR6WyqtpuWh81KNAtYWmMLMz4OEvCPvL1_Zu5gekYYxRvQwSiTVWK9ygWeIiHKnTHRy7WD040JhVpz5zFtGQPURre4jNz9-9rM8rK3a%2526sig%253DCg0ArKJSzHdKumkFVD8dEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253D
+                  - link "REGISTRO" [ref=f48e13] [cursor=pointer]:
+                    - /url: https://links.fresh8.co/?targetUrl=https%3A%2F%2Fgo.aff.esportesdasorte.bet.br%2Flzvf3uj9%3Fcampaign_id%3D24442&clickUrl=https%3A%2F%2Fadclick.g.doubleclick.net%2Fpcs%2Fclick%253Fxai%253DAKAOjsvyvFIcOHFi_1QtrLBd3dW8oWL2n54T3duzjti2T4HzgMjZTsqVPbiXBN6IgB091oTJQKvA8w6EIWmvtHoCRCsBzP7VyghfW7hrOzgaoEl8n7qCqtmRi19phkFnTKTWWN1JZB7zO6pH0gNmoei1swyhjayr2piXHC1yFJ3CrX4UwhJ73eumfjzHOhJTN_MLc9ADtot81glOwPzLD14Ad5LBut5HKGs00AmYXPX7wJpey2OsNz0iZ_xiJLTdcxWAiHzXeCSzTuIOeqHApcuoJBCLIkAb_vyIGyVrJ1THodPfQ_6UV2WYG9UC1wh-YE48CqKe8zNkqVB6Uog40NxV43iDO5SaF7XX10VykdKSbV651uaSqGIUKdPxLmPq5rqrHdkgRLSCmqsgPxT1vRu-RiNOoZKQ5oPWMLY6Dyh7Tq7TQg%2526sai%253DAMfl-YQg5GYx7bdyml5H0L-g8XJsAVf9lXYOtEq14L1hFkuC5bKroVIuktaG7EwEbF3jc9QZwa9sHJnYKhtr5hkUpdskNF9c6fUYMgE9Or9TBrX8Huvezuq3l4qKmCPwaX_y-EYJk6YFV754G56Zl-0ZwigUcGCVZ-0PS344gPTPYOajxiHI70Vk1XVs3RAn4hcxfayJelXuoHc77UqYpa6JUYhHYy81dGeUwfIkkZ7YrpB8zdGPdGs8BPbNl-jmmcjJcKYOb5bp2KWJ6mHlVwRVbi1OEJ_8b7S0mMOSJ6RF_ohXtTkRBYR6WyqtpuWh81KNAtYWmMLMz4OEvCPvL1_Zu5gekYYxRvQwSiTVWK9ygWeIiHKnTHRy7WD040JhVpz5zFtGQPURre4jNz9-9rM8rK3a%2526sig%253DCg0ArKJSzHdKumkFVD8dEAE%2526fbs_aeid%253D%25255Bgw_fbsaeid%25255D%2526urlfix%253D1%2526adurl%253D
+                    - generic "REGISTRO" [ref=f48e15]
+                - generic [ref=f48e18]:
+                  - button "Fortune Tiger Jogue Agora" [ref=f48e21] [cursor=pointer]:
+                    - generic [ref=f48e25]:
+                      - paragraph [ref=f48e28]: Fortune Tiger
+                      - generic [ref=f48e29]: Jogue Agora
+                  - button "jogos populares Aviator Jogue Agora Fortune Ox Jogue Agora Fortune Tiger Jogue Agora Gates Of Olympus Jogue Agora Mine Island Jogue Agora" [ref=f48e34] [cursor=pointer]:
+                    - paragraph [ref=f48e36]: jogos populares
+                    - generic [ref=f48e38]:
+                      - generic [ref=f48e39]:
+                        - paragraph [ref=f48e41]: Aviator
+                        - generic [ref=f48e42]: Jogue Agora
+                      - generic [ref=f48e45]:
+                        - paragraph [ref=f48e47]: Fortune Ox
+                        - generic [ref=f48e48]: Jogue Agora
+                      - generic [ref=f48e51]:
+                        - paragraph [ref=f48e53]: Fortune Tiger
+                        - generic [ref=f48e54]: Jogue Agora
+                      - generic [ref=f48e57]:
+                        - paragraph [ref=f48e59]: Gates Of Olympus
+                        - generic [ref=f48e60]: Jogue Agora
+                      - generic [ref=f48e63]:
+                        - paragraph [ref=f48e65]: Mine Island
+                        - generic [ref=f48e66]: Jogue Agora
+                - strong [ref=f48e77]: JOGO RESPONSÁVEL. CONSULTE T&C. +18
+        - generic [ref=f8e297]:
+          - heading "Produtos em Alta" [level=2] [ref=f8e299]
+          - generic [ref=f8e302]:
+            - link "Galaxy Tab S10 Lite ver detalhes" [ref=f8e304] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-tab-s10-lite/
+              - figure [ref=f8e306]
+              - generic [ref=f8e309]: Galaxy Tab S10 Lite
+              - generic "Galaxy Tab S10 Lite" [ref=f8e310]: ver detalhes
+            - link "Odyssey G40 ver detalhes" [ref=f8e317] [cursor=pointer]:
+              - /url: /produto/samsung/odyssey-g40/
+              - figure [ref=f8e319]
+              - generic [ref=f8e322]: Odyssey G40
+              - generic "Odyssey G40" [ref=f8e323]: ver detalhes
+            - link "Galaxy Z Fold 8 ver detalhes" [ref=f8e330] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-z-fold-8/
+              - figure [ref=f8e332]
+              - generic [ref=f8e335]: Galaxy Z Fold 8
+              - generic "Galaxy Z Fold 8" [ref=f8e336]: ver detalhes
+            - link "Galaxy Buds 4 Pro ver detalhes" [ref=f8e343] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-buds-4-pro/
+              - figure [ref=f8e345]
+              - generic [ref=f8e348]: Galaxy Buds 4 Pro
+              - generic "Galaxy Buds 4 Pro" [ref=f8e349]: ver detalhes
+            - link "Galaxy A57 ver detalhes" [ref=f8e356] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-a57/
+              - figure [ref=f8e358]
+              - generic [ref=f8e361]: Galaxy A57
+              - generic "Galaxy A57" [ref=f8e362]: ver detalhes
+            - link "AirPods Pro 3 ver detalhes" [ref=f8e369] [cursor=pointer]:
+              - /url: /produto/apple/airpods-pro-3/
+              - figure [ref=f8e371]
+              - generic [ref=f8e374]: AirPods Pro 3
+              - generic "AirPods Pro 3" [ref=f8e375]: ver detalhes
+            - link "Galaxy Fit 3 ver detalhes" [ref=f8e382] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-fit-3/
+              - figure [ref=f8e384]
+              - generic [ref=f8e387]: Galaxy Fit 3
+              - generic "Galaxy Fit 3" [ref=f8e388]: ver detalhes
+            - link "Galaxy Watch 8 ver detalhes" [ref=f8e395] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-watch-8/
+              - figure [ref=f8e397]
+              - generic [ref=f8e400]: Galaxy Watch 8
+              - generic "Galaxy Watch 8" [ref=f8e401]: ver detalhes
+            - link "Galaxy A17 ver detalhes" [ref=f8e408] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-a17/
+              - figure [ref=f8e410]
+              - generic [ref=f8e413]: Galaxy A17
+              - generic "Galaxy A17" [ref=f8e414]: ver detalhes
+            - link "Galaxy S27 Ultra ver detalhes" [ref=f8e421] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-s27-ultra/
+              - figure [ref=f8e423]
+              - generic [ref=f8e426]: Galaxy S27 Ultra
+              - generic "Galaxy S27 Ultra" [ref=f8e427]: ver detalhes
+            - link "AirPods Pro 2 ver detalhes" [ref=f8e434] [cursor=pointer]:
+              - /url: /produto/apple/airpods-pro-2/
+              - figure [ref=f8e436]
+              - generic [ref=f8e439]: AirPods Pro 2
+              - generic "AirPods Pro 2" [ref=f8e440]: ver detalhes
+            - link "Galaxy Watch 7 ver detalhes" [ref=f8e447] [cursor=pointer]:
+              - /url: /produto/samsung/galaxy-watch-7/
+              - figure [ref=f8e449]
+              - generic [ref=f8e452]: Galaxy Watch 7
+              - generic "Galaxy Watch 7" [ref=f8e453]: ver detalhes
+        - generic [ref=f8e468]:
+          - heading "🛒 Top 10 no CT Ofertas" [level=2] [ref=f8e470]
+          - generic [ref=f8e479]:
+            - link "Vendido por Samsung Tablet Samsung Galaxy Tab S10 Lite 5G, 128 GB, 6 GB RAM, S Pen e Capa Smartbook Cover Inclusas | CUPOM EXCLUSIVO A partir de R$ 1.889,10 ir à loja" [ref=f8e481] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/tablet-samsung-galaxy-tab-s10-lite-5g-128-gb-6-gb-ram-s-pen-e-capa-smartbook-cover-inclusas-cupom/?utm_source=top10home
+              - figure [ref=f8e483]
+              - generic [ref=f8e487]:
+                - generic [ref=f8e489]:
+                  - text: Vendido por
+                  - strong [ref=f8e490]: Samsung
+                - paragraph [ref=f8e491]: Tablet Samsung Galaxy Tab S10 Lite 5G, 128 GB, 6 GB RAM, S Pen e Capa Smartbook Cover Inclusas | CUPOM EXCLUSIVO
+                - generic [ref=f8e492]:
+                  - generic [ref=f8e493]:
+                    - paragraph [ref=f8e494]: A partir de
+                    - paragraph [ref=f8e495]:
+                      - text: R$ 1.889,
+                      - superscript [ref=f8e496]: "10"
+                  - generic [ref=f8e497]: ir à loja
+            - link "Vendido por Magazine Você Samsung Galaxy S26 5G, 256 GB, 12 GB RAM, Galaxy AI | CUPOM + PIX A partir de R$ 3.562,83 ir à loja" [ref=f8e504] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/samsung-galaxy-s26-violeta-5g-256gb-galaxy-ai-6-3-12gb-ram-cupom-pix/?utm_source=top10home
+              - figure [ref=f8e506]
+              - generic [ref=f8e510]:
+                - generic [ref=f8e512]:
+                  - text: Vendido por
+                  - strong [ref=f8e513]: Magazine Você
+                - paragraph [ref=f8e514]: Samsung Galaxy S26 5G, 256 GB, 12 GB RAM, Galaxy AI | CUPOM + PIX
+                - generic [ref=f8e515]:
+                  - generic [ref=f8e516]:
+                    - paragraph [ref=f8e517]: A partir de
+                    - paragraph [ref=f8e518]:
+                      - text: R$ 3.562,
+                      - superscript [ref=f8e519]: "83"
+                  - generic [ref=f8e520]: ir à loja
+            - link "Vendido por CT Ofertas Siga o canal oficial do CT Ofertas no WhatsApp Grátis ir à loja" [ref=f8e527] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/siga-o-canal-verificado-do-ct-ofertas-no-whatsapp/?utm_source=top10home
+              - figure [ref=f8e529]
+              - generic [ref=f8e533]:
+                - generic [ref=f8e535]:
+                  - text: Vendido por
+                  - strong [ref=f8e536]: CT Ofertas
+                - paragraph [ref=f8e537]: Siga o canal oficial do CT Ofertas no WhatsApp
+                - generic [ref=f8e538]:
+                  - paragraph [ref=f8e540]: Grátis
+                  - generic [ref=f8e541]: ir à loja
+            - link "Vendido por CT Ofertas Comprou algo pelo CT Ofertas? Compartilhe uma foto com a gente 📸 Grátis ir à loja" [ref=f8e548] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/comprou-algo-pelo-ct-ofertas-compartilhe-uma-foto-com-a-gente/?utm_source=top10home
+              - figure [ref=f8e550]
+              - generic [ref=f8e554]:
+                - generic [ref=f8e556]:
+                  - text: Vendido por
+                  - strong [ref=f8e557]: CT Ofertas
+                - paragraph [ref=f8e558]: Comprou algo pelo CT Ofertas? Compartilhe uma foto com a gente 📸
+                - generic [ref=f8e559]:
+                  - paragraph [ref=f8e561]: Grátis
+                  - generic [ref=f8e562]: ir à loja
+            - link "Vendido por KaBuM! Processador Intel Core Ultra 5 Desktop Processor 225F - BX80768225F | CUPOM + PIX A partir de R$ 589,44 ir à loja" [ref=f8e569] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/processador-intel-core-ultra-5-desktop-processor-225f-bx80768225f-cupom-pix/?utm_source=top10home
+              - figure [ref=f8e571]
+              - generic [ref=f8e575]:
+                - generic [ref=f8e577]:
+                  - text: Vendido por
+                  - strong [ref=f8e578]: KaBuM!
+                - paragraph [ref=f8e579]: Processador Intel Core Ultra 5 Desktop Processor 225F - BX80768225F | CUPOM + PIX
+                - generic [ref=f8e580]:
+                  - generic [ref=f8e581]:
+                    - paragraph [ref=f8e582]: A partir de
+                    - paragraph [ref=f8e583]:
+                      - text: R$ 589,
+                      - superscript [ref=f8e584]: "44"
+                  - generic [ref=f8e585]: ir à loja
+            - link "Vendido por Mercado Livre PARCELADO | Monitor Gamer AOC Agon 24\", Full HD, 144 Hz, 0.5ms, LED, IPS, 24G50F | CUPOM R$ 561,00 Em 10x sem juros ir à loja" [ref=f8e592] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/monitor-gamer-aoc-agon-g50-24-144hz-0-5ms-24g50f-pix-cupom-exclusivo-meli/?utm_source=top10home
+              - figure [ref=f8e594]
+              - generic [ref=f8e598]:
+                - generic [ref=f8e600]:
+                  - text: Vendido por
+                  - strong [ref=f8e601]: Mercado Livre
+                - paragraph [ref=f8e602]: PARCELADO | Monitor Gamer AOC Agon 24", Full HD, 144 Hz, 0.5ms, LED, IPS, 24G50F | CUPOM
+                - generic [ref=f8e603]:
+                  - generic [ref=f8e604]:
+                    - paragraph [ref=f8e605]:
+                      - text: R$ 561,
+                      - superscript [ref=f8e606]: "00"
+                    - paragraph [ref=f8e607]: Em 10x sem juros
+                  - generic [ref=f8e608]: ir à loja
+            - link "Vendido por Amazon Smart TV 50\" Roku Multi 4K Compatível com Alexa e Google Home | RESGATE O CUPOM + PIX A partir de R$ 1.550,10 ir à loja" [ref=f8e615] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/smart-tv-50-roku-multi-4k-compativel-com-alexa-e-google-home-pix-cupom-exclusivo-amazon-prime/?utm_source=top10home
+              - figure [ref=f8e617]
+              - generic [ref=f8e621]:
+                - generic [ref=f8e623]:
+                  - text: Vendido por
+                  - strong [ref=f8e624]: Amazon
+                - paragraph [ref=f8e625]: Smart TV 50" Roku Multi 4K Compatível com Alexa e Google Home | RESGATE O CUPOM + PIX
+                - generic [ref=f8e626]:
+                  - generic [ref=f8e627]:
+                    - paragraph [ref=f8e628]: A partir de
+                    - paragraph [ref=f8e629]:
+                      - text: R$ 1.550,
+                      - superscript [ref=f8e630]: "10"
+                  - generic [ref=f8e631]: ir à loja
+            - link "Vendido por Magazine Você Blister com 12 Pacotes de Figurinhas Copa 2026 Panini | CUPOM A partir de R$ 46,96 ir à loja" [ref=f8e638] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/blister-com-12-pacotes-de-figurinhas-copa-do-mundo-fifa-2026-cupom/?utm_source=top10home
+              - figure [ref=f8e640]
+              - generic [ref=f8e644]:
+                - generic [ref=f8e646]:
+                  - text: Vendido por
+                  - strong [ref=f8e647]: Magazine Você
+                - paragraph [ref=f8e648]: Blister com 12 Pacotes de Figurinhas Copa 2026 Panini | CUPOM
+                - generic [ref=f8e649]:
+                  - generic [ref=f8e650]:
+                    - paragraph [ref=f8e651]: A partir de
+                    - paragraph [ref=f8e652]:
+                      - text: R$ 46,
+                      - superscript [ref=f8e653]: "96"
+                  - generic [ref=f8e654]: ir à loja
+            - link "Vendido por Mercado Livre PARCELADO | Fones de Ouvido Samsung Galaxy Buds Core com ANC e Galaxy AI | CUPOM R$ 176,66 Em 6x sem juros ir à loja" [ref=f8e661] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/parcelado-fones-de-ouvido-samsung-galaxy-buds-core-com-anc-e-galaxy-ai-cupom/?utm_source=top10home
+              - figure [ref=f8e663]
+              - generic [ref=f8e667]:
+                - generic [ref=f8e669]:
+                  - text: Vendido por
+                  - strong [ref=f8e670]: Mercado Livre
+                - paragraph [ref=f8e671]: PARCELADO | Fones de Ouvido Samsung Galaxy Buds Core com ANC e Galaxy AI | CUPOM
+                - generic [ref=f8e672]:
+                  - generic [ref=f8e673]:
+                    - paragraph [ref=f8e674]:
+                      - text: R$ 176,
+                      - superscript [ref=f8e675]: "66"
+                    - paragraph [ref=f8e676]: Em 6x sem juros
+                  - generic [ref=f8e677]: ir à loja
+            - link "Vendido por Amazon Mochila Lenovo Casual B210 Azul para Notebook de até 15.6\" | PIX R$ 129,00 R$ 73,11 ir à loja" [ref=f8e684] [cursor=pointer]:
+              - /url: https://ofertas.canaltech.com.br/mochila-lenovo-casual-b210-azul-15-6-pix/?utm_source=top10home
+              - figure [ref=f8e686]
+              - generic [ref=f8e690]:
+                - generic [ref=f8e692]:
+                  - text: Vendido por
+                  - strong [ref=f8e693]: Amazon
+                - paragraph [ref=f8e694]: Mochila Lenovo Casual B210 Azul para Notebook de até 15.6" | PIX
+                - generic [ref=f8e695]:
+                  - generic [ref=f8e696]:
+                    - paragraph [ref=f8e697]: R$ 129,00
+                    - paragraph [ref=f8e698]:
+                      - text: R$ 73,
+                      - superscript [ref=f8e699]: "11"
+                  - generic [ref=f8e700]: ir à loja
+        - generic [ref=f8e715]:
+          - generic [ref=f8e716]:
+            - heading "Análises" [level=2] [ref=f8e717]
+            - link "ver tudo" [ref=f8e718] [cursor=pointer]:
+              - /url: /analises/
+          - generic [ref=f8e733]:
+            - article [ref=f8e735]:
+              - link [ref=f8e736] [cursor=pointer]:
+                - /url: /produto/samsung/galaxy-a37/analise/
+                - figure [ref=f8e739]
+                - 'heading "Testamos o Galaxy A37: vale a pena comprar o baratinho da Samsung?" [level=3] [ref=f8e742]'
+            - article [ref=f8e744]:
+              - link [ref=f8e745] [cursor=pointer]:
+                - /url: /games/review-007-first-light/
+                - figure [ref=f8e748]
+                - heading "Review 007 First Light | Espionagem clichê, mas cheia de coração" [level=3] [ref=f8e751]
+            - article [ref=f8e753]:
+              - link [ref=f8e754] [cursor=pointer]:
+                - /url: /produto/samsung/galaxy-a57/analise/
+                - figure [ref=f8e757]
+                - 'heading "Testamos o Galaxy A57: evolução discreta, mas importante" [level=3] [ref=f8e760]'
+            - article [ref=f8e762]:
+              - link [ref=f8e763] [cursor=pointer]:
+                - /url: /produto/motorola/edge-70/analise/
+                - figure [ref=f8e766]
+                - 'heading "Testamos o Motorola Edge 70: menos exageros, foco na experiência" [level=3] [ref=f8e769]'
+            - article [ref=f8e771]:
+              - link [ref=f8e772] [cursor=pointer]:
+                - /url: /games/review-forza-horizon-6/
+                - figure [ref=f8e775]
+                - heading "Review Forza Horizon 6 | O Japão em um espetáculo visual de tirar o fôlego" [level=3] [ref=f8e778]
+            - article [ref=f8e780]:
+              - link [ref=f8e781] [cursor=pointer]:
+                - /url: /games/review-yoshi-and-the-mysterious-book/
+                - figure [ref=f8e784]
+                - heading "Review Yoshi and the Mysterious Book | Criatividade esbarra na repetição" [level=3] [ref=f8e787]
+            - article [ref=f8e789]:
+              - link [ref=f8e790] [cursor=pointer]:
+                - /url: /hardware/review-logitech-pro-x2-superstrike/
+                - figure [ref=f8e793]
+                - heading "Review Logitech Pro X2 Superstrike | O mouse gamer definitivo" [level=3] [ref=f8e796]
+            - article [ref=f8e798]:
+              - link [ref=f8e799] [cursor=pointer]:
+                - /url: /games/review-pokemon-champions/
+                - figure [ref=f8e802]
+                - heading "Review Pokémon Champions | Decepção ainda esconde proposta promissora" [level=3] [ref=f8e805]
+            - article [ref=f8e807]:
+              - link [ref=f8e808] [cursor=pointer]:
+                - /url: /smartphone/testamos-o-honor-magic-v6-quando-um-dobravel-realmente-faz-sentido/
+                - figure [ref=f8e811]
+                - 'heading "Testamos o Honor Magic V6: quando um dobrável realmente faz sentido" [level=3] [ref=f8e814]'
+            - article [ref=f8e816]:
+              - link [ref=f8e817] [cursor=pointer]:
+                - /url: /produtos/instax-mini-41-testamos-a-camera-analogica-que-imprime-fotos-e-esbanja-estilo/
+                - figure [ref=f8e820]
+                - 'heading "Instax Mini 41: testamos a câmera analógica que imprime fotos e esbanja estilo" [level=3] [ref=f8e823]'
+            - article [ref=f8e825]:
+              - link [ref=f8e826] [cursor=pointer]:
+                - /url: /hardware/review-dell-pro-plus-earbud/
+                - figure [ref=f8e829]
+                - heading "Review Dell Pro Plus | Earbud com foco em corporativo e que silencia um avião" [level=3] [ref=f8e832]
+            - article [ref=f8e834]:
+              - link [ref=f8e835] [cursor=pointer]:
+                - /url: /notebook/review-samsung-galaxy-book4-ultra/
+                - figure [ref=f8e838]
+                - heading "Review Galaxy Book4 Ultra | Notebook gamer com aparência de escritório" [level=3] [ref=f8e841]
+        - generic [ref=f8e855]:
+          - generic [ref=f8e856]:
+            - heading "Carros" [level=2] [ref=f8e857]
+            - link "ver tudo" [ref=f8e858] [cursor=pointer]:
+              - /url: /carros/
+          - generic [ref=f8e864]:
+            - article [ref=f8e865]:
+              - link [ref=f8e866] [cursor=pointer]:
+                - /url: /carros/pneu-murcho-faz-o-carro-eletrico-gastar-mais-bateria/
+                - figure [ref=f8e869]
+                - heading "Pneu murcho faz o carro elétrico gastar mais bateria?" [level=3] [ref=f8e872]
+            - article [ref=f8e873]:
+              - link [ref=f8e874] [cursor=pointer]:
+                - /url: /carros/3-truques-com-cinto-de-seguranca-do-carro-que-pouca-gente-conhece/
+                - figure [ref=f8e877]
+                - heading "3 truques com cinto de segurança do carro que pouca gente conhece" [level=3] [ref=f8e880]
+            - article [ref=f8e881]:
+              - link [ref=f8e882] [cursor=pointer]:
+                - /url: /carros/toyota-derrete-precos-do-corolla-cross-para-renovar-linha-do-suv/
+                - figure [ref=f8e885]
+                - heading "Toyota derrete preços do Corolla Cross para renovar linha do SUV" [level=3] [ref=f8e888]
+          - generic [ref=f8e890]:
+            - generic [ref=f8e891]:
+              - generic [ref=f8e892]:
+                - heading "Games" [level=2] [ref=f8e893]
+                - link "ver tudo" [ref=f8e894] [cursor=pointer]:
+                  - /url: /games/
+              - generic [ref=f8e900]:
+                - article [ref=f8e901]:
+                  - link [ref=f8e902] [cursor=pointer]:
+                    - /url: /colunas/do-servidor-a-prancheta-counter-strike-ja-exige-gestao-de-clube-de-futebol/
+                    - figure [ref=f8e905]
+                    - 'heading "Do servidor à prancheta: Counter-Strike já exige gestão de clube de futebol" [level=3] [ref=f8e908]'
+                - article [ref=f8e909]:
+                  - link [ref=f8e910] [cursor=pointer]:
+                    - /url: /games/ps2-vs-gamecube-quem-tinha-os-exclusivos-mais-fortes/
+                    - figure [ref=f8e913]
+                    - 'heading "PS2 vs GameCube: quem tinha os exclusivos mais fortes" [level=3] [ref=f8e916]'
+            - generic [ref=f8e917]:
+              - generic [ref=f8e918]:
+                - heading "Entretenimento" [level=2] [ref=f8e919]
+                - link "ver tudo" [ref=f8e920] [cursor=pointer]:
+                  - /url: /entretenimento/
+              - generic [ref=f8e926]:
+                - article [ref=f8e927]:
+                  - link [ref=f8e928] [cursor=pointer]:
+                    - /url: /entretenimento/onde-assistir-as-series-indicadas-ao-emmy-2026/
+                    - figure [ref=f8e931]
+                    - heading "Onde assistir às séries indicadas ao Emmy 2026?" [level=3] [ref=f8e934]
+                - article [ref=f8e935]:
+                  - link [ref=f8e936] [cursor=pointer]:
+                    - /url: /entretenimento/formas-de-assinar-netflix-mais-barata/
+                    - figure [ref=f8e939]
+                    - heading "Formas de assinar Netflix mais barata" [level=3] [ref=f8e942]
+        - generic [ref=f8e944]:
+          - generic [ref=f8e945]:
+            - heading "Smartphone" [level=2] [ref=f8e946]
+            - link "ver tudo" [ref=f8e947] [cursor=pointer]:
+              - /url: /smartphone/
+          - generic [ref=f8e953]:
+            - article [ref=f8e954]:
+              - link [ref=f8e955] [cursor=pointer]:
+                - /url: /smartphone/novo-celular-premium-da-motorola-pode-superar-samsung-com-bateria-gigante/
+                - figure [ref=f8e958]
+                - heading "Novo celular premium da Motorola pode superar Samsung com bateria gigante" [level=2] [ref=f8e961]
+            - article [ref=f8e962]:
+              - link [ref=f8e963] [cursor=pointer]:
+                - /url: /smartphone/dobravel-da-samsung-esta-com-os-dias-contados-entenda/
+                - figure [ref=f8e966]
+                - heading "Dobrável da Samsung está com os dias contados; entenda" [level=2] [ref=f8e969]
+            - article [ref=f8e970]:
+              - link [ref=f8e971] [cursor=pointer]:
+                - /url: /smartphone/celular-com-tela-circular-da-motorola-por-que-deu-errado/
+                - figure [ref=f8e974]
+                - 'heading "Celular com tela circular da Motorola: por que deu errado?" [level=2] [ref=f8e977]'
+            - article [ref=f8e978]:
+              - link [ref=f8e979] [cursor=pointer]:
+                - /url: /smartphone/samsung-mostra-galaxy-z-fold-8-pela-primeira-vez-em-teaser-do-homem-aranha-veja/
+                - figure [ref=f8e982]
+                - heading "Samsung mostra Galaxy Z Fold 8 pela primeira vez em teaser do Homem-Aranha; veja" [level=2] [ref=f8e985]
+            - article [ref=f8e986]:
+              - link [ref=f8e987] [cursor=pointer]:
+                - /url: /smartphone/preco-despencou-novo-galaxy-s26-com-256gb-sai-por-r-3562-com-cupom/
+                - figure [ref=f8e990]
+                - 'heading "Preço despencou: novo Galaxy S26 com 256GB sai por R$ 3.562 com cupom" [level=2] [ref=f8e993]'
+            - article [ref=f8e994]:
+              - link [ref=f8e995] [cursor=pointer]:
+                - /url: /smartphone/celular-top-da-xiaomi-vai-surpreender-com-bateria-grande-e-camera-de-outro-nivel/
+                - figure [ref=f8e998]
+                - heading "Celular top da Xiaomi vai surpreender com bateria grande e câmera de outro nível" [level=2] [ref=f8e1001]
+        - generic [ref=f8e1006]:
+          - generic [ref=f8e1007]:
+            - heading "Colunas" [level=2] [ref=f8e1008]
+            - link "ver tudo" [ref=f8e1009] [cursor=pointer]:
+              - /url: /colunas/
+          - generic [ref=f8e1015]:
+            - article [ref=f8e1016]:
+              - 'link "Especialistas Convidados Especialistas Convidados Do servidor à prancheta: Counter-Strike já exige gestão de clube de futebol" [ref=f8e1017] [cursor=pointer]':
+                - /url: /colunas/do-servidor-a-prancheta-counter-strike-ja-exige-gestao-de-clube-de-futebol/
+                - generic [ref=f8e1018]:
+                  - figure [ref=f8e1020]
+                  - img "Especialistas Convidados" [ref=f8e1024]
+                - generic [ref=f8e1025]: Especialistas Convidados
+                - 'heading "Do servidor à prancheta: Counter-Strike já exige gestão de clube de futebol" [level=3] [ref=f8e1026]'
+            - article [ref=f8e1027]:
+              - link "Especialistas Convidados Especialistas Convidados Uber Mulher amplia alcance, mas mulheres são menos de 11% dos motoristas" [ref=f8e1028] [cursor=pointer]:
+                - /url: /colunas/uber-mulher-amplia-alcance-mas-mulheres-sao-menos-de-11-dos-motoristas/
+                - generic [ref=f8e1029]:
+                  - figure [ref=f8e1031]
+                  - img "Especialistas Convidados" [ref=f8e1035]
+                - generic [ref=f8e1036]: Especialistas Convidados
+                - heading "Uber Mulher amplia alcance, mas mulheres são menos de 11% dos motoristas" [level=3] [ref=f8e1037]
+            - article [ref=f8e1038]:
+              - link "Luiz Othero Luiz Othero A democratização da IA e a próxima onda de transformação das PMEs" [ref=f8e1039] [cursor=pointer]:
+                - /url: /colunas/a-democratizacao-da-ia-e-a-proxima-onda-de-transformacao-das-pmes/
+                - generic [ref=f8e1040]:
+                  - figure [ref=f8e1042]
+                  - img "Luiz Othero" [ref=f8e1046]
+                - generic [ref=f8e1047]: Luiz Othero
+                - heading "A democratização da IA e a próxima onda de transformação das PMEs" [level=3] [ref=f8e1048]
+            - article [ref=f8e1049]:
+              - link "Especialistas Convidados Especialistas Convidados Quando o go-to-market vira produto" [ref=f8e1050] [cursor=pointer]:
+                - /url: /colunas/quando-o-go-to-market-vira-produto/
+                - generic [ref=f8e1051]:
+                  - figure [ref=f8e1053]
+                  - img "Especialistas Convidados" [ref=f8e1057]
+                - generic [ref=f8e1058]: Especialistas Convidados
+                - heading "Quando o go-to-market vira produto" [level=3] [ref=f8e1059]
+        - generic [ref=f8e1065]:
+          - generic [ref=f8e1066]:
+            - link [ref=f8e1067] [cursor=pointer]:
+              - /url: /ctup/
+            - generic [ref=f8e1072]:
+              - text: "Conteúdo apoiado por:"
+              - link "Ir para o site da TCL" [ref=f8e1074] [cursor=pointer]:
+                - /url: https://canalte.ch/tcl
+                - figure [ref=f8e1075]
+          - generic [ref=f8e1078]:
+            - article [ref=f8e1079]:
+              - link [ref=f8e1080] [cursor=pointer]:
+                - /url: https://canaltech.com.br/colunas/do-servidor-a-prancheta-counter-strike-ja-exige-gestao-de-clube-de-futebol/
+                - figure [ref=f8e1083]
+                - 'heading "Do servidor à prancheta: Counter-Strike já exige gestão de clube de futebol" [level=3] [ref=f8e1086]'
+            - article [ref=f8e1087]:
+              - link [ref=f8e1088] [cursor=pointer]:
+                - /url: https://canaltech.com.br/games/ps2-vs-gamecube-quem-tinha-os-exclusivos-mais-fortes/
+                - figure [ref=f8e1091]
+                - 'heading "PS2 vs GameCube: quem tinha os exclusivos mais fortes" [level=3] [ref=f8e1094]'
+            - article [ref=f8e1095]:
+              - link [ref=f8e1096] [cursor=pointer]:
+                - /url: https://canaltech.com.br/notebook/5-melhores-notebooks-ate-r-4000-que-valem-a-pena-comprar-em-2026/
+                - figure [ref=f8e1099]
+                - heading "5 melhores notebooks até R$ 4.000 que valem a pena comprar em 2026" [level=3] [ref=f8e1102]
+            - article [ref=f8e1103]:
+              - link [ref=f8e1104] [cursor=pointer]:
+                - /url: https://canaltech.com.br/games/a-uniao-faz-a-forca-as-7-melhores-equipes-dos-games/
+                - figure [ref=f8e1107]
+                - 'heading "A união faz a força: as 7 melhores equipes dos games" [level=3] [ref=f8e1110]'
+            - article [ref=f8e1111]:
+              - link [ref=f8e1112] [cursor=pointer]:
+                - /url: https://canaltech.com.br/games/hall-effect-vs-tmr-entenda-as-diferencas-nos-controles-antidrift/
+                - figure [ref=f8e1115]
+                - 'heading "Hall Effect vs TMR: entenda as diferenças nos controles antidrift" [level=3] [ref=f8e1118]'
+            - article [ref=f8e1119]:
+              - link [ref=f8e1120] [cursor=pointer]:
+                - /url: https://canaltech.com.br/hardware/jensen-huang-estara-em-evento-fechado-da-sega-para-revelar-tecnologia-para-games/
+                - figure [ref=f8e1123]
+                - 'heading "Sonic de jaqueta de couro: NVIDIA promete presença no aniversário do ouriço azul" [level=3] [ref=f8e1126]'
+          - link "ver mais conteúdo" [ref=f8e1128] [cursor=pointer]:
+            - /url: /ctup/
+        - generic [ref=f8e1136]:
+          - link [ref=f8e1138] [cursor=pointer]:
+            - /url: /eletro/
+          - generic [ref=f8e1142]:
+            - article [ref=f8e1143]:
+              - link [ref=f8e1144] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/qual-e-a-melhor-epoca-do-ano-para-limpar-ar-condicionado-especialista-da-dicas/
+                - figure [ref=f8e1147]
+                - heading "Qual é a melhor época do ano para limpar ar-condicionado? Especialista dá dicas" [level=3] [ref=f8e1150]
+            - article [ref=f8e1151]:
+              - link [ref=f8e1152] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/dreame-continua-ofertas-do-prime-day-no-brasil-com-descontos-de-ate-40-em-robos/
+                - figure [ref=f8e1155]
+                - heading "Dreame continua ofertas do Prime Day no Brasil com descontos de até 40% em robôs" [level=3] [ref=f8e1158]
+            - article [ref=f8e1159]:
+              - link [ref=f8e1160] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/preco-historico-robo-aspirador-kabum-smart-900-com-base-de-autoesvaziamento-de/
+                - figure [ref=f8e1163]
+                - heading "Robô KaBuM! Smart 900 com base autolimpante cai para R$ 1.056 com cupom" [level=3] [ref=f8e1166]
+            - article [ref=f8e1167]:
+              - link [ref=f8e1168] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/ar-condicionado-so-frio-esquenta-o-quarto-no-inverno-entenda-como-funciona/
+                - figure [ref=f8e1171]
+                - heading "Ar-condicionado \"só frio\" esquenta o quarto no inverno? Entenda como funciona" [level=3] [ref=f8e1174]
+            - article [ref=f8e1175]:
+              - link [ref=f8e1176] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/robo-aspirador-da-xiaomi-aparece-em-oferta-na-amazon-parcela-em-ate-12x/
+                - figure [ref=f8e1179]
+                - heading "Robô aspirador da Xiaomi aparece em oferta na Amazon; parcela em até 12x" [level=3] [ref=f8e1182]
+            - article [ref=f8e1183]:
+              - link [ref=f8e1184] [cursor=pointer]:
+                - /url: https://canaltech.com.br/eletro/exclusivo-maquina-da-brastemp-lava-sem-agua-e-sem-sabao-esteriliza-ate-celular/
+                - figure [ref=f8e1187]
+                - 'heading "Exclusivo: máquina da Brastemp lava sem água e sem sabão; esteriliza até celular" [level=3] [ref=f8e1190]'
+          - link "ver mais conteúdo" [ref=f8e1192] [cursor=pointer]:
+            - /url: /eletro/
+        - generic [ref=f8e1200]:
+          - link [ref=f8e1202] [cursor=pointer]:
+            - /url: /ctauto/
+          - generic [ref=f8e1207]:
+            - article [ref=f8e1208]:
+              - link [ref=f8e1209] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/pneu-murcho-faz-o-carro-eletrico-gastar-mais-bateria/
+                - figure [ref=f8e1212]
+                - heading "Pneu murcho faz o carro elétrico gastar mais bateria?" [level=3] [ref=f8e1215]
+            - article [ref=f8e1216]:
+              - link [ref=f8e1217] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/3-truques-com-cinto-de-seguranca-do-carro-que-pouca-gente-conhece/
+                - figure [ref=f8e1220]
+                - heading "3 truques com cinto de segurança do carro que pouca gente conhece" [level=3] [ref=f8e1223]
+            - article [ref=f8e1224]:
+              - link [ref=f8e1225] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/toyota-derrete-precos-do-corolla-cross-para-renovar-linha-do-suv/
+                - figure [ref=f8e1228]
+                - heading "Toyota derrete preços do Corolla Cross para renovar linha do SUV" [level=3] [ref=f8e1231]
+            - article [ref=f8e1232]:
+              - link [ref=f8e1233] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/byd-lanca-carro-no-brasil-que-ja-esta-fora-de-linha-na-china/
+                - figure [ref=f8e1236]
+                - heading "BYD lança carro no Brasil que já está fora de linha na China" [level=3] [ref=f8e1239]
+            - article [ref=f8e1240]:
+              - link [ref=f8e1241] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/carros-que-conversam-com-motoristas-ja-sao-realidade-saiba-mais/
+                - figure [ref=f8e1244]
+                - heading "Carros que \"conversam\" com motoristas já são realidade; saiba mais" [level=3] [ref=f8e1247]
+            - article [ref=f8e1248]:
+              - link [ref=f8e1249] [cursor=pointer]:
+                - /url: https://canaltech.com.br/carros/comissao-aprova-pec-que-altera-calculo-do-ipva-entenda-impacto-para-os-carros/
+                - figure [ref=f8e1252]
+                - heading "Comissão aprova PEC que altera cálculo do IPVA; entenda impacto para os carros" [level=3] [ref=f8e1255]
+          - link "ver mais conteúdo" [ref=f8e1257] [cursor=pointer]:
+            - /url: /ctauto/
+      - iframe [ref=f8e1271]:
+        - generic [ref=f19e5]:
+          - link [ref=f19e7] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvnWxXAtTCyIckVz1CUoORC1yPrGp29JrO1Wr8rWc6ioHivfKTOfzMNY5R96kF1ZNPNr2XvpHHoSspc5YobDeaubebhdDhxPXHKLUBMkd0hPGlHlO2P3eHraCoswaj8EDCEx0r4-5GvgLPs36PUHbdsrhAZGTgTRMJzCCEeFAczBKh5KJFAECXgULka-k3qFY8f_Wd1TdrGP-SKaweuRJWZNe1KwheeSmenR_G7t_f5D492dg1QS9qbMpZn2aa8P2ORFNxHgIaCjRtMd5kKSx8xUcR9lXtMvYFjTB91CJeJWB3qgathqGsKjgVRSySuY-ZFrTWv6vaNDkl0VSOS3IsyNrNnKvhuWPPGVQ8n2xM0bvFA4Tiiv_-IrpaxEubAroq2S5Hv_7JCUagGRyheX-nGAqFhje0a&sai=AMfl-YRvpVrlfwAAKfndZ0nSwM86VbqxS3g_3iiNtv3A-gqAtroyz8ZOVY6ht8NNfNAfBip9GZBpPDyqv3HleNQdsNpDmhpZOTKWY5nRUPSxY92Yhr7GXBpAHzccoA3XaXjkPZP_3YUANxr4GC9Xw0tJ1tYn4X82xBcNhZgeIZ6C75hoTd59k2IU4aqUwH_zubCx_UM51GN2g2ajfUtHQCBXxUeLBnvUV0ufqqze1rXVaybpQAg08Z8BNsrnhnfwoCYc_O2nOa6oZpBNNVI4-RZWYJVqad3h5sPQiYSCkQ5-dyn-azLARtX8lOC6hSoSVO9UKET996lwdx-eeSIuEKpNPfb6slRIsk6SHLJAljdfMVM80DgQK_hb12QcgDmFLQg-ufJAb7y9JjXX7vnr4OPgGrw&sig=Cg0ArKJSzOV2iuyeV6KyEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Signature eleva o padrão da Motorola" [ref=f19e10] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvnWxXAtTCyIckVz1CUoORC1yPrGp29JrO1Wr8rWc6ioHivfKTOfzMNY5R96kF1ZNPNr2XvpHHoSspc5YobDeaubebhdDhxPXHKLUBMkd0hPGlHlO2P3eHraCoswaj8EDCEx0r4-5GvgLPs36PUHbdsrhAZGTgTRMJzCCEeFAczBKh5KJFAECXgULka-k3qFY8f_Wd1TdrGP-SKaweuRJWZNe1KwheeSmenR_G7t_f5D492dg1QS9qbMpZn2aa8P2ORFNxHgIaCjRtMd5kKSx8xUcR9lXtMvYFjTB91CJeJWB3qgathqGsKjgVRSySuY-ZFrTWv6vaNDkl0VSOS3IsyNrNnKvhuWPPGVQ8n2xM0bvFA4Tiiv_-IrpaxEubAroq2S5Hv_7JCUagGRyheX-nGAqFhje0a&sai=AMfl-YRvpVrlfwAAKfndZ0nSwM86VbqxS3g_3iiNtv3A-gqAtroyz8ZOVY6ht8NNfNAfBip9GZBpPDyqv3HleNQdsNpDmhpZOTKWY5nRUPSxY92Yhr7GXBpAHzccoA3XaXjkPZP_3YUANxr4GC9Xw0tJ1tYn4X82xBcNhZgeIZ6C75hoTd59k2IU4aqUwH_zubCx_UM51GN2g2ajfUtHQCBXxUeLBnvUV0ufqqze1rXVaybpQAg08Z8BNsrnhnfwoCYc_O2nOa6oZpBNNVI4-RZWYJVqad3h5sPQiYSCkQ5-dyn-azLARtX8lOC6hSoSVO9UKET996lwdx-eeSIuEKpNPfb6slRIsk6SHLJAljdfMVM80DgQK_hb12QcgDmFLQg-ufJAb7y9JjXX7vnr4OPgGrw&sig=Cg0ArKJSzOV2iuyeV6KyEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Motorola" [ref=f19e12] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvnWxXAtTCyIckVz1CUoORC1yPrGp29JrO1Wr8rWc6ioHivfKTOfzMNY5R96kF1ZNPNr2XvpHHoSspc5YobDeaubebhdDhxPXHKLUBMkd0hPGlHlO2P3eHraCoswaj8EDCEx0r4-5GvgLPs36PUHbdsrhAZGTgTRMJzCCEeFAczBKh5KJFAECXgULka-k3qFY8f_Wd1TdrGP-SKaweuRJWZNe1KwheeSmenR_G7t_f5D492dg1QS9qbMpZn2aa8P2ORFNxHgIaCjRtMd5kKSx8xUcR9lXtMvYFjTB91CJeJWB3qgathqGsKjgVRSySuY-ZFrTWv6vaNDkl0VSOS3IsyNrNnKvhuWPPGVQ8n2xM0bvFA4Tiiv_-IrpaxEubAroq2S5Hv_7JCUagGRyheX-nGAqFhje0a&sai=AMfl-YRvpVrlfwAAKfndZ0nSwM86VbqxS3g_3iiNtv3A-gqAtroyz8ZOVY6ht8NNfNAfBip9GZBpPDyqv3HleNQdsNpDmhpZOTKWY5nRUPSxY92Yhr7GXBpAHzccoA3XaXjkPZP_3YUANxr4GC9Xw0tJ1tYn4X82xBcNhZgeIZ6C75hoTd59k2IU4aqUwH_zubCx_UM51GN2g2ajfUtHQCBXxUeLBnvUV0ufqqze1rXVaybpQAg08Z8BNsrnhnfwoCYc_O2nOa6oZpBNNVI4-RZWYJVqad3h5sPQiYSCkQ5-dyn-azLARtX8lOC6hSoSVO9UKET996lwdx-eeSIuEKpNPfb6slRIsk6SHLJAljdfMVM80DgQK_hb12QcgDmFLQg-ufJAb7y9JjXX7vnr4OPgGrw&sig=Cg0ArKJSzOV2iuyeV6KyEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+          - link "Saiba mais" [ref=f19e14] [cursor=pointer]:
+            - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvnWxXAtTCyIckVz1CUoORC1yPrGp29JrO1Wr8rWc6ioHivfKTOfzMNY5R96kF1ZNPNr2XvpHHoSspc5YobDeaubebhdDhxPXHKLUBMkd0hPGlHlO2P3eHraCoswaj8EDCEx0r4-5GvgLPs36PUHbdsrhAZGTgTRMJzCCEeFAczBKh5KJFAECXgULka-k3qFY8f_Wd1TdrGP-SKaweuRJWZNe1KwheeSmenR_G7t_f5D492dg1QS9qbMpZn2aa8P2ORFNxHgIaCjRtMd5kKSx8xUcR9lXtMvYFjTB91CJeJWB3qgathqGsKjgVRSySuY-ZFrTWv6vaNDkl0VSOS3IsyNrNnKvhuWPPGVQ8n2xM0bvFA4Tiiv_-IrpaxEubAroq2S5Hv_7JCUagGRyheX-nGAqFhje0a&sai=AMfl-YRvpVrlfwAAKfndZ0nSwM86VbqxS3g_3iiNtv3A-gqAtroyz8ZOVY6ht8NNfNAfBip9GZBpPDyqv3HleNQdsNpDmhpZOTKWY5nRUPSxY92Yhr7GXBpAHzccoA3XaXjkPZP_3YUANxr4GC9Xw0tJ1tYn4X82xBcNhZgeIZ6C75hoTd59k2IU4aqUwH_zubCx_UM51GN2g2ajfUtHQCBXxUeLBnvUV0ufqqze1rXVaybpQAg08Z8BNsrnhnfwoCYc_O2nOa6oZpBNNVI4-RZWYJVqad3h5sPQiYSCkQ5-dyn-azLARtX8lOC6hSoSVO9UKET996lwdx-eeSIuEKpNPfb6slRIsk6SHLJAljdfMVM80DgQK_hb12QcgDmFLQg-ufJAb7y9JjXX7vnr4OPgGrw&sig=Cg0ArKJSzOV2iuyeV6KyEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://canaltech.com.br/smartphone/melhor-celular-para-fotos-novo-motorola-signature-impressiona-nos-testes/
+  - alert [ref=f8e1272]

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px; height: 1350px;
+    background: #F8FAFC;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  .header-card {
+    margin: 36px 50px 0 50px;
+    background: white;
+    border-radius: 24px;
+    padding: 28px 36px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    display: flex; align-items: center; gap: 14px;
+  }
+  .avatar {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg, #7C3AED, #A78BFA);
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; color: white;
+  }
+  .brand-name { font-size: 20px; font-weight: 700; color: #1E293B; }
+  .brand-handle { font-size: 14px; color: #64748B; }
+  .content-card {
+    margin: 20px 50px; padding: 48px 50px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    flex: 1; display: flex; flex-direction: column;
+    justify-content: center;
+  }
+  .meta-row {
+    display: flex; gap: 10px; margin-bottom: 32px;
+  }
+  .pill-cat {
+    background: #EDE9FE; color: #7C3AED;
+    padding: 8px 18px; border-radius: 24px;
+    font-size: 14px; font-weight: 600;
+  }
+  .pill-level {
+    background: #FEF3C7; color: #D97706;
+    padding: 8px 18px; border-radius: 24px;
+    font-size: 14px; font-weight: 600;
+  }
+  .big-question {
+    font-size: 40px; font-weight: 700; color: #0F172A;
+    line-height: 1.35; margin-bottom: 42px;
+  }
+  .alt-grid {
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .alt-card {
+    display: flex; align-items: center; gap: 18px;
+    padding: 22px 28px;
+    background: #F8FAFC;
+    border-radius: 18px;
+    font-size: 26px; color: #334155;
+    border: 2px solid transparent;
+  }
+  .circle-letter {
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 22px;
+    background: white; color: #7C3AED;
+    border: 2px solid #E2E8F0;
+  }
+  .bottom-row {
+    padding: 24px 50px 40px 50px;
+    display: flex; justify-content: space-between;
+    align-items: center;
+  }
+  .swipe-hint { font-size: 15px; color: #94A3B8; }
+  .slide-dot {
+    background: #E2E8F0; color: #475569;
+    padding: 8px 18px; border-radius: 20px;
+    font-size: 15px; font-weight: 600;
+  }
+</style>
+</head>
+<body>
+  <div class="header-card">
+    <div class="avatar">📈</div>
+    <div>
+      <div class="brand-name">@quiz_financas</div>
+      <div class="brand-sub">Finanças & Programação</div>
+    </div>
+  </div>
+  <div class="content-card">
+    <div class="meta-row">
+      <span class="pill-cat">{{CATEGORIA}}</span>
+      <span class="pill-level">{{NIVEL}}</span>
+    </div>
+    <div class="big-question">{{PERGUNTA}}</div>
+    <div class="alt-grid">
+      <div class="alt-card"><div class="circle-letter">A</div><div>{{ALT_A}}</div></div>
+      <div class="alt-card"><div class="circle-letter">B</div><div>{{ALT_B}}</div></div>
+      <div class="alt-card"><div class="circle-letter">C</div><div>{{ALT_C}}</div></div>
+      <div class="alt-card"><div class="circle-letter">D</div><div>{{ALT_D}}</div></div>
+    </div>
+  </div>
+  <div class="bottom-row">
+    <div class="swipe-hint">👈 Arraste para ver a resposta →</div>
+    <div class="slide-dot">1 / 5</div>
+  </div>
+</body>
+</html>

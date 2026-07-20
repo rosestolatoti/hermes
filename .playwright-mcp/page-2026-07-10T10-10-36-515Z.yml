@@ -1,0 +1,158 @@
+- generic [active] [ref=f43e1]:
+  - generic [ref=f43e2]:
+    - generic [ref=f43e4]:
+      - generic [ref=f43e5]:
+        - generic [ref=f43e6]:
+          - link "DuckDuckGo home" [ref=f43e7] [cursor=pointer]:
+            - /url: /
+            - button "‹ Todos os resultados" [ref=f43e8]
+            - generic [ref=f43e9]: DuckDuckGo
+          - generic [ref=f43e18]:
+            - combobox "Pesquisar em privado" [ref=f43e20]: monetization AI agents personal SAAS API paid 2025 strategies how to make money
+            - button "search" [ref=f43e22] [cursor=pointer]
+        - generic [ref=f43e25]:
+          - button "Abra o menu" [ref=f43e26] [cursor=pointer]
+          - link "Duck.ai" [ref=f43e32] [cursor=pointer]:
+            - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&ia=chat
+      - navigation [ref=f43e40]:
+        - list [ref=f43e41]:
+          - listitem [ref=f43e42]:
+            - link "Todos" [ref=f43e43] [cursor=pointer]:
+              - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&ia=web
+          - listitem [ref=f43e46]:
+            - link "Imagens" [ref=f43e47] [cursor=pointer]:
+              - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&ia=images&iax=images
+          - listitem [ref=f43e48]:
+            - link "Vídeos" [ref=f43e49] [cursor=pointer]:
+              - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&ia=videos&iax=videos
+          - listitem [ref=f43e50]:
+            - link "Notícias" [ref=f43e51] [cursor=pointer]:
+              - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&ia=news&iar=news
+          - listitem [ref=f43e52]:
+            - link "Mapas" [ref=f43e53] [cursor=pointer]:
+              - /url: /?q=monetization+AI+agents+personal+SAAS+API+paid+2025+strategies+how+to+make+money&iaxm=maps
+        - list [ref=f43e54]:
+          - listitem
+          - listitem [ref=f43e55]:
+            - button "Definições de pesquisa ✀" [ref=f43e57] [cursor=pointer]:
+              - generic [ref=f43e60]: Definições de pesquisa
+              - generic [ref=f43e61]: ✀
+    - navigation [ref=f43e70]:
+      - generic [ref=f43e73] [cursor=pointer]:
+        - generic [ref=f43e74]: Protegido
+        - img [ref=f43e82]: ▼
+      - generic [ref=f43e86] [cursor=pointer]:
+        - generic [ref=f43e89]:
+          - switch "✓" [ref=f43e90]
+          - generic [ref=f43e92]: Brasil
+        - img [ref=f43e93]: ▼
+      - generic [ref=f43e97] [cursor=pointer]:
+        - generic [ref=f43e98]: Pesquisa segura
+        - img [ref=f43e99]: ▼
+      - generic [ref=f43e103] [cursor=pointer]:
+        - generic [ref=f43e104]: Data
+        - img [ref=f43e105]: ▼
+    - list [ref=f43e108]:
+      - button "Fechar menu" [ref=f43e109] [cursor=pointer]
+      - list [ref=f43e113]:
+        - listitem [ref=f43e114]: Busca
+        - listitem [ref=f43e115]:
+          - link "Página inicial" [ref=f43e116] [cursor=pointer]:
+            - /url: https://start.duckduckgo.com/
+        - listitem [ref=f43e117]:
+          - link "Temas" [ref=f43e118] [cursor=pointer]:
+            - /url: /settings#appearance
+        - listitem [ref=f43e119]:
+          - link "Configurações" [ref=f43e120] [cursor=pointer]:
+            - /url: /settings
+      - list [ref=f43e121]:
+        - listitem [ref=f43e122]: Compartilhar comentários
+        - listitem [ref=f43e123]:
+          - generic [ref=f43e126]:
+            - button "Positive feedback" [ref=f43e127] [cursor=pointer]
+            - button "Negative feedback" [ref=f43e131] [cursor=pointer]
+      - list [ref=f43e135]:
+        - listitem [ref=f43e136]: Transferências
+        - listitem [ref=f43e137]:
+          - link "Navegador para iOS" [ref=f43e138] [cursor=pointer]:
+            - /url: https://apps.apple.com/app/duckduckgo-private-browser/id663592361?platform=iphone&pt=866401&mt=8&ct=serp-atb-serp
+        - listitem [ref=f43e139]:
+          - link "Navegador para Android" [ref=f43e140] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=com.duckduckgo.mobile.android&referrer=utm_campaign%3Dserp-atb-serp%26origin%3Dfunnel_playstore_searchresults
+        - listitem [ref=f43e141]:
+          - link "Navegador para Mac" [ref=f43e142] [cursor=pointer]:
+            - /url: /mac?origin=funnel_browser_searchresults
+        - listitem [ref=f43e143]:
+          - link "Navegador para Windows" [ref=f43e144] [cursor=pointer]:
+            - /url: /windows?origin=funnel_browser_searchresults
+        - listitem [ref=f43e145]: Extensões para navegadores
+      - list [ref=f43e146]:
+        - listitem [ref=f43e147]: Mais da DuckDuckGo
+        - listitem
+        - listitem [ref=f43e148]:
+          - link "Duck.ai" [ref=f43e149] [cursor=pointer]:
+            - /url: https://duck.ai
+        - listitem [ref=f43e150]:
+          - link "Proteção de e-mail" [ref=f43e151] [cursor=pointer]:
+            - /url: /email
+        - listitem [ref=f43e152]:
+          - link "Newsletter" [ref=f43e153] [cursor=pointer]:
+            - /url: /newsletter
+        - listitem [ref=f43e154]:
+          - link "Blogue" [ref=f43e155] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=f43e156]:
+          - link "Podcast" [ref=f43e157] [cursor=pointer]:
+            - /url: https://insideduckduckgo.substack.com/?showWelcome=true
+        - listitem [ref=f43e158]:
+          - link "Colaborações" [ref=f43e159] [cursor=pointer]:
+            - /url: /collaborations
+      - list [ref=f43e160]:
+        - listitem [ref=f43e161]: Saiba mais
+        - listitem [ref=f43e162]:
+          - link "Novidades" [ref=f43e163] [cursor=pointer]:
+            - /url: /updates
+        - listitem [ref=f43e164]:
+          - link "Comparar privacidade" [ref=f43e165] [cursor=pointer]:
+            - /url: /compare-privacy
+        - listitem [ref=f43e166]:
+          - link "Acerca do nosso navegador" [ref=f43e167] [cursor=pointer]:
+            - /url: /app
+        - listitem [ref=f43e168]:
+          - link "Sobre o DuckDuckGo" [ref=f43e169] [cursor=pointer]:
+            - /url: /about
+      - list [ref=f43e170]:
+        - listitem [ref=f43e171]: Outros recursos
+        - listitem [ref=f43e172]:
+          - link "Ajuda" [ref=f43e173] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages
+        - listitem [ref=f43e174]:
+          - link "Comunidade" [ref=f43e175] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/duckduckgo/
+        - listitem [ref=f43e176]:
+          - link "Carreiras" [ref=f43e177] [cursor=pointer]:
+            - /url: /careers
+        - listitem [ref=f43e178]:
+          - link "Política de privacidade" [ref=f43e179] [cursor=pointer]:
+            - /url: /privacy
+        - listitem [ref=f43e180]:
+          - link "Termos de Serviço" [ref=f43e181] [cursor=pointer]:
+            - /url: /terms
+        - listitem [ref=f43e182]:
+          - link "Pacote de imprensa" [ref=f43e183] [cursor=pointer]:
+            - /url: /press
+        - listitem [ref=f43e184]:
+          - link "Anunciar na Pesquisa" [ref=f43e185] [cursor=pointer]:
+            - /url: /duckduckgo-help-pages/company/advertise-on-duckduckgo-search
+  - generic [ref=f43e191]:
+    - generic [ref=f43e202]:
+      - heading "Apresentamos as colaborações DuckDuckGo" [level=3] [ref=f43e203]
+      - paragraph [ref=f43e204]: Produtos cuidadosamente elaborados para quem se preocupa mesmo com privacidade.
+    - link "Ver mais" [ref=f43e205] [cursor=pointer]:
+      - /url: https://duckduckgo.com/collaborations
+  - generic [ref=f43e208]:
+    - generic [ref=f43e209]: Infelizmente, os bots também usam o DuckDuckGo.
+    - generic [ref=f43e210]: Completa o seguinte desafio para confirmar que esta pesquisa foi feita por um ser humano.
+    - generic [ref=f43e211]: "Seleciona todos os quadrados que contêm um pato:"
+    - button "Enviar" [ref=f43e233] [cursor=pointer]
+  - button "Compartilhar comentários" [ref=f43e237] [cursor=pointer]

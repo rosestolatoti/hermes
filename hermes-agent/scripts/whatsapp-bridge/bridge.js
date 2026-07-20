@@ -186,6 +186,33 @@ let lidToPhone = buildLidMap();
 
 const logger = pino({ level: 'warn' });
 
+function debugEvent(hypothesisId, location, msg, data = {}) {
+  try {
+    let debugUrl = 'http://127.0.0.1:7777/event';
+    let sessionId = 'whatsapp-no-response';
+    try {
+      const envText = readFileSync('/home/fabiorjvr/Fabricio/.dbg/whatsapp-no-response.env', 'utf8');
+      for (const line of envText.split('\n')) {
+        if (line.startsWith('DEBUG_SERVER_URL=')) debugUrl = line.slice('DEBUG_SERVER_URL='.length).trim() || debugUrl;
+        if (line.startsWith('DEBUG_SESSION_ID=')) sessionId = line.slice('DEBUG_SESSION_ID='.length).trim() || sessionId;
+      }
+    } catch {}
+    fetch(debugUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        sessionId,
+        runId: 'pre-fix',
+        hypothesisId,
+        location,
+        msg,
+        data,
+        ts: Date.now(),
+      }),
+    }).catch(() => {});
+  } catch {}
+}
+
 // Message queue for polling
 const messageQueue = [];
 const MAX_QUEUE_SIZE = 100;
@@ -283,6 +310,16 @@ async function startSocket() {
       const senderId = msg.key.participant || chatId;
       const isGroup = chatId.endsWith('@g.us');
       const senderNumber = senderId.replace(/@.*/, '');
+      // #region debug-point A:upsert-observed
+      debugEvent('A', 'scripts/whatsapp-bridge/bridge.js:messages.upsert', '[DEBUG] bridge observed upsert', {
+        type,
+        fromMe: !!msg.key.fromMe,
+        chatId,
+        senderId,
+        messageId: msg.key.id,
+        isGroup,
+      });
+      // #endregion
 
       // Handle fromMe messages based on mode
       if (msg.key.fromMe) {
@@ -322,6 +359,13 @@ async function startSocket() {
           continue;
         }
         if (!matchesAllowedUser(senderId, ALLOWED_USERS, SESSION_DIR)) {
+          // #region debug-point A:allowlist-mismatch
+          debugEvent('A', 'scripts/whatsapp-bridge/bridge.js:messages.upsert', '[DEBUG] bridge rejected message by allowlist', {
+            chatId,
+            senderId,
+            messageId: msg.key.id,
+          });
+          // #endregion
           try {
             console.log(JSON.stringify({
               event: 'ignored',
@@ -464,6 +508,17 @@ async function startSocket() {
       if (messageQueue.length > MAX_QUEUE_SIZE) {
         messageQueue.shift();
       }
+      // #region debug-point A:queued-message
+      debugEvent('A', 'scripts/whatsapp-bridge/bridge.js:messages.upsert', '[DEBUG] bridge queued inbound message', {
+        chatId,
+        senderId,
+        messageId: msg.key.id,
+        queueLength: messageQueue.length,
+        hasMedia,
+        mediaType,
+        bodyLength: body.length,
+      });
+      // #endregion
     }
   });
 }
@@ -506,6 +561,13 @@ app.use((req, res, next) => {
 // Poll for new messages (long-poll style)
 app.get('/messages', (req, res) => {
   const msgs = messageQueue.splice(0, messageQueue.length);
+  // #region debug-point A:queue-drain
+  debugEvent('A', 'scripts/whatsapp-bridge/bridge.js:/messages', '[DEBUG] bridge drained queue for gateway poll', {
+    count: msgs.length,
+    queueLengthAfterDrain: messageQueue.length,
+    messageIds: msgs.slice(0, 5).map((msg) => msg.messageId),
+  });
+  // #endregion
   res.json(msgs);
 });
 
@@ -537,7 +599,20 @@ app.post('/send', async (req, res) => {
       messageId: messageIds[messageIds.length - 1],
       messageIds,
     });
+    // #region debug-point D:bridge-send-ok
+    debugEvent('D', 'scripts/whatsapp-bridge/bridge.js:/send', '[DEBUG] bridge send completed', {
+      chatId,
+      chunkCount: chunks.length,
+      messageId: messageIds[messageIds.length - 1] || null,
+    });
+    // #endregion
   } catch (err) {
+    // #region debug-point D:bridge-send-error
+    debugEvent('D', 'scripts/whatsapp-bridge/bridge.js:/send', '[DEBUG] bridge send failed', {
+      chatId,
+      error: err.message,
+    });
+    // #endregion
     res.status(500).json({ error: err.message });
   }
 });

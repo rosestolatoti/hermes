@@ -1,0 +1,50 @@
+{
+  "jobs": [
+    {
+      "id": "40e1b3d76915",
+      "name": "Quiz Di\u00e1rio 8h",
+      "prompt": "Bom dia, F\u00e1bio! \u2600\ufe0f Quiz di\u00e1rio do @quiz_financas.\n\nANTES DE TUDO, SIGA ESTAS REGRAS:\n\n1. Abra /home/fabiorjvr/Fabricio/log_publicacao.json \u2014 veja o dia da semana, o \u00faltimo bloco usado, os \u00faltimos 3 gabaritos (posi\u00e7\u00e3o A/B/C/D).\n2. Respeite o rod\u00edzio: segunda=Tribut\u00e1rio, quarta=Demonstrativos, sexta=Decis\u00e3o Pr\u00e1tica. Se for ter\u00e7a ou quinta, escolha tema complementar variado.\n3. Nenhum topico_id repetido nos \u00faltimos 7 dias.\n4. Carregue o JSON fonte correspondente ao tema do dia (simples_nacional_v3.json para tribut\u00e1rio, etc).\n5. Gere o quiz com 3 camadas: conceito \u2192 c\u00e1lculo real \u2192 decis\u00e3o pr\u00e1tica.\n6. Calcule tudo via execute_code Python, nunca de cabe\u00e7a.\n7. Passe no checklist de qualidade (gancho forte, resposta n\u00e3o \u00f3bvia, dado visual, decis\u00e3o pr\u00e1tica).\n8. Gere 5 slides HTML 1080\u00d71350 com Playwright (venv em /home/fabiorjvr/Fabricio/venv/).\n9. Converta HTML \u2192 PNG (5 arquivos).\n10. Envie as 5 imagens + explica\u00e7\u00e3o curta do que \u00e9 o quiz (tema, bloco, dificuldade).\n11. Atualize /home/fabiorjvr/Fabricio/log_publicacao.json com: data, tema, topico_id, dificuldade, gabarito_posicao.\n12. Gere relatoriopasso_quiz.md na pasta /home/fabiorjvr/Fabricio/ com as valida\u00e7\u00f5es feitas.\n\nF\u00e1bio quer o quiz pronto \u00e0s 8h da manh\u00e3. Se algo falhar, avise claramente o que aconteceu e qual etapa precisa de interven\u00e7\u00e3o.\n\nEstilo de comunica\u00e7\u00e3o: tom F\u00e1bio/Fabricio \u2014 caloroso, profissional, brasileiro, par\u00e1grafos curtos, emojis moderados (\ud83d\udd39 \ud83d\udcca \ud83c\udfaf \u26a1 \ud83d\udc40 \ud83d\udd25), cumprimento \"Fala, F\u00e1bio!\". Use MEDIA:/path para enviar as imagens.",
+      "skills": [
+        "analista-financeiro-brasil",
+        "influenciador-digital-brasil"
+      ],
+      "skill": "analista-financeiro-brasil",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * *",
+        "display": "0 8 * * *"
+      },
+      "schedule_display": "0 8 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-07-20T10:25:07.898385-03:00",
+      "next_run_at": "2026-07-21T08:00:00-03:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "whatsapp",
+        "chat_id": "216792836399263@lid",
+        "chat_name": "F\u00e1bio Ferreira",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-07-20T10:25:07.900161-03:00"
+}

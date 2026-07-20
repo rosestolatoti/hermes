@@ -1,0 +1,606 @@
+- generic [ref=f37e2]:
+  - banner [ref=f37e4]:
+    - generic [ref=f37e6]:
+      - generic [ref=f37e7]:
+        - button "Guia" [active] [ref=f37e9] [cursor=pointer]
+        - generic [ref=f37e13]:
+          - link "Página inicial do YouTube" [ref=f37e14] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f37e20]: BR
+        - button "Pular navegação" [ref=f37e24] [cursor=pointer]
+      - generic [ref=f37e29]:
+        - search [ref=f37e30]:
+          - generic [ref=f37e32]:
+            - generic [ref=f37e33]:
+              - combobox "Pesquisar" [expanded] [ref=f37e35]: criador conteudo IA brasil 2026 tutorial inteligencia artificial
+              - button [ref=f37e38] [cursor=pointer]
+              - button "Limpar consulta de enquete" [ref=f37e40] [cursor=pointer]
+            - button "Search" [ref=f37e47] [cursor=pointer]
+        - generic [ref=f37e52]:
+          - button "Pesquisar com sua voz" [ref=f37e54] [cursor=pointer]
+          - tooltip "tooltip"
+      - generic [ref=f37e63]:
+        - button "Configurações" [ref=f37e68] [cursor=pointer]
+        - link "Fazer login" [ref=f37e74] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253Dcriador%252Bconteudo%252BIA%252Bbrasil%252B2026%252Btutorial%252Binteligencia%252Bartificial&hl=pt-BR&ec=65620
+  - generic [ref=f37e81]:
+    - main [ref=f37e82]:
+      - generic [ref=f37e83]:
+        - generic [ref=f37e85]:
+          - tablist [ref=f37e90]:
+            - tab "Tudo" [selected] [ref=f37e94] [cursor=pointer]
+            - tab "Não assistidos" [ref=f37e103] [cursor=pointer]
+            - tab "Assistidos" [ref=f37e112] [cursor=pointer]
+            - tab "Vídeos" [ref=f37e121] [cursor=pointer]
+            - tab "Enviados recentemente" [ref=f37e130] [cursor=pointer]
+            - tab "Ao vivo" [ref=f37e139] [cursor=pointer]
+          - generic [ref=f37e146]:
+            - button "Filtros de enquete" [ref=f37e148] [cursor=pointer]:
+              - generic [ref=f37e149]: Filtros
+            - tooltip "tooltip"
+        - generic [ref=f37e162]:
+          - generic [ref=f37e164] [cursor=pointer]:
+            - link [ref=f37e165]:
+              - /url: /watch?v=jQMbuK6URws&list=PLHz_AreHm4dm24MhlWJYiR_Rm7TFtvs6S
+              - generic [ref=f37e166]: 59 lições
+            - generic [ref=f37e182]:
+              - heading "Curso Grátis de Inteligência Artificial - Módulo 01" [level=3] [ref=f37e183]:
+                - link "Curso Grátis de Inteligência Artificial - Módulo 01" [ref=f37e184]:
+                  - /url: /watch?v=jQMbuK6URws&list=PLHz_AreHm4dm24MhlWJYiR_Rm7TFtvs6S
+              - generic [ref=f37e186]:
+                - group [ref=f37e187]:
+                  - link [ref=f37e190]:
+                    - /url: /@cursoemvideo
+                  - generic [ref=f37e196]: •
+                  - link "Curso" [ref=f37e199]:
+                    - /url: /@cursoemvideo
+                - group [ref=f37e200]
+                - group [ref=f37e201]:
+                  - link "Curso Grátis de Inteligência Artificial - @CursoemVideo IA · 2:45" [ref=f37e203]:
+                    - /url: /watch?v=jQMbuK6URws&list=PLHz_AreHm4dm24MhlWJYiR_Rm7TFtvs6S
+                - group [ref=f37e204]:
+                  - link "O que vamos aprender no curso? - @CursoemVideo Inteligência Artificial · 17:34" [ref=f37e206]:
+                    - /url: /watch?v=xUarb_lxPUc&list=PLHz_AreHm4dm24MhlWJYiR_Rm7TFtvs6S
+                - group [ref=f37e207]
+                - group [ref=f37e208]:
+                  - link "Confira o curso completo" [ref=f37e211]:
+                    - /url: /playlist?list=PLHz_AreHm4dm24MhlWJYiR_Rm7TFtvs6S
+          - generic [ref=f37e213] [cursor=pointer]:
+            - link [ref=f37e214]:
+              - /url: /watch?v=jvpas7_TsOA&list=PLKRlAaztTOO8X9bnGrYc6ElbSF4jlQ-ga
+              - generic [ref=f37e215]: 8 vídeos
+            - generic [ref=f37e231]:
+              - 'heading "UGC com IA: Como Criar Vídeos UGC para TikTok, Reels e Anúncios" [level=3] [ref=f37e232]':
+                - 'link "UGC com IA: Como Criar Vídeos UGC para TikTok, Reels e Anúncios" [ref=f37e233]':
+                  - /url: /watch?v=jvpas7_TsOA&list=PLKRlAaztTOO8X9bnGrYc6ElbSF4jlQ-ga
+              - generic [ref=f37e235]:
+                - group [ref=f37e236]:
+                  - link [ref=f37e239]:
+                    - /url: /@NovaRiquezaIA
+                  - generic [ref=f37e245]: •
+                  - link "Playlist" [ref=f37e248]:
+                    - /url: /@NovaRiquezaIA
+                  - generic [ref=f37e249]: •
+                  - generic [ref=f37e250]: Atualizado hoje
+                - group [ref=f37e251]
+                - group [ref=f37e252]:
+                  - link "🚀 NOVA IA Cria Vídeos com Link da Amazon Sem Gravar Nada — Testei o Bandy · 16:08" [ref=f37e254]:
+                    - /url: /watch?v=jvpas7_TsOA&list=PLKRlAaztTOO8X9bnGrYc6ElbSF4jlQ-ga
+                - group [ref=f37e255]:
+                  - link "Colei um link da Shopee e essa IA criou um vídeo viral em 10 segundos (sem editar) - NemoVideo · 14:33" [ref=f37e257]:
+                    - /url: /watch?v=fkqXzomQcNk&list=PLKRlAaztTOO8X9bnGrYc6ElbSF4jlQ-ga
+                - group [ref=f37e258]
+                - group [ref=f37e259]:
+                  - link "Ver playlist completa" [ref=f37e262]:
+                    - /url: /playlist?list=PLKRlAaztTOO8X9bnGrYc6ElbSF4jlQ-ga
+          - generic [ref=f37e264]:
+            - link [ref=f37e266] [cursor=pointer]:
+              - /url: /watch?v=Mb39rjlcg8g&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e268] [cursor=pointer]:
+              - generic [ref=f37e269]:
+                - generic [ref=f37e270]:
+                  - heading [level=3] [ref=f37e271]:
+                    - link "Como Usar IA para Criar Conteúdo em 2026 11 minutos e 56 segundos" [ref=f37e272]:
+                      - /url: /watch?v=Mb39rjlcg8g&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: Como Usar IA para Criar Conteúdo em 2026
+                  - button "Menu de ações" [ref=f37e276]
+                - generic [ref=f37e282]:
+                  - generic [ref=f37e283]: 20 mil visualizações
+                  - generic [ref=f37e284]: •há 1 ano
+              - generic [ref=f37e285]:
+                - link "Acessar o canal IA na Prática BR" [ref=f37e286]:
+                  - /url: /@ianapratica-br
+                - link "IA na Prática BR" [ref=f37e292]:
+                  - /url: /@ianapratica-br
+              - generic [ref=f37e293]:
+                - generic [ref=f37e294]: "Como Usar IA para Criar 30 Posts em 5 Minutos (Tutorial Completo 2026) Crie Carrosséis Virais com 1 Clique usando a Qorvo: ..."
+                - tooltip "tooltip"
+              - generic [ref=f37e297]:
+                - generic [ref=f37e298]:
+                  - generic [ref=f37e301]: 7 capítulos
+                  - button "Como criar posts com IA | ChatGPT vs Claude | Tutorial ChatGPT grátis | Tutorial Claude em português | Melhorando seus prompts | Aplicando no Instagram | Resultados e economia" [ref=f37e303]
+                - button "Mais" [ref=f37e308]
+          - generic [ref=f37e317]:
+            - link [ref=f37e319] [cursor=pointer]:
+              - /url: /shorts/ImGwywbp_WI
+            - generic [ref=f37e321] [cursor=pointer]:
+              - generic [ref=f37e322]:
+                - generic [ref=f37e323]:
+                  - heading [level=3] [ref=f37e324]:
+                    - link "Como criar vídeos virais com inteligência artificial VEO 3 no Canva em segundos Jef Dicas Tech 📱Tecnologia 1.085.378 visualizações há 1 ano 41 segundos - ver o Shorts" [ref=f37e325]:
+                      - /url: /shorts/ImGwywbp_WI
+                      - text: Como criar vídeos virais com inteligência artificial VEO 3 no Canva em segundos
+                  - button "Menu de ações" [ref=f37e329]
+                - generic [ref=f37e335]:
+                  - generic [ref=f37e336]: 1 mi de visualizações
+                  - generic [ref=f37e337]: •há 1 ano
+              - generic [ref=f37e338]:
+                - link "Acessar o canal Jef Dicas Tech 📱Tecnologia" [ref=f37e339]:
+                  - /url: /@JefDicasTech
+                - generic [ref=f37e341]:
+                  - link "Jef Dicas Tech 📱Tecnologia" [ref=f37e345]:
+                    - /url: /@JefDicasTech
+                  - img "Verificado" [ref=f37e350]
+          - generic [ref=f37e355]:
+            - link [ref=f37e357] [cursor=pointer]:
+              - /url: /shorts/SdA2yKKtMHQ
+            - generic [ref=f37e359] [cursor=pointer]:
+              - generic [ref=f37e360]:
+                - generic [ref=f37e361]:
+                  - heading [level=3] [ref=f37e362]:
+                    - link "Crie anúncios com IA em segundos Maestros Backstage 80.285 visualizações há 10 meses 31 segundos - ver o Shorts" [ref=f37e363]:
+                      - /url: /shorts/SdA2yKKtMHQ
+                      - text: Crie anúncios com IA em segundos
+                  - button "Menu de ações" [ref=f37e367]
+                - generic [ref=f37e373]:
+                  - generic [ref=f37e374]: 80 mil visualizações
+                  - generic [ref=f37e375]: •há 10 meses
+              - generic [ref=f37e376]:
+                - link "Acessar o canal Maestros Backstage" [ref=f37e377]:
+                  - /url: /@regentesdaia
+                - link "Maestros Backstage" [ref=f37e382]:
+                  - /url: /@regentesdaia
+              - generic [ref=f37e383]:
+                - generic [ref=f37e384]: Descubra o futuro do design com a inteligência artificial! Acabamos de descobrir uma ferramenta de IA que transforma a ...
+                - tooltip "tooltip"
+          - generic [ref=f37e386]:
+            - link [ref=f37e388] [cursor=pointer]:
+              - /url: /watch?v=JQeItPqowOg&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e390] [cursor=pointer]:
+              - generic [ref=f37e391]:
+                - generic [ref=f37e392]:
+                  - heading [level=3] [ref=f37e393]:
+                    - link "Curso Inteligência Artificial gratuito para iniciantes 2026 | Curso IA Foundations 1 hora e 23 minutos" [ref=f37e394]:
+                      - /url: /watch?v=JQeItPqowOg&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: Curso Inteligência Artificial gratuito para iniciantes 2026 | Curso IA Foundations
+                  - button "Menu de ações" [ref=f37e398]
+                - generic [ref=f37e404]:
+                  - generic [ref=f37e405]: 48 mil visualizações
+                  - generic [ref=f37e406]: •há 4 meses
+              - generic [ref=f37e407]:
+                - link "Acessar o canal NoCode StartUp" [ref=f37e408]:
+                  - /url: /@nocodestartup
+                - link "NoCode StartUp" [ref=f37e413]:
+                  - /url: /@nocodestartup
+              - generic [ref=f37e414]:
+                - generic [ref=f37e415]: Neste curso de Inteligência Artificial, você vai aprender de forma prática e estratégica como entender o novo mercado de IA, ...
+                - tooltip "tooltip"
+              - generic [ref=f37e418]:
+                - generic [ref=f37e419]:
+                  - generic [ref=f37e422]: 9 momentos
+                  - button "A jornada para se tornar um profissional de IA | O mercado de Inteligência Artificial e as oportunidades | Ferramentas de IA que você precisa conhecer | Como escolher o melhor caminho profissional com IA | Modelos de negócio e formas de ganhar dinheiro com IA | Criando seu primeiro aplicativo com IA | Como funcionam os agentes de IA na prática | Estratégia para se posicionar no mercado de IA | Próximos passos para entrar no mercado de IA" [ref=f37e424]
+                - button "Mais" [ref=f37e429]
+          - generic [ref=f37e438]:
+            - link [ref=f37e440] [cursor=pointer]:
+              - /url: /shorts/zv07mA3VHGo
+            - generic [ref=f37e442] [cursor=pointer]:
+              - generic [ref=f37e443]:
+                - generic [ref=f37e444]:
+                  - heading [level=3] [ref=f37e445]:
+                    - 'link "Pior Vídeo de Inteligência Artificial #shorts Amandinha 3.737.868 visualizações há 9 meses 9 segundos - ver o Shorts" [ref=f37e446]':
+                      - /url: /shorts/zv07mA3VHGo
+                      - text: "Pior Vídeo de Inteligência Artificial #shorts"
+                  - button "Menu de ações" [ref=f37e450]
+                - generic [ref=f37e456]:
+                  - generic [ref=f37e457]: 3,7 mi de visualizações
+                  - generic [ref=f37e458]: •há 9 meses
+              - generic [ref=f37e459]:
+                - link "Acessar o canal Amandinha" [ref=f37e460]:
+                  - /url: /@amandinhaminecraft
+                - generic [ref=f37e461]:
+                  - link "Amandinha" [ref=f37e465]:
+                    - /url: /@amandinhaminecraft
+                  - img "Verificado" [ref=f37e470]
+              - generic [ref=f37e474]:
+                - text: APOIE A AMANDINHA E SE TORNE MEMBRO DO CANAL! (Somente membros ganham figurinhas exclusivas) Email para ...
+                - tooltip "tooltip"
+          - generic [ref=f37e476]:
+            - link [ref=f37e478] [cursor=pointer]:
+              - /url: /shorts/dKvZBbNnMVI
+            - generic [ref=f37e480] [cursor=pointer]:
+              - generic [ref=f37e481]:
+                - generic [ref=f37e482]:
+                  - heading [level=3] [ref=f37e483]:
+                    - link "Inteligência Artificial que CRIA IMAGENS GRÁTIS (No Celular e PC) TecnoGeek 1.324.627 visualizações há 2 anos 20 segundos - ver o Shorts" [ref=f37e484]:
+                      - /url: /shorts/dKvZBbNnMVI
+                      - text: Inteligência Artificial que CRIA IMAGENS GRÁTIS (No Celular e PC)
+                  - button "Menu de ações" [ref=f37e488]
+                - generic [ref=f37e494]:
+                  - generic [ref=f37e495]: 1,3 mi de visualizações
+                  - generic [ref=f37e496]: •há 2 anos
+              - generic [ref=f37e497]:
+                - link "Acessar o canal TecnoGeek" [ref=f37e498]:
+                  - /url: /@tecnogeek.oficial
+                - generic [ref=f37e499]:
+                  - link "TecnoGeek" [ref=f37e503]:
+                    - /url: /@tecnogeek.oficial
+                  - img "Verificado" [ref=f37e508]
+              - generic [ref=f37e512]:
+                - generic [ref=f37e513]: Essa é a melhor inteligência artificial grátis que cria imagens de forma gratuita usando um prompt de comando.
+                - tooltip "tooltip"
+          - generic [ref=f37e515]:
+            - link [ref=f37e517] [cursor=pointer]:
+              - /url: /shorts/GRH6xSR-TzI
+            - generic [ref=f37e519] [cursor=pointer]:
+              - generic [ref=f37e520]:
+                - generic [ref=f37e521]:
+                  - heading [level=3] [ref=f37e522]:
+                    - 'link "Ferramenta de IA para criar vídeos completos #inteligênciaartificial Rodrigo do Carmo 486.877 visualizações há 1 ano 51 segundos - ver o Shorts" [ref=f37e523]':
+                      - /url: /shorts/GRH6xSR-TzI
+                      - text: "Ferramenta de IA para criar vídeos completos #inteligênciaartificial"
+                  - button "Menu de ações" [ref=f37e527]
+                - generic [ref=f37e533]:
+                  - generic [ref=f37e534]: 486 mil visualizações
+                  - generic [ref=f37e535]: •há 1 ano
+              - generic [ref=f37e536]:
+                - link "Acessar o canal Rodrigo do Carmo" [ref=f37e537]:
+                  - /url: /@rodrigo-do-carmo
+                - generic [ref=f37e538]:
+                  - link "Rodrigo do Carmo" [ref=f37e542]:
+                    - /url: /@rodrigo-do-carmo
+                  - img "Verificado" [ref=f37e547]
+              - generic [ref=f37e551]:
+                - text: Basta enviar um prompt que ela gera automaticamente um vídeo completo, com narração, cenas personalizadas, trilha sonora e ...
+                - tooltip "tooltip"
+          - generic [ref=f37e553]:
+            - link [ref=f37e555] [cursor=pointer]:
+              - /url: /watch?v=yKlqc-FLsn8&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e557] [cursor=pointer]:
+              - generic [ref=f37e558]:
+                - generic [ref=f37e559]:
+                  - heading [level=3] [ref=f37e560]:
+                    - link "CORRE! Essa IA Cria +100 Vídeos por Dia (GRÁTIS) 9 minutos e 33 segundos" [ref=f37e561]:
+                      - /url: /watch?v=yKlqc-FLsn8&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: CORRE! Essa IA Cria +100 Vídeos por Dia (GRÁTIS)
+                  - button "Menu de ações" [ref=f37e565]
+                - generic [ref=f37e571]:
+                  - generic [ref=f37e572]: 107 mil visualizações
+                  - generic [ref=f37e573]: •há 2 meses
+              - generic [ref=f37e574]:
+                - link "Acessar o canal Tejota" [ref=f37e575]:
+                  - /url: /@TejotaREO
+                - link "Tejota" [ref=f37e580]:
+                  - /url: /@TejotaREO
+              - generic [ref=f37e581]:
+                - generic [ref=f37e582]: "Crie Vídeos Cinematográficos em 4K com IA em 1 clique: https://shorturl.at/5FWWI Neste vídeo você vai descobrir uma IA grátis ..."
+                - tooltip "tooltip"
+              - generic [ref=f37e585]:
+                - generic [ref=f37e586]:
+                  - generic [ref=f37e587]: Resumo
+                  - button "Tejota apresenta a plataforma Imagine.art, que permite utilizar ferramentas avançadas como Kling, Grok e Vidu para animar imagens gratuitamente. O guia demonstra como realizar tarefas específicas na interface para acumular créditos e, ao empregar e-mails temporários, contornar limitações de uso, possibilitando a criação ilimitada de conteúdos de vídeo." [ref=f37e592]
+                  - text: ·
+                - button "Mais" [ref=f37e597]
+          - generic [ref=f37e606]:
+            - link [ref=f37e608] [cursor=pointer]:
+              - /url: /watch?v=czwzYb-y138&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e610] [cursor=pointer]:
+              - generic [ref=f37e611]:
+                - generic [ref=f37e612]:
+                  - heading [level=3] [ref=f37e613]:
+                    - link "Curso de ChatGPT 2026 | GRÁTIS, ATUALIZADO e COMPLETO | do Básico ao Avançado 1 hora e 19 minutos" [ref=f37e614]:
+                      - /url: /watch?v=czwzYb-y138&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: Curso de ChatGPT 2026 | GRÁTIS, ATUALIZADO e COMPLETO | do Básico ao Avançado
+                  - button "Menu de ações" [ref=f37e618]
+                - generic [ref=f37e624]:
+                  - generic [ref=f37e625]: 333 mil visualizações
+                  - generic [ref=f37e626]: •há 5 meses
+              - generic [ref=f37e627]:
+                - link "Acessar o canal Negócios em Mente" [ref=f37e628]:
+                  - /url: /@negociosemmente
+                - link "Negócios em Mente" [ref=f37e633]:
+                  - /url: /@negociosemmente
+              - generic [ref=f37e634]:
+                - text: "10X MAIS PRODUTIVO - Gestão de tarefas e projetos GRÁTIS (Monday): https://try.monday.com/142l08 Aprenda como usar o ..."
+                - tooltip "tooltip"
+              - generic [ref=f37e637]:
+                - generic [ref=f37e638]:
+                  - generic [ref=f37e641]: 21 capítulos
+                  - button "Curso Grátis ChatGPT | Interface | Personalização | Lousa | Investigar | Projetos | Chat em grupo | Gerar Imagens no ChatGPT | Editar fotos | Fórmula Prompt para imagens | Aplicativos conectados | GPTs | Engenharia de Prompt | Modo voz | Como ganhar dinheiro com o ChatGPT | Como estudar com o ChatGPT | Pesquisa de produtos | Modo Agente | Gerar vídeos Sora | Polimento | Planos do ChatGPT" [ref=f37e643]
+                - button "Mais" [ref=f37e648]
+          - generic [ref=f37e657]:
+            - link [ref=f37e659] [cursor=pointer]:
+              - /url: /shorts/WEI23vRoLfA
+            - generic [ref=f37e661] [cursor=pointer]:
+              - generic [ref=f37e662]:
+                - generic [ref=f37e663]:
+                  - heading [level=3] [ref=f37e664]:
+                    - 'link "Impressionante esse vídeo que foi gerado por inteligência artificial!Créditos: @charmbusters Ediel Costa 8.778.678 visualizações há 11 meses 9 segundos - ver o Shorts" [ref=f37e665]':
+                      - /url: /shorts/WEI23vRoLfA
+                      - text: "Impressionante esse vídeo que foi gerado por inteligência artificial!Créditos: @charmbusters"
+                  - button "Menu de ações" [ref=f37e669]
+                - generic [ref=f37e675]:
+                  - generic [ref=f37e676]: 8,7 mi de visualizações
+                  - generic [ref=f37e677]: •há 11 meses
+              - generic [ref=f37e678]:
+                - link "Acessar o canal Ediel Costa" [ref=f37e679]:
+                  - /url: /@edielcostaof
+                - link "Ediel Costa" [ref=f37e684]:
+                  - /url: /@edielcostaof
+              - generic [ref=f37e685]:
+                - link "0 segundo Se eu mostrar esse vídeo aqui para minha avó com certeza ela vai achar que é real mas é só um vídeo gerado por <b>inteligência</b>&nbsp;..." [ref=f37e686]:
+                  - /url: /watch?v=WEI23vRoLfA
+                  - text: 0:00
+                  - generic [ref=f37e687]: Se eu mostrar esse vídeo aqui para minha avó com certeza ela vai achar que é real mas é só um vídeo gerado por inteligência ...
+                - tooltip "tooltip"
+          - generic [ref=f37e688]:
+            - heading "Multimedia Software" [level=2] [ref=f37e698]
+            - generic [ref=f37e700]:
+              - generic [ref=f37e703]:
+                - link [ref=f37e704] [cursor=pointer]:
+                  - /url: /shorts/pXO_YRWndQs
+                - generic [ref=f37e708] [cursor=pointer]:
+                  - 'link "I.A TRANSFORMA FOTO EM VÍDEO #inteligenciaartificial #ia #tecnologia #chatgpt" [ref=f37e709]':
+                    - /url: /shorts/pXO_YRWndQs
+                  - generic [ref=f37e710]: 759 mil visualizações
+                - button "Mais ações" [ref=f37e712] [cursor=pointer]
+              - generic [ref=f37e722]:
+                - link [ref=f37e723] [cursor=pointer]:
+                  - /url: /shorts/mvKG0ysKjfI
+                - generic [ref=f37e727] [cursor=pointer]:
+                  - 'link "Como criar sua própria IA 🤖 dentro do seu Instagram ✅#dicasincriveis #inteligenciaartificial" [ref=f37e728]':
+                    - /url: /shorts/mvKG0ysKjfI
+                  - generic [ref=f37e729]: 48 mil visualizações
+                - button "Mais ações" [ref=f37e731] [cursor=pointer]
+              - generic [ref=f37e741]:
+                - link [ref=f37e742] [cursor=pointer]:
+                  - /url: /shorts/oqV5qm0ddpk
+                - generic [ref=f37e746] [cursor=pointer]:
+                  - 'link "COMO TRANSFORMAR TEXTO EM VÍDEO USANDO INTELIGÊNCIA ARTIFICIAL #dicas #IA #celular" [ref=f37e747]':
+                    - /url: /shorts/oqV5qm0ddpk
+                  - generic [ref=f37e748]: 166 mil visualizações
+                - button "Mais ações" [ref=f37e750] [cursor=pointer]
+            - button "Mostrar mais" [ref=f37e761] [cursor=pointer]
+          - generic [ref=f37e770]:
+            - heading "Tutorial" [level=2] [ref=f37e780]
+            - generic [ref=f37e782]:
+              - generic [ref=f37e785]:
+                - link [ref=f37e786] [cursor=pointer]:
+                  - /url: /shorts/gL2HMA4siuY
+                - generic [ref=f37e790] [cursor=pointer]:
+                  - 'link "MELHORES IA PARA VOCÊ USAR #1 #ia #dicas #chatgpt #claude #produtividade" [ref=f37e791]':
+                    - /url: /shorts/gL2HMA4siuY
+                  - generic [ref=f37e792]: 894 mil visualizações
+                - button "Mais ações" [ref=f37e794] [cursor=pointer]
+              - generic [ref=f37e804]:
+                - link [ref=f37e805] [cursor=pointer]:
+                  - /url: /shorts/JKqVhU0y9x4
+                - generic [ref=f37e809] [cursor=pointer]:
+                  - 'link "Como criar uma influencer digital com inteligência artificial? ferramenta: APob AI." [ref=f37e810]':
+                    - /url: /shorts/JKqVhU0y9x4
+                  - generic [ref=f37e811]: 55 mil visualizações
+                - button "Mais ações" [ref=f37e813] [cursor=pointer]
+              - generic [ref=f37e823]:
+                - link [ref=f37e824] [cursor=pointer]:
+                  - /url: /shorts/aX8Z8qEEdLA
+                - generic [ref=f37e828] [cursor=pointer]:
+                  - 'link "SITE COMPLETO pra CRIAR SLIDES MUITO RÁPIDO #inteligenciaartificial #tecnologia #ia #chatgpt" [ref=f37e829]':
+                    - /url: /shorts/aX8Z8qEEdLA
+                  - generic [ref=f37e830]: 1 mi de visualizações
+                - button "Mais ações" [ref=f37e832] [cursor=pointer]
+            - button "Mostrar mais" [ref=f37e843] [cursor=pointer]
+          - generic [ref=f37e853]:
+            - link [ref=f37e855] [cursor=pointer]:
+              - /url: /watch?v=_9UrODdbo3s&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e857] [cursor=pointer]:
+              - generic [ref=f37e858]:
+                - generic [ref=f37e859]:
+                  - heading [level=3] [ref=f37e860]:
+                    - link "Top 5 Geradores de IA Para Criar Vídeos em 2026 9 minutos e 42 segundos" [ref=f37e861]:
+                      - /url: /watch?v=_9UrODdbo3s&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: Top 5 Geradores de IA Para Criar Vídeos em 2026
+                  - button "Menu de ações" [ref=f37e865]
+                - generic [ref=f37e871]:
+                  - generic [ref=f37e872]: 68 mil visualizações
+                  - generic [ref=f37e873]: •há 6 meses
+              - generic [ref=f37e874]:
+                - link "Acessar o canal Preguiça Artificial" [ref=f37e875]:
+                  - /url: /@preguicaartificial
+                - generic [ref=f37e876]:
+                  - link "Preguiça Artificial" [ref=f37e880]:
+                    - /url: /@preguicaartificial
+                  - img "Verificado" [ref=f37e885]
+              - generic [ref=f37e889]:
+                - generic [ref=f37e890]: "Como criar vídeos com inteligência artificial Links: https://wan25.ai/ https://seed.bytedance.com/en/seedance ..."
+                - tooltip "tooltip"
+              - generic [ref=f37e893]:
+                - generic [ref=f37e894]:
+                  - generic [ref=f37e895]: Resumo
+                  - button "Lucas, do Preguiça Artificial, apresenta uma lista detalhada com as cinco plataformas de IA para criação de vídeos, ranqueadas da pior para a melhor. A análise abrange desde opções de código aberto que exigem alto poder computacional até ferramentas baseadas em prompts detalhados e geração de imagens." [ref=f37e900]
+                  - text: ·
+                - button "Mais" [ref=f37e905]
+          - generic [ref=f37e914]:
+            - link [ref=f37e916] [cursor=pointer]:
+              - /url: /shorts/tKX5XRCRfNM
+            - generic [ref=f37e918] [cursor=pointer]:
+              - generic [ref=f37e919]:
+                - generic [ref=f37e920]:
+                  - heading [level=3] [ref=f37e921]:
+                    - link "Como criar vídeos para um canal dark usando IA Jornada Top 1.289.227 visualizações há 1 ano 1 minuto - ver o Shorts" [ref=f37e922]:
+                      - /url: /shorts/tKX5XRCRfNM
+                      - text: Como criar vídeos para um canal dark usando IA
+                  - button "Menu de ações" [ref=f37e926]
+                - generic [ref=f37e932]:
+                  - generic [ref=f37e933]: 1,2 mi de visualizações
+                  - generic [ref=f37e934]: •há 1 ano
+              - generic [ref=f37e935]:
+                - link "Acessar o canal Jornada Top" [ref=f37e936]:
+                  - /url: /@JornadaTop
+                - generic [ref=f37e937]:
+                  - link "Jornada Top" [ref=f37e941]:
+                    - /url: /@JornadaTop
+                  - img "Verificado" [ref=f37e946]
+          - generic [ref=f37e951]:
+            - link [ref=f37e953] [cursor=pointer]:
+              - /url: /shorts/esayT5bXtWE
+            - generic [ref=f37e955] [cursor=pointer]:
+              - generic [ref=f37e956]:
+                - generic [ref=f37e957]:
+                  - heading [level=3] [ref=f37e958]:
+                    - link "INTELIGÊNCIA ARTIFICIAL que CRIA CONTEÚDO TecnoGeek 602.363 visualizações há 2 anos 40 segundos - ver o Shorts" [ref=f37e959]:
+                      - /url: /shorts/esayT5bXtWE
+                      - text: INTELIGÊNCIA ARTIFICIAL que CRIA CONTEÚDO
+                  - button "Menu de ações" [ref=f37e963]
+                - generic [ref=f37e969]:
+                  - generic [ref=f37e970]: 602 mil visualizações
+                  - generic [ref=f37e971]: •há 2 anos
+              - generic [ref=f37e972]:
+                - link "Acessar o canal TecnoGeek" [ref=f37e973]:
+                  - /url: /@tecnogeek.oficial
+                - generic [ref=f37e974]:
+                  - link "TecnoGeek" [ref=f37e978]:
+                    - /url: /@tecnogeek.oficial
+                  - img "Verificado" [ref=f37e983]
+              - generic [ref=f37e987]:
+                - generic [ref=f37e988]: Essa inteligência artificial é capaz de criar conteúdo automaticamente para você. Ela pode fazer coisas como criar roteiros de ...
+                - tooltip "tooltip"
+          - generic [ref=f37e990]:
+            - link [ref=f37e992] [cursor=pointer]:
+              - /url: /watch?v=hg1L7uiJrf0&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e994] [cursor=pointer]:
+              - generic [ref=f37e995]:
+                - generic [ref=f37e996]:
+                  - heading [level=3] [ref=f37e997]:
+                    - link "🔥Nova IA do TikTok Cria Vídeos com Fala, anúncios Automáticos e Muito Mais ! 15 minutos" [ref=f37e998]:
+                      - /url: /watch?v=hg1L7uiJrf0&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: 🔥Nova IA do TikTok Cria Vídeos com Fala, anúncios Automáticos e Muito Mais !
+                  - button "Menu de ações" [ref=f37e1002]
+                - generic [ref=f37e1008]:
+                  - generic [ref=f37e1009]: 91 mil visualizações
+                  - generic [ref=f37e1010]: •há 6 meses
+              - generic [ref=f37e1011]:
+                - link "Acessar o canal Lidia Duarte - Ganhar Dinheiro a Mais" [ref=f37e1012]:
+                  - /url: /@GanhardinheiromaisBr
+                - link "Lidia Duarte - Ganhar Dinheiro a Mais" [ref=f37e1017]:
+                  - /url: /@GanhardinheiromaisBr
+              - generic [ref=f37e1018]:
+                - generic [ref=f37e1019]: Nova IA do TikTok cria vídeos com fala e avatar automático Neste vídeo você vai conhecer a inteligência artificial do TikTok para ...
+                - tooltip "tooltip"
+              - generic [ref=f37e1022]:
+                - generic [ref=f37e1023]:
+                  - generic [ref=f37e1024]: Resumo
+                  - button "Lidia Duarte demonstra como utilizar o Centro de Criação de Inteligência Artificial do TikTok para gerar vídeos de produtos realistas a partir de imagens estáticas. O tutorial aborda a transformação de fotos em vídeos dinâmicos, a criação de avatares narradores e a edição final dentro da própria plataforma para uso em diversos marketplaces." [ref=f37e1029]
+                  - text: ·
+                - button "Mais" [ref=f37e1034]
+          - generic [ref=f37e1043]:
+            - link [ref=f37e1045] [cursor=pointer]:
+              - /url: /watch?v=8CSj0n5NGQk&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbNIHCQlPCwGHKiGM7w%3D%3D
+            - generic [ref=f37e1047] [cursor=pointer]:
+              - generic [ref=f37e1048]:
+                - generic [ref=f37e1049]:
+                  - heading [level=3] [ref=f37e1050]:
+                    - link "COMO FICAR BIZARRAMENTE BOM EM IA EM 2026 11 minutos e 25 segundos" [ref=f37e1051]:
+                      - /url: /watch?v=8CSj0n5NGQk&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbNIHCQlPCwGHKiGM7w%3D%3D
+                      - text: COMO FICAR BIZARRAMENTE BOM EM IA EM 2026
+                  - button "Menu de ações" [ref=f37e1055]
+                - generic [ref=f37e1061]:
+                  - generic [ref=f37e1062]: 54 mil visualizações
+                  - generic [ref=f37e1063]: •há 6 meses
+              - generic [ref=f37e1064]:
+                - link "Acessar o canal Bruno Gabarra" [ref=f37e1065]:
+                  - /url: /@brunogabarra
+                - link "Bruno Gabarra" [ref=f37e1070]:
+                  - /url: /@brunogabarra
+              - generic [ref=f37e1071]:
+                - generic [ref=f37e1072]: Aprender IA não é só pra quem manja de tecnologia. Nesse vídeo eu te mostro como você fica realmente bom em IA e usa isso ...
+                - tooltip "tooltip"
+              - img "4K" [ref=f37e1077]
+              - generic [ref=f37e1081]:
+                - generic [ref=f37e1082]:
+                  - generic [ref=f37e1083]: Resumo
+                  - button "Bruno Gabarra apresenta seis pilares fundamentais para dominar a inteligência artificial, indo além do básico para aumentar a produtividade e gerar renda. O conteúdo abrange desde a reestruturação do pensamento algorítmico até a criação de ativos financeiros com agentes de IA para empresas." [ref=f37e1088]
+                  - text: ·
+                - button "Mais" [ref=f37e1093]
+          - generic [ref=f37e1102]:
+            - link [ref=f37e1104] [cursor=pointer]:
+              - /url: /watch?v=8lv3XjDh9f0&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e1106] [cursor=pointer]:
+              - generic [ref=f37e1107]:
+                - generic [ref=f37e1108]:
+                  - heading [level=3] [ref=f37e1109]:
+                    - link "5 MANEIRAS DE FAZER RENDA EXTRA COM IA (Inteligência Artificial) EM 2025 | Ganhe dinheiro online 15 minutos" [ref=f37e1110]:
+                      - /url: /watch?v=8lv3XjDh9f0&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                      - text: 5 MANEIRAS DE FAZER RENDA EXTRA COM IA (Inteligência Artificial) EM 2025 | Ganhe dinheiro online
+                  - button "Menu de ações" [ref=f37e1114]
+                - generic [ref=f37e1120]:
+                  - generic [ref=f37e1121]: 1 mi de visualizações
+                  - generic [ref=f37e1122]: •há 11 meses
+              - generic [ref=f37e1123]:
+                - link "Acessar o canal Bruno Perini - Você MAIS Rico" [ref=f37e1124]:
+                  - /url: /@brunoperini
+                - generic [ref=f37e1125]:
+                  - link "Bruno Perini - Você MAIS Rico" [ref=f37e1129]:
+                    - /url: /@brunoperini
+                  - img "Verificado" [ref=f37e1134]
+              - generic [ref=f37e1138]:
+                - text: "FAÇA SUA PRÉ-MATRÍCULA PARA O LEGADO (16 produtos pelo preço de 1): https://r.vocemaisrico.com/bc00f6bdc9 ..."
+                - tooltip "tooltip"
+              - img "4K" [ref=f37e1143]
+              - generic [ref=f37e1147]:
+                - generic [ref=f37e1148]:
+                  - generic [ref=f37e1151]: 6 capítulos
+                  - button "5 MANEIRAS DE FAZER RENDA EXTRA COM IA EM 2025 | Ganhe dinheiro com cortes de vídeos | Ganhe dinheiro vendendo imagens feitas com IA | Ganhe dinheiro criando sites | Ganhe dinheiro com apresentações em Power Point | Ganhe dinheiro com a criação de e-books" [ref=f37e1153]
+                - button "Mais" [ref=f37e1158]
+          - generic [ref=f37e1167]:
+            - link [ref=f37e1169] [cursor=pointer]:
+              - /url: /watch?v=5Pr1kNiDwAE&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+            - generic [ref=f37e1171] [cursor=pointer]:
+              - generic [ref=f37e1172]:
+                - heading [level=3] [ref=f37e1174]:
+                  - link "Como Criar uma Influenciadora com IA 100% Grátis (Consistente e Realista) 27 minutos" [ref=f37e1175]:
+                    - /url: /watch?v=5Pr1kNiDwAE&pp=ygVAY3JpYWRvciBjb250ZXVkbyBJQSBicmFzaWwgMjAyNiB0dXRvcmlhbCBpbnRlbGlnZW5jaWEgYXJ0aWZpY2lhbA%3D%3D
+                    - text: Como Criar uma Influenciadora com IA 100% Grátis (Consistente e Realista)
+                - generic [ref=f37e1178]:
+                  - generic [ref=f37e1179]: 105 mil visualizações
+                  - generic [ref=f37e1180]: •há 4 meses
+              - generic [ref=f37e1181]:
+                - link "Acessar o canal Azevedo - Academy" [ref=f37e1182]:
+                  - /url: /@Azevedo.Academy
+                - link "Azevedo - Academy" [ref=f37e1187]:
+                  - /url: /@Azevedo.Academy
+              - generic [ref=f37e1188]:
+                - generic [ref=f37e1189]: Neste vídeo eu ensino como criar uma influenciadora com Inteligência Artificial do zero, com consistência facial, vários ângulos e ...
+                - tooltip "tooltip"
+              - generic [ref=f37e1192]:
+                - generic [ref=f37e1193]:
+                  - generic [ref=f37e1194]: Resumo
+                  - button "Gabriel Azevedo ensina a criar influenciadores virtuais realistas e consistentes utilizando ferramentas gratuitas. O tutorial aborda o uso de um GPT personalizado para gerar prompts técnicos e plataformas para criar imagens e vídeos com diferentes ângulos." [ref=f37e1199]
+                  - text: ·
+                - button "Mais" [ref=f37e1204]
+          - generic [ref=f37e1213]:
+            - link [ref=f37e1215] [cursor=pointer]:
+              - /url: /shorts/OhzFGwVfwxU
+            - generic [ref=f37e1217] [cursor=pointer]:
+              - generic [ref=f37e1218]:
+                - heading [level=3] [ref=f37e1220]:
+                  - link "Crie um vídeo usando inteligência artificial dentro do canva Ediel Costa 254.394 visualizações há 2 anos 22 segundos - ver o Shorts" [ref=f37e1221]:
+                    - /url: /shorts/OhzFGwVfwxU
+                    - text: Crie um vídeo usando inteligência artificial dentro do canva
+                - generic [ref=f37e1224]:
+                  - generic [ref=f37e1225]: 254 mil visualizações
+                  - generic [ref=f37e1226]: •há 2 anos
+              - generic [ref=f37e1227]:
+                - link "Acessar o canal Ediel Costa" [ref=f37e1228]:
+                  - /url: /@edielcostaof
+                - link "Ediel Costa" [ref=f37e1233]:
+                  - /url: /@edielcostaof
+    - text: •

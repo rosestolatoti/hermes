@@ -1,0 +1,540 @@
+- generic [active] [ref=f48e1]:
+  - main [ref=f48e3]:
+    - generic [ref=f48e4]:
+      - generic [ref=f48e6]:
+        - button "Menu" [ref=f48e7] [cursor=pointer]
+        - link "Ir para Página Inicial" [ref=f48e11] [cursor=pointer]:
+          - /url: https://hotmart.com/pt-br/marketplace
+        - generic [ref=f48e22] [cursor=pointer]:
+          - textbox "Tente ”marketing” ou ”culinária”" [ref=f48e24]
+          - button "Buscar" [ref=f48e25]
+      - generic [ref=f48e29]:
+        - heading "O que você quer aprender hoje? Pesquise um tema e escolha cursos perfeitos para você" [level=1] [ref=f48e34]:
+          - generic [ref=f48e35]: O que você quer aprender hoje?
+          - text: Pesquise um tema e escolha cursos perfeitos para você
+        - generic [ref=f48e43]:
+          - textbox "Tente ”marketing” ou ”culinária”" [ref=f48e45]
+          - button "Buscar" [ref=f48e46] [cursor=pointer]
+        - generic [ref=f48e49]:
+          - generic [ref=f48e50]: São mais de 80 mil cursos
+          - heading "Os melhores cursos da Hotmart na palma da mão" [level=1] [ref=f48e51]
+        - generic [ref=f48e52]:
+          - generic [ref=f48e54]:
+            - generic [ref=f48e55]:
+              - heading "Mais acessados" [level=2] [ref=f48e56]
+              - link "Explorar todos" [ref=f48e57] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?sort=most_rated&ratings=4.5&abTest=productList&category=produtos
+            - row [ref=f48e60]:
+              - link "Marketing Digital Marketing Digital" [ref=f48e61] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Marketing Digital
+                - img "Marketing Digital" [ref=f48e62]
+                - generic [ref=f48e63]: Marketing Digital
+              - link "Empreendedorismo Empreendedorismo" [ref=f48e64] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Empreendedorismo
+                - img "Empreendedorismo" [ref=f48e65]
+                - generic [ref=f48e66]: Empreendedorismo
+              - link "Maquiagem Maquiagem" [ref=f48e67] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Maquiagem
+                - img "Maquiagem" [ref=f48e68]
+                - generic [ref=f48e69]: Maquiagem
+              - link "Investimentos Investimentos" [ref=f48e70] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Investimentos
+                - img "Investimentos" [ref=f48e71]
+                - generic [ref=f48e72]: Investimentos
+              - link "Saúde e Esportes Saúde e Esportes" [ref=f48e73] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Saúde e Esportes
+                - img "Saúde e Esportes" [ref=f48e74]
+                - generic [ref=f48e75]: Saúde e Esportes
+              - link "Culinária e Gastronomia Culinária e Gastronomia" [ref=f48e76] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Culinária e Gastronomia
+                - img "Culinária e Gastronomia" [ref=f48e77]
+                - generic [ref=f48e78]: Culinária e Gastronomia
+              - link "Idiomas Idiomas" [ref=f48e79] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Idiomas
+                - img "Idiomas" [ref=f48e80]
+                - generic [ref=f48e81]: Idiomas
+            - row [ref=f48e82]:
+              - link "Inglês Inglês" [ref=f48e83] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Inglês
+                - img "Inglês" [ref=f48e84]
+                - generic [ref=f48e85]: Inglês
+              - link "Concursos Concursos" [ref=f48e86] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Concursos
+                - img "Concursos" [ref=f48e87]
+                - generic [ref=f48e88]: Concursos
+              - link "Estética Estética" [ref=f48e89] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Estética
+                - img "Estética" [ref=f48e90]
+                - generic [ref=f48e91]: Estética
+              - link "Meditar Meditar" [ref=f48e92] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Meditar
+                - img "Meditar" [ref=f48e93]
+                - generic [ref=f48e94]: Meditar
+              - link "Fotografia Fotografia" [ref=f48e95] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Fotografia
+                - img "Fotografia" [ref=f48e96]
+                - generic [ref=f48e97]: Fotografia
+              - link "Desenho Desenho" [ref=f48e98] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Desenho
+                - img "Desenho" [ref=f48e99]
+                - generic [ref=f48e100]: Desenho
+              - link "Artesanato Artesanato" [ref=f48e101] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/produtos?q=Artesanato
+                - img "Artesanato" [ref=f48e102]
+                - generic [ref=f48e103]: Artesanato
+          - region [ref=f48e104]:
+            - generic [ref=f48e105]:
+              - heading "Produtos bem avaliados" [level=2] [ref=f48e107]
+              - generic [ref=f48e109]:
+                - generic [ref=f48e111]:
+                  - 'link "Academia Farley Santiago - Curso de Barbeiro: Farley Santiago - Produtos bem avaliados" [ref=f48e114] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-farley-santiago/S42413054M?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e122]:
+                      - generic [ref=f48e124]:
+                        - generic [ref=f48e125]: "4.9"
+                        - generic [ref=f48e128]: ( 322 )
+                      - heading "Academia Farley Santiago - Curso de Barbeiro" [level=3] [ref=f48e129]
+                      - generic [ref=f48e130]: Farley Santiago
+                      - heading "R$ 147,00" [level=3] [ref=f48e133]
+                  - 'link "CURSO MESTRES DO BITCOIN: Augusto Backes - Produtos bem avaliados" [ref=f48e136] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-mestres-do-bitcoin/F18680649I?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e144]:
+                      - generic [ref=f48e146]:
+                        - generic [ref=f48e147]: "4.7"
+                        - generic [ref=f48e150]: ( 878 )
+                      - heading "CURSO MESTRES DO BITCOIN" [level=3] [ref=f48e151]
+                      - generic [ref=f48e152]: Augusto Backes
+                      - heading "R$ 1.597,00" [level=3] [ref=f48e155]
+                  - 'link "400 Receitas Fit com Cardápios (+ebook bonus): Camila Monteiro - Produtos bem avaliados" [ref=f48e158] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/400-receitas-fit-com-cardapios-ebook-bonus/D5973673M?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e166]:
+                      - generic [ref=f48e168]:
+                        - generic [ref=f48e169]: "4.5"
+                        - generic [ref=f48e172]: ( 2409 )
+                      - heading "400 Receitas Fit com Cardápios (+ebook bonus)" [level=3] [ref=f48e173]
+                      - generic [ref=f48e174]: Camila Monteiro
+                      - heading "R$ 50,00" [level=3] [ref=f48e177]
+                  - 'link "STC - Sistema de Transformação Corporal: Marianna e Henrique Meinberg - Produtos bem avaliados" [ref=f48e180] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/stc-sistema-de-tranformacao-corporal/R8765424P?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e188]:
+                      - generic [ref=f48e190]:
+                        - generic [ref=f48e191]: "4.3"
+                        - generic [ref=f48e194]: ( 1291 )
+                      - heading "STC - Sistema de Transformação Corporal" [level=3] [ref=f48e195]
+                      - generic [ref=f48e196]: Marianna e Henrique Meinberg
+                      - heading "R$ 177,20" [level=3] [ref=f48e199]
+                  - 'link "Especialista em Designer de Unhas: Mariah Carla - Produtos bem avaliados" [ref=f48e202] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/especialista-em-designer-de-unhas/R56728350D?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e210]:
+                      - generic [ref=f48e212]:
+                        - generic [ref=f48e213]: "5.0"
+                        - generic [ref=f48e216]: ( 1143 )
+                      - heading "Especialista em Designer de Unhas" [level=3] [ref=f48e217]
+                      - generic [ref=f48e218]: Mariah Carla
+                      - heading "R$ 47,00" [level=3] [ref=f48e221]
+                  - 'link "Curso EJA Supletivo - Educação de Jovens Adultos EAD - Ensi...: 🎯 INSTITUTO ÓLIVER ESCOLA PREPARATÓRIA CARREIRAS POLICIAIS - Produtos bem avaliados" [ref=f48e224] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/nivel-medio-completo-em-6-meses-online-e-j-a/S28462720M?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e232]:
+                      - generic [ref=f48e234]:
+                        - generic [ref=f48e235]: "4.9"
+                        - generic [ref=f48e238]: ( 513 )
+                      - heading "Curso EJA Supletivo - Educação de Jovens Adultos EAD - Ensi..." [level=3] [ref=f48e239]
+                      - generic [ref=f48e240]: 🎯 INSTITUTO ÓLIVER ESCOLA PREPARATÓRIA CARREIRAS POLICIAIS
+                      - heading "R$ 957,97" [level=3] [ref=f48e243]
+                  - 'link "Meta Dólar.: Meta Smart Group - Produtos bem avaliados" [ref=f48e246] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-5-h7j8z/W72640550Q?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e254]:
+                      - generic [ref=f48e256]:
+                        - generic [ref=f48e257]: "4.7"
+                        - generic [ref=f48e260]: ( 2890 )
+                      - heading "Meta Dólar." [level=3] [ref=f48e261]
+                      - generic [ref=f48e262]: Meta Smart Group
+                      - heading "R$ 734,62" [level=3] [ref=f48e265]
+                  - 'link "Curso Interpretação Bíblica: Gênesis a Apocalipse: APERFEIÇOAMENTO CRISTÃO - Produtos bem avaliados" [ref=f48e268] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-interpretacao-biblica-genesis-a-apocalipse/S17271199U?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e276]:
+                      - generic [ref=f48e278]:
+                        - generic [ref=f48e279]: "4.7"
+                        - generic [ref=f48e282]: ( 390 )
+                      - 'heading "Curso Interpretação Bíblica: Gênesis a Apocalipse" [level=3] [ref=f48e283]'
+                      - generic [ref=f48e284]: APERFEIÇOAMENTO CRISTÃO
+                      - heading "R$ 59,00" [level=3] [ref=f48e287]
+                  - 'link "Curso Maquiagem na Web 1.0 - Automaquiagem: Venturini Cursos Online - Produtos bem avaliados" [ref=f48e290] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/maquiagemnaweb/J3864784O?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e298]:
+                      - generic [ref=f48e300]:
+                        - generic [ref=f48e301]: "4.6"
+                        - generic [ref=f48e304]: ( 8586 )
+                      - heading "Curso Maquiagem na Web 1.0 - Automaquiagem" [level=3] [ref=f48e305]
+                      - generic [ref=f48e306]: Venturini Cursos Online
+                      - heading "R$ 37,00" [level=3] [ref=f48e309]
+                  - 'link "Curso de Consciência Fonológica na Prática com Carla Silva: OFICINA DA INTELIGÊNCIA - Produtos bem avaliados" [ref=f48e312] [cursor=pointer]':
+                    - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-de-consciencia-fonologica-com-carla-silva/T9638149P?sck=HOTMART_SITE_BEST_RATED&hotfeature=33
+                    - generic [ref=f48e320]:
+                      - generic [ref=f48e322]:
+                        - generic [ref=f48e323]: "4.8"
+                        - generic [ref=f48e326]: ( 573 )
+                      - heading "Curso de Consciência Fonológica na Prática com Carla Silva" [level=3] [ref=f48e327]
+                      - generic [ref=f48e328]: OFICINA DA INTELIGÊNCIA
+                      - heading "R$ 597,00" [level=3] [ref=f48e331]
+                - button "Produto Anterior" [disabled] [ref=f48e332]
+                - button "Próximo Produto" [ref=f48e333] [cursor=pointer]
+          - generic [ref=f48e335]:
+            - generic [ref=f48e336]: Categorias
+            - generic [ref=f48e337]:
+              - link "Desenvolvimento Pessoal" [ref=f48e338] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/desenvolvimento-pessoal
+              - link "Educacional" [ref=f48e344] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/educacao
+              - link "Finanças e Investimentos" [ref=f48e350] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-investimentos
+              - link "Culinária e Gastronomia" [ref=f48e356] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/gastronomia
+              - link "Negócios e Carreira" [ref=f48e362] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/negocios-e-carreira
+              - link "Saúde e Esportes" [ref=f48e368] [cursor=pointer]:
+                - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes
+          - generic [ref=f48e381]:
+            - heading "Mais vendidos do Hotmart Marketplace" [level=2] [ref=f48e384]
+            - generic [ref=f48e386]:
+              - generic [ref=f48e388]:
+                - 'link "Avaliação Facial: Clinic Cursos - Mais vendidos do Hotmart Marketplace" [ref=f48e391] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/curso-avaliacao-facial/D68013999C?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e399]:
+                    - generic [ref=f48e401]:
+                      - generic [ref=f48e402]: "5.0"
+                      - generic [ref=f48e405]: ( 1 )
+                    - heading "Avaliação Facial" [level=3] [ref=f48e406]
+                    - generic [ref=f48e407]: Clinic Cursos
+                    - heading "R$ 97,00" [level=3] [ref=f48e410]
+                - 'link "Guia da Gestação Segura!!: ANA TERESA MURI OLIVEIRA - Mais vendidos do Hotmart Marketplace" [ref=f48e413] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-guia-da-gestacao-segura-xekyq/I103450166P?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e421]:
+                    - heading "Guia da Gestação Segura!!" [level=3] [ref=f48e422]
+                    - generic [ref=f48e423]: ANA TERESA MURI OLIVEIRA
+                    - heading "R$ 47,00" [level=3] [ref=f48e426]
+                - 'link "Canva Pack Marketing Digital: Feed Autêntico - Mais vendidos do Hotmart Marketplace" [ref=f48e429] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/canva-pack-marketing-digital/G72722089M?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e437]:
+                    - generic [ref=f48e439]:
+                      - generic [ref=f48e440]: "4.3"
+                      - generic [ref=f48e443]: ( 55 )
+                    - heading "Canva Pack Marketing Digital" [level=3] [ref=f48e444]
+                    - generic [ref=f48e445]: Feed Autêntico
+                    - heading "R$ 37,00" [level=3] [ref=f48e448]
+                - 'link "Exames Sem Medo !!: ANA TERESA MURI OLIVEIRA - Mais vendidos do Hotmart Marketplace" [ref=f48e451] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/hagsxd-exames-sem-medo-lumvb/O103460089V?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e459]:
+                    - generic [ref=f48e461]:
+                      - generic [ref=f48e462]: "1.0"
+                      - generic [ref=f48e465]: ( 1 )
+                    - heading "Exames Sem Medo !!" [level=3] [ref=f48e466]
+                    - generic [ref=f48e467]: ANA TERESA MURI OLIVEIRA
+                    - heading "R$ 17,00" [level=3] [ref=f48e470]
+                - 'link "Eu eleito: GAMBALE CURSOS, PRODUCOES E MARKETING LTDA - Mais vendidos do Hotmart Marketplace" [ref=f48e473] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/eu-eleito/I85499500Q?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e481]:
+                    - heading "Eu eleito" [level=3] [ref=f48e482]
+                    - generic [ref=f48e483]: GAMBALE CURSOS, PRODUCOES E MARKETING LTDA
+                    - heading "R$ 5,00" [level=3] [ref=f48e486]
+                - 'link "CriptoMentor: Joao Antônio Cubas - Mais vendidos do Hotmart Marketplace" [ref=f48e489] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/criptomentor/O23920219E?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e497]:
+                    - generic [ref=f48e499]:
+                      - generic [ref=f48e500]: "4.6"
+                      - generic [ref=f48e503]: ( 273 )
+                    - heading "CriptoMentor" [level=3] [ref=f48e504]
+                    - generic [ref=f48e505]: Joao Antônio Cubas
+                    - heading "R$ 67,90" [level=3] [ref=f48e508]
+                - 'link "A Hora da Estrela: A Narrativa e o Ser em Clarice Lispector: Bruna Martiolli - Mais vendidos do Hotmart Marketplace" [ref=f48e511] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/a-hora-da-estrela-a-narrativa-e-o-ser-em-clarice-lispector/D102612259Y?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e519]:
+                    - generic [ref=f48e521]:
+                      - generic [ref=f48e522]: "4.0"
+                      - generic [ref=f48e525]: ( 2 )
+                    - 'heading "A Hora da Estrela: A Narrativa e o Ser em Clarice Lispector" [level=3] [ref=f48e526]'
+                    - generic [ref=f48e527]: Bruna Martiolli
+                    - heading "R$ 67,00" [level=3] [ref=f48e530]
+                - 'link "Clube dos Arduineiros do canal Arduino Para Modelismo: Aldeir Moreira - Mais vendidos do Hotmart Marketplace" [ref=f48e533] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/clube-do-arduino-para-modelismo/P83009283P?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e541]:
+                    - generic [ref=f48e543]:
+                      - generic [ref=f48e544]: "4.9"
+                      - generic [ref=f48e547]: ( 13 )
+                    - heading "Clube dos Arduineiros do canal Arduino Para Modelismo" [level=3] [ref=f48e548]
+                    - generic [ref=f48e549]: Aldeir Moreira
+                    - heading "R$ 6,99" [level=3] [ref=f48e552]
+                - 'link "CACHAÇA - CONHECENDO OS SEGREDOS DO PROCESSO: André Santana da Silva - Mais vendidos do Hotmart Marketplace" [ref=f48e555] [cursor=pointer]':
+                  - /url: https://hotmart.com/pt-br/marketplace/produtos/cachaca-conhecendo-os-segredos-do-processo/B102423157O?sck=HOTMART_SITE&hotfeature=33
+                  - generic [ref=f48e563]:
+                    - heading "CACHAÇA - CONHECENDO OS SEGREDOS DO PROCESSO" [level=3] [ref=f48e564]
+                    - generic [ref=f48e565]: André Santana da Silva
+                    - heading "R$ 49,97" [level=3] [ref=f48e568]
+              - button "Produto Anterior" [disabled] [ref=f48e569]
+              - button "Próximo Produto" [ref=f48e570] [cursor=pointer]
+      - generic [ref=f48e579]:
+        - heading "Todos os produtos" [level=3] [ref=f48e580]
+        - list [ref=f48e581]:
+          - listitem [ref=f48e582]:
+            - link "Animais e Pets" [ref=f48e583] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/animais-e-pets
+            - list [ref=f48e584]:
+              - listitem [ref=f48e585]:
+                - link "Pet" [ref=f48e586] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/animais-e-pets/pet
+          - listitem [ref=f48e587]:
+            - link "Autoconhecimento e espiritualidade" [ref=f48e588] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade
+            - list [ref=f48e589]:
+              - listitem [ref=f48e590]:
+                - link "Astrologia" [ref=f48e591] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/astrologia
+              - listitem [ref=f48e592]:
+                - link "Espiritualidade" [ref=f48e593] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/espiritualidade
+              - listitem [ref=f48e594]:
+                - link "Meditação" [ref=f48e595] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/meditacao
+              - listitem [ref=f48e596]:
+                - link "Teologia" [ref=f48e597] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/autoconhecimento-e-espiritualidade/teologia
+          - listitem [ref=f48e598]:
+            - link "Carreira e desenvolvimento pessoal" [ref=f48e599] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal
+            - list [ref=f48e600]:
+              - listitem [ref=f48e601]:
+                - link "Carreira" [ref=f48e602] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/carreira
+              - listitem [ref=f48e603]:
+                - link "Coaching" [ref=f48e604] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/coaching
+              - listitem [ref=f48e605]:
+                - link "Desenvolvimento pessoal" [ref=f48e606] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/desenvolvimento-pessoal
+              - listitem [ref=f48e607]:
+                - link "Oratória" [ref=f48e608] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/carreira-e-desenvolvimento-pessoal/oratoria
+          - listitem [ref=f48e609]:
+            - link "Culinária e gastronomia" [ref=f48e610] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia
+            - list [ref=f48e611]:
+              - listitem [ref=f48e612]:
+                - link "Confeitaria" [ref=f48e613] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/confeitaria
+              - listitem [ref=f48e614]:
+                - link "Drinks" [ref=f48e615] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/drinks
+              - listitem [ref=f48e616]:
+                - link "Gastronomia" [ref=f48e617] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/gastronomia
+              - listitem [ref=f48e618]:
+                - link "Receitas" [ref=f48e619] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/culinaria-e-gastronomia/receitas
+          - listitem [ref=f48e620]:
+            - link "Design e fotografia" [ref=f48e621] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia
+            - list [ref=f48e622]:
+              - listitem [ref=f48e623]:
+                - link "Design" [ref=f48e624] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia/design
+              - listitem [ref=f48e625]:
+                - link "Fotografia" [ref=f48e626] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/design-e-fotografia/fotografia
+          - listitem [ref=f48e627]:
+            - link "Educação infantil e família" [ref=f48e628] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/educacao-infantil-e-familia
+            - list [ref=f48e629]:
+              - listitem [ref=f48e630]:
+                - link "Maternidade" [ref=f48e631] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/educacao-infantil-e-familia/maternidade
+          - listitem [ref=f48e632]:
+            - link "Engenharia e arquitetura" [ref=f48e633] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura
+            - list [ref=f48e634]:
+              - listitem [ref=f48e635]:
+                - link "Arquitetura" [ref=f48e636] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura/arquitetura
+              - listitem [ref=f48e637]:
+                - link "Segurança no trabalho" [ref=f48e638] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/engenharia-e-arquitetura/seguranca-do-trabalho
+          - listitem [ref=f48e639]:
+            - link "Ensino e estudo acadêmico" [ref=f48e640] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico
+            - list [ref=f48e641]:
+              - listitem [ref=f48e642]:
+                - link "Concurso" [ref=f48e643] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/concurso
+              - listitem [ref=f48e644]:
+                - link "Direito" [ref=f48e645] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/direito
+              - listitem [ref=f48e646]:
+                - link "Educação" [ref=f48e647] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/educacao
+              - listitem [ref=f48e648]:
+                - link "Enem" [ref=f48e649] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/enem
+              - listitem [ref=f48e650]:
+                - link "Idiomas" [ref=f48e651] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/idiomas
+              - listitem [ref=f48e652]:
+                - link "Libras" [ref=f48e653] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/libras
+              - listitem [ref=f48e654]:
+                - link "Literatura" [ref=f48e655] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/literatura
+              - listitem [ref=f48e656]:
+                - link "Política" [ref=f48e657] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/politica
+              - listitem [ref=f48e658]:
+                - link "Psicologia" [ref=f48e659] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/ensino-e-estudo-academico/psicologia
+          - listitem [ref=f48e660]:
+            - link "Finanças e negócios" [ref=f48e661] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios
+            - list [ref=f48e662]:
+              - listitem [ref=f48e663]:
+                - link "Contabilidade" [ref=f48e664] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/contabilidade
+              - listitem [ref=f48e665]:
+                - link "Empreendedorismo" [ref=f48e666] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/empreendedorismo
+              - listitem [ref=f48e667]:
+                - link "Finanças" [ref=f48e668] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/financas
+              - listitem [ref=f48e669]:
+                - link "Investimentos" [ref=f48e670] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/financas-e-negocios/investimentos
+          - listitem [ref=f48e671]:
+            - link "Hobbies e Lazer" [ref=f48e672] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/tempo-livre-e-lazer
+            - list [ref=f48e673]:
+              - listitem [ref=f48e674]:
+                - link "Turismo" [ref=f48e675] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tempo-livre-e-lazer/turismo
+          - listitem [ref=f48e676]:
+            - link "Manutenção de equipamentos" [ref=f48e677] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/manutencao-de-equipamentos
+            - list [ref=f48e678]:
+              - listitem [ref=f48e679]:
+                - link "Manutenção" [ref=f48e680] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/manutencao-de-equipamentos/manutencao
+          - listitem [ref=f48e681]:
+            - link "Marketing e vendas" [ref=f48e682] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/marketing-e-vendas
+            - list [ref=f48e683]:
+              - listitem [ref=f48e684]:
+                - link "Marketing digital" [ref=f48e685] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/marketing-e-vendas/marketing-digital
+          - listitem [ref=f48e686]:
+            - link "Moda e beleza" [ref=f48e687] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza
+            - list [ref=f48e688]:
+              - listitem [ref=f48e689]:
+                - link "Cabelo" [ref=f48e690] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/cabelo
+              - listitem [ref=f48e691]:
+                - link "Estética" [ref=f48e692] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/estetica
+              - listitem [ref=f48e693]:
+                - link "Manicure" [ref=f48e694] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/manicure
+              - listitem [ref=f48e695]:
+                - link "Maquiagem" [ref=f48e696] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/maquiagem
+              - listitem [ref=f48e697]:
+                - link "Moda" [ref=f48e698] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/moda-e-beleza/moda
+          - listitem [ref=f48e699]:
+            - link "Música e artes" [ref=f48e700] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes
+            - list [ref=f48e701]:
+              - listitem [ref=f48e702]:
+                - link "Artesanato" [ref=f48e703] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/artesanato
+              - listitem [ref=f48e704]:
+                - link "Desenho" [ref=f48e705] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/desenho
+              - listitem [ref=f48e706]:
+                - link "Música" [ref=f48e707] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/musica-e-artes/musica
+          - listitem [ref=f48e708]:
+            - link "Plantas e ecologia" [ref=f48e709] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia
+            - list [ref=f48e710]:
+              - listitem [ref=f48e711]:
+                - link "Agricultura" [ref=f48e712] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia/agricultura
+              - listitem [ref=f48e713]:
+                - link "Plantas" [ref=f48e714] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/plantas-e-ecologia/plantas
+          - listitem [ref=f48e715]:
+            - link "Relacionamentos" [ref=f48e716] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/relacionamentos
+            - list [ref=f48e717]:
+              - listitem [ref=f48e718]:
+                - link "Relacionamento" [ref=f48e719] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/relacionamentos/relacionamento
+          - listitem [ref=f48e720]:
+            - link "Saúde e esporte" [ref=f48e721] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes
+            - list [ref=f48e722]:
+              - listitem [ref=f48e723]:
+                - link "Emagrecimento" [ref=f48e724] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/emagrecimento
+              - listitem [ref=f48e725]:
+                - link "Esporte" [ref=f48e726] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/esporte
+              - listitem [ref=f48e727]:
+                - link "Fisioterapia" [ref=f48e728] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/fisioterapia
+              - listitem [ref=f48e729]:
+                - link "Saúde" [ref=f48e730] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/saude-e-esportes/saude
+          - listitem [ref=f48e731]:
+            - link "Tecnologia e desenvolvimento de software" [ref=f48e732] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software
+            - list [ref=f48e733]:
+              - listitem [ref=f48e734]:
+                - link "Excel" [ref=f48e735] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/excel
+              - listitem [ref=f48e736]:
+                - link "Programação" [ref=f48e737] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/programacao
+              - listitem [ref=f48e738]:
+                - link "Site" [ref=f48e739] [cursor=pointer]:
+                  - /url: https://hotmart.com/pt-br/marketplace/categorias/tecnologia-e-desenvolvimento-de-software/site
+        - generic [ref=f48e741]:
+          - generic [ref=f48e742]:
+            - generic [ref=f48e743]:
+              - paragraph [ref=f48e744]: Feito com ❤
+              - generic [ref=f48e745]:
+                - generic [ref=f48e746]: em Belo Horizonte
+                - generic [ref=f48e747]: na Cidade do México
+                - generic [ref=f48e748]: em Bogotá
+                - generic [ref=f48e749]: em Amsterdam
+                - generic [ref=f48e750]: em Madrid
+            - generic [ref=f48e752]:
+              - button "Abrir redes sociais do Facebook" [ref=f48e754]
+              - button "Abrir redes sociais do Twitter" [ref=f48e758]
+              - button "Abrir redes sociais do Linkedin" [ref=f48e762]
+              - button "Abrir redes sociais do Youtube" [ref=f48e766]
+              - button "Abrir redes sociais do Instagram" [ref=f48e770]
+          - link "Conheça a Hotmart" [ref=f48e774] [cursor=pointer]:
+            - /url: https://hotmart.com/pt-br
+          - generic "language" [ref=f48e777]:
+            - button "Selecione o idioma da página" [ref=f48e778] [cursor=pointer]:
+              - generic [ref=f48e779]:
+                - paragraph [ref=f48e780]: Idioma
+                - generic [ref=f48e781]: Português
+        - generic [ref=f48e784]:
+          - generic [ref=f48e786]:
+            - link "Central de ajuda" [ref=f48e787] [cursor=pointer]:
+              - /url: https://help.hotmart.com/pt-br
+            - link "Termos" [ref=f48e788] [cursor=pointer]:
+              - /url: https://www.hotmart.com/pt-br/tos
+            - link "Privacidade" [ref=f48e789] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/pp/
+            - link "Cookies" [ref=f48e790] [cursor=pointer]:
+              - /url: https://hotmart.com/pt-br/politica-de-cookies/
+          - note [ref=f48e792]: Hotmart — 2011-2026 © Todos os direitos reservados.
+  - alert [ref=f48e793]

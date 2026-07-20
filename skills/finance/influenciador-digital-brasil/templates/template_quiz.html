@@ -1,0 +1,18 @@
+Template HTML para carrossel de quiz financeiro no Instagram.
+
+Localização real: `/home/fabiorjvr/Fabricio/template_quiz.html`
+
+Para usar:
+1. Preencher placeholders `{{...}}` com dados do payload
+2. Renderizar via Playwright: `venv/bin/python3 /tmp/render_quiz.py`
+3. Output: 5 PNGs de 1080×1350px
+
+Placeholders:
+- Slide 1: {{GATILHO}}, {{SELO}}, {{PERGUNTA}}, {{CENA}}, {{AVISO}}, {{DADO1_VALOR}}, {{DADO1_LABEL}}, {{DADO2_VALOR}}, {{DADO2_LABEL}}, {{DADO3_VALOR}}, {{DADO3_LABEL}}, {{OPCAO_A}}, {{OPCAO_B}}, {{OPCAO_C}}, {{OPCAO_D}}, {{DICA}}
+- Slide 2: {{RESPOSTA_TITULO}}, {{FORMULA}}, {{EXPLICACAO}}, {{AVISO_RESPOSTA}}
+- Slide 3: {{INSIGHT_TITULO}}, {{FATO1_VALOR}}, {{FATO1_LABEL}}, {{FATO2_VALOR}}, {{FATO2_LABEL}}, {{FATO3_VALOR}}, {{FATO3_LABEL}}, {{BULLET1}}, {{BULLET2}}, {{BULLET3}}, {{LIMITE}}
+- Slide 4: {{CODIGO_SELO}}, {{CODIGO_TITULO}}, {{CODIGO}}, {{CODIGO_EXPLICACAO}}
+- Slide 5: {{CTA_TITULO}}, {{CTA_TEXTO}}, {{CTA_FINAL}}, {{CTA_RODAPE}}
+
+Requisitos: Google Fonts Manrope + DM Mono (carregados via @import no HTML).
+Playwright precisa de timeout de 2s após networkidle para fontes carregarem.

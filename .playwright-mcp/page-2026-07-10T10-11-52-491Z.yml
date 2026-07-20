@@ -1,0 +1,814 @@
+- generic [ref=f45e1]:
+  - generic [ref=f45e2]:
+    - banner [ref=f45e4]:
+      - generic [ref=f45e6]:
+        - generic [ref=f45e7]:
+          - button "Guia" [active] [ref=f45e9] [cursor=pointer]
+          - generic [ref=f45e11]:
+            - link "Página inicial do YouTube" [ref=f45e12] [cursor=pointer]:
+              - /url: /
+            - generic [ref=f45e16]: BR
+          - button "Pular navegação" [ref=f45e20] [cursor=pointer]
+        - generic [ref=f45e25]:
+          - search [ref=f45e26]:
+            - generic [ref=f45e28]:
+              - generic [ref=f45e29]:
+                - combobox "Pesquisar" [expanded] [ref=f45e31]: ia automacao bots whatsapp criador brasileiro 2026
+                - button [ref=f45e34] [cursor=pointer]
+                - button "Limpar consulta de enquete" [ref=f45e36] [cursor=pointer]
+              - button "Search" [ref=f45e41] [cursor=pointer]
+          - generic [ref=f45e44]:
+            - button "Pesquisar com sua voz" [ref=f45e46] [cursor=pointer]
+            - tooltip "tooltip"
+        - generic [ref=f45e53]:
+          - button "Configurações" [ref=f45e58] [cursor=pointer]
+          - link "Fazer login" [ref=f45e62] [cursor=pointer]:
+            - /url: https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Dpt%26next%3Dhttps%253A%252F%252Fwww.youtube.com%252Fresults%253Fsearch_query%253Dia%252Bautomacao%252Bbots%252Bwhatsapp%252Bcriador%252Bbrasileiro%252B2026&hl=pt-BR&ec=65620
+    - main [ref=f45e70]:
+      - generic [ref=f45e71]:
+        - generic [ref=f45e73]:
+          - generic [ref=f45e76]:
+            - tablist [ref=f45e78]:
+              - tab "Tudo" [selected] [ref=f45e82] [cursor=pointer]
+              - tab "Shorts" [ref=f45e91] [cursor=pointer]
+              - tab "Não assistidos" [ref=f45e100] [cursor=pointer]
+              - tab "Assistidos" [ref=f45e109] [cursor=pointer]
+              - tab "Vídeos" [ref=f45e118] [cursor=pointer]
+              - tab "Enviados recentemente" [ref=f45e127] [cursor=pointer]
+              - tab "Ao vivo" [ref=f45e136] [cursor=pointer]
+            - button "Próximo" [ref=f45e146] [cursor=pointer]
+          - generic [ref=f45e153]:
+            - button "Filtros de enquete" [ref=f45e155] [cursor=pointer]:
+              - generic [ref=f45e156]: Filtros
+            - tooltip "tooltip"
+        - generic [ref=f45e165]:
+          - generic [ref=f45e167]:
+            - generic [ref=f45e169]:
+              - text: "Você quis dizer:"
+              - link "ia automacao bot whatsapp criador brasileiro 2026" [ref=f45e170] [cursor=pointer]:
+                - /url: /results?search_query=ia+automacao+bot+whatsapp+criador+brasileiro+2026
+            - generic [ref=f45e180] [cursor=pointer]:
+              - link [ref=f45e181]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CFXWoZMVQaoUS3Kuhsg_Zs7mRBtK2suKHAYPOyJLvFWQQASAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGf6LGdPqkCnlGJVL07ij6oAwTIAwqqBNUCT9Ar5ST6Pq-kwZMQDC6Rbm9RH0qGsNSYlNKIkSCPBvMaxLBVoAEsXDLAPZS3i8nGnNcXMRZ0aEH5MVrIQtLeED8olqSt_eSn5V4-YhJgnJIf2tAkUv9UU0EZFbPiQhWXNkewi5LzvcFdwZFlEOx7Bb1G-T_2ae9JusiJMRpXKv1YzxyxnQpmrizyEcEPGXZkcFy63cGUOJKY8NvMzPCqcYC8laxtIyfeks_Eeftns1fH_L_nGomVTYdYvJXncm73OnJ_s4zkrtr5Mou8MPa2mNfG2W-ij64XbXwOPPO6Oe2l-DJe28PGuAqtHNhkq625l2mK3b_UeLgolG4J02crwCTK9C1b2-sToP00Bals-u7JJ7Qfb0QbzWh3g6pA8pDQwG0oNtIb1hKXOnxDzZwzpORrw9Uv9tOSASFpvHhUfiBd38jP9uH9ZlmS3Zopm8yW8-1lOCWIBZ-srJpZkgUICBN4y8beiRmgBqEBgAefoIL9GJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLb1hzem0wdlJxMDSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiAwsS_78eVA2ABmgkdaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDOxCQTEqJ3ytJf5yAkXyAmPAcgJwgGYCwG6Cz0IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDBXZpc2Ns0AsS0gwCEAGaDQESqg0CQlLIDQHSDbgBaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDM_dXRtX3NvdXJjZT1nb29nbGVhZHMmdXRtX21lZGl1bT1zZWFyY2gmdXRtX2NhbXBhaWduPWNoYXRjZW50ZXImdXRtX2NvbnRlbnQ9YWdlbnRlZGVpYSZ1dG1fdGVybT0mYWRfaWQ9ODEyODkzMzU1NzEzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk0NjAwODA5NbgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfdVTgpOAyhOroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYASAAEgLP0fD_BwE&num=1&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_2iSQz7LjxauugI20Kx5qVS4BEHWw&ctype=110&video_id=oXszm0vRq04&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=f45e186]
+              - generic [ref=f45e192]:
+                - generic [ref=f45e193]:
+                  - generic [ref=f45e194]:
+                    - link "Como Colocar uma IA para Atender seus Clientes no WhatsApp Automaticamente" [ref=f45e197]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CFXWoZMVQaoUS3Kuhsg_Zs7mRBtK2suKHAYPOyJLvFWQQASAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGf6LGdPqkCnlGJVL07ij6oAwTIAwqqBNUCT9Ar5ST6Pq-kwZMQDC6Rbm9RH0qGsNSYlNKIkSCPBvMaxLBVoAEsXDLAPZS3i8nGnNcXMRZ0aEH5MVrIQtLeED8olqSt_eSn5V4-YhJgnJIf2tAkUv9UU0EZFbPiQhWXNkewi5LzvcFdwZFlEOx7Bb1G-T_2ae9JusiJMRpXKv1YzxyxnQpmrizyEcEPGXZkcFy63cGUOJKY8NvMzPCqcYC8laxtIyfeks_Eeftns1fH_L_nGomVTYdYvJXncm73OnJ_s4zkrtr5Mou8MPa2mNfG2W-ij64XbXwOPPO6Oe2l-DJe28PGuAqtHNhkq625l2mK3b_UeLgolG4J02crwCTK9C1b2-sToP00Bals-u7JJ7Qfb0QbzWh3g6pA8pDQwG0oNtIb1hKXOnxDzZwzpORrw9Uv9tOSASFpvHhUfiBd38jP9uH9ZlmS3Zopm8yW8-1lOCWIBZ-srJpZkgUICBN4y8beiRmgBqEBgAefoIL9GJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLb1hzem0wdlJxMDSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiAwsS_78eVA2ABmgkdaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDOxCQTEqJ3ytJf5yAkXyAmPAcgJwgGYCwG6Cz0IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDBXZpc2Ns0AsS0gwCEAGaDQESqg0CQlLIDQHSDbgBaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDM_dXRtX3NvdXJjZT1nb29nbGVhZHMmdXRtX21lZGl1bT1zZWFyY2gmdXRtX2NhbXBhaWduPWNoYXRjZW50ZXImdXRtX2NvbnRlbnQ9YWdlbnRlZGVpYSZ1dG1fdGVybT0mYWRfaWQ9ODEyODkzMzU1NzEzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk0NjAwODA5NbgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfdVTgpOAyhOroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYASAAEgLP0fD_BwE&num=1&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_2iSQz7LjxauugI20Kx5qVS4BEHWw&ctype=110&video_id=oXszm0vRq04&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - link "Chega de responder tudo na mão. Ative a IA e automatize seu atendimento." [ref=f45e200]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CFXWoZMVQaoUS3Kuhsg_Zs7mRBtK2suKHAYPOyJLvFWQQASAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGf6LGdPqkCnlGJVL07ij6oAwTIAwqqBNUCT9Ar5ST6Pq-kwZMQDC6Rbm9RH0qGsNSYlNKIkSCPBvMaxLBVoAEsXDLAPZS3i8nGnNcXMRZ0aEH5MVrIQtLeED8olqSt_eSn5V4-YhJgnJIf2tAkUv9UU0EZFbPiQhWXNkewi5LzvcFdwZFlEOx7Bb1G-T_2ae9JusiJMRpXKv1YzxyxnQpmrizyEcEPGXZkcFy63cGUOJKY8NvMzPCqcYC8laxtIyfeks_Eeftns1fH_L_nGomVTYdYvJXncm73OnJ_s4zkrtr5Mou8MPa2mNfG2W-ij64XbXwOPPO6Oe2l-DJe28PGuAqtHNhkq625l2mK3b_UeLgolG4J02crwCTK9C1b2-sToP00Bals-u7JJ7Qfb0QbzWh3g6pA8pDQwG0oNtIb1hKXOnxDzZwzpORrw9Uv9tOSASFpvHhUfiBd38jP9uH9ZlmS3Zopm8yW8-1lOCWIBZ-srJpZkgUICBN4y8beiRmgBqEBgAefoIL9GJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLb1hzem0wdlJxMDSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiAwsS_78eVA2ABmgkdaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDOxCQTEqJ3ytJf5yAkXyAmPAcgJwgGYCwG6Cz0IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDBXZpc2Ns0AsS0gwCEAGaDQESqg0CQlLIDQHSDbgBaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDM_dXRtX3NvdXJjZT1nb29nbGVhZHMmdXRtX21lZGl1bT1zZWFyY2gmdXRtX2NhbXBhaWduPWNoYXRjZW50ZXImdXRtX2NvbnRlbnQ9YWdlbnRlZGVpYSZ1dG1fdGVybT0mYWRfaWQ9ODEyODkzMzU1NzEzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk0NjAwODA5NbgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfdVTgpOAyhOroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYASAAEgLP0fD_BwE&num=1&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_2iSQz7LjxauugI20Kx5qVS4BEHWw&ctype=110&video_id=oXszm0vRq04&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=f45e201]:
+                      - button "Roote Tecnologia" [ref=f45e205]
+                      - generic [ref=f45e209]:
+                        - generic [ref=f45e210]: Patrocinado
+                        - text: ·
+                      - generic [ref=f45e211]: ChatCenter
+                  - button "Minha central de anúncios" [ref=f45e215]
+                - generic [ref=f45e223]:
+                  - link "Assistir" [ref=f45e226]:
+                    - /url: /watch?v=oXszm0vRq04
+                  - link "Inscrever-se" [ref=f45e233]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CFXWoZMVQaoUS3Kuhsg_Zs7mRBtK2suKHAYPOyJLvFWQQASAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGf6LGdPqkCnlGJVL07ij6oAwTIAwqqBNUCT9Ar5ST6Pq-kwZMQDC6Rbm9RH0qGsNSYlNKIkSCPBvMaxLBVoAEsXDLAPZS3i8nGnNcXMRZ0aEH5MVrIQtLeED8olqSt_eSn5V4-YhJgnJIf2tAkUv9UU0EZFbPiQhWXNkewi5LzvcFdwZFlEOx7Bb1G-T_2ae9JusiJMRpXKv1YzxyxnQpmrizyEcEPGXZkcFy63cGUOJKY8NvMzPCqcYC8laxtIyfeks_Eeftns1fH_L_nGomVTYdYvJXncm73OnJ_s4zkrtr5Mou8MPa2mNfG2W-ij64XbXwOPPO6Oe2l-DJe28PGuAqtHNhkq625l2mK3b_UeLgolG4J02crwCTK9C1b2-sToP00Bals-u7JJ7Qfb0QbzWh3g6pA8pDQwG0oNtIb1hKXOnxDzZwzpORrw9Uv9tOSASFpvHhUfiBd38jP9uH9ZlmS3Zopm8yW8-1lOCWIBZ-srJpZkgUICBN4y8beiRmgBqEBgAefoIL9GJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLb1hzem0wdlJxMDSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiAwsS_78eVA2ABmgkdaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDOxCQTEqJ3ytJf5yAkXyAmPAcgJwgGYCwG6Cz0IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDBXZpc2Ns0AsS0gwCEAGaDQESqg0CQlLIDQHSDbgBaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDM_dXRtX3NvdXJjZT1nb29nbGVhZHMmdXRtX21lZGl1bT1zZWFyY2gmdXRtX2NhbXBhaWduPWNoYXRjZW50ZXImdXRtX2NvbnRlbnQ9YWdlbnRlZGVpYSZ1dG1fdGVybT0mYWRfaWQ9ODEyODkzMzU1NzEzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk0NjAwODA5NbgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfdVTgpOAyhOroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYASAAEgLP0fD_BwE&num=1&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_2iSQz7LjxauugI20Kx5qVS4BEHWw&ctype=110&video_id=oXszm0vRq04&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+            - generic [ref=f45e238]:
+              - heading "Shorts" [level=2] [ref=f45e246]
+              - generic [ref=f45e247]:
+                - generic [ref=f45e248]:
+                  - generic [ref=f45e251]:
+                    - link [ref=f45e252] [cursor=pointer]:
+                      - /url: /shorts/7kBkVxwtNDs
+                    - generic [ref=f45e256] [cursor=pointer]:
+                      - link "😱 WhatsApp Responde e Vende no Automático! Inteligência Artificial no WhatsApp! Como Instalar a IA!" [ref=f45e257]:
+                        - /url: /shorts/7kBkVxwtNDs
+                      - generic [ref=f45e258]: 16 mil visualizações
+                    - button "Mais ações" [ref=f45e260] [cursor=pointer]
+                  - generic [ref=f45e268]:
+                    - link [ref=f45e269] [cursor=pointer]:
+                      - /url: /shorts/sBbOfJO1OUA
+                    - generic [ref=f45e273] [cursor=pointer]:
+                      - 'link "Como colocar Inteligência Artificial para vender no meu WhatsApp no automático?Acesse: Uzap.com.br" [ref=f45e274]':
+                        - /url: /shorts/sBbOfJO1OUA
+                      - generic [ref=f45e275]: 35 mil visualizações
+                    - button "Mais ações" [ref=f45e277] [cursor=pointer]
+                  - generic [ref=f45e285]:
+                    - link [ref=f45e286] [cursor=pointer]:
+                      - /url: /shorts/7mndH_ctjGI
+                    - generic [ref=f45e290] [cursor=pointer]:
+                      - link "Como criar agente de IA no whatsapp com memória no make" [ref=f45e291]:
+                        - /url: /shorts/7mndH_ctjGI
+                      - generic [ref=f45e292]: 321 mil visualizações
+                    - button "Mais ações" [ref=f45e294] [cursor=pointer]
+                - generic [ref=f45e300]:
+                  - generic [ref=f45e303]:
+                    - link [ref=f45e304] [cursor=pointer]:
+                      - /url: /shorts/ix7lw39CZKU
+                    - generic [ref=f45e308] [cursor=pointer]:
+                      - link "Quanto cobrar por automação de IA no WhatsApp?" [ref=f45e309]:
+                        - /url: /shorts/ix7lw39CZKU
+                      - generic [ref=f45e310]: 7,5 mil visualizações
+                    - button "Mais ações" [ref=f45e312] [cursor=pointer]
+                  - generic [ref=f45e320]:
+                    - link [ref=f45e321] [cursor=pointer]:
+                      - /url: /shorts/TETFy81ztHg
+                    - generic [ref=f45e325] [cursor=pointer]:
+                      - link "Como criar um robô de IA para responder suas mensagens no WhatsApp - Tutorial completo 2024" [ref=f45e326]:
+                        - /url: /shorts/TETFy81ztHg
+                      - generic [ref=f45e327]: 12 mil visualizações
+                    - button "Mais ações" [ref=f45e329] [cursor=pointer]
+            - generic [ref=f45e336]:
+              - link [ref=f45e338] [cursor=pointer]:
+                - /url: /watch?v=vDMVUk_ZpK8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e340] [cursor=pointer]:
+                - generic [ref=f45e341]:
+                  - heading [level=3] [ref=f45e343]:
+                    - link "MELHOR FERRAMENTA DE AUTOMAÇÃO DE WHATSAPP EM 2026! CHATBOT COM IA INTEGRADO! 7 minutos e 2 segundos" [ref=f45e344]:
+                      - /url: /watch?v=vDMVUk_ZpK8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: MELHOR FERRAMENTA DE AUTOMAÇÃO DE WHATSAPP EM 2026! CHATBOT COM IA INTEGRADO!
+                  - generic [ref=f45e347]:
+                    - generic [ref=f45e348]: 240 visualizações
+                    - generic [ref=f45e349]: •há 1 mês
+                - generic [ref=f45e350]:
+                  - button "Canais de collab" [ref=f45e352]
+                  - generic [ref=f45e369]: Naasson Santos — Whats Lucrativo e Naasson Bispo
+                - generic [ref=f45e372]:
+                  - text: "Site Oficial UltraBot Zap + Desconto + Bônus Link aqui: https://siteoficial.adm.br/ultrabot-zap Link aqui: ..."
+                  - tooltip "tooltip"
+                - img "Legendas descritivas" [ref=f45e377]:
+                  - generic [ref=f45e378]: Legendas
+                - generic [ref=f45e381]:
+                  - generic [ref=f45e382]:
+                    - generic [ref=f45e385]: 5 capítulos
+                    - 'button "Melhor Automação para WhatsApp em 2026 | Múltiplos Atendentes no WhatsApp: Como Escalar seu Atendimento | Chatbot para WhatsApp: Como Criar Respostas Automáticas Inteligentes | Integração com Inteligência Artificial (IA) no WhatsApp | Disparos em Massa e Geração de Leads no WhatsApp" [ref=f45e387]'
+                  - button "Mais" [ref=f45e392]
+          - generic [ref=f45e412] [cursor=pointer]:
+            - generic [ref=f45e413]:
+              - link "Crie Chatbots Sem Programação - WhatsApp com IA para Empresas" [ref=f45e416]:
+                - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwiel9W_78eVAxW7WkgAHXDGGw0YACICCAEQABoCY2U&co=1&ase=2&gclid=EAIaIQobChMInpfVv-_HlQMVu1pIAB1wxhsNEAEYASAAEgImd_D_BwE&num=1&cid=CAAS0wHkaDa_vywKa7VjMaDnVgZIkghIyr7kQnZvjwbZFNCxso3VrbyXv3jK5CucAQJMgNtrrShwPDnDIBrNogTmssDiInzfAo-6tmz4DtvX7qAQoP5q0qIUf00QDzmhDxQGLnayh7pv9ypvmur0EyvY-lamk-697I4z68c8l_CwwXr5ztalES4MDTOnUj5p3NhrR_-h0VVbEMgsuDMRyB7ond6ltjfjeRLcChbtNpcznqoObuLtAmjx59oKo1bgXf6bBuitkBNwQS3J-XgkrG-5B_OpUE12&cce=2&category=acrcp_v1_32&sig=AOD64_3f1CBv0wUKZnjsbIdgPFhCQ3-IWg&adurl=https://vollsolutions.com.br/solucoes/voll-flows/%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3D22065228477%26utm_term%3Dbot%2520atendimento%2520whatsapp%26utm_content%3Dvollflowsexata%26gad_source%3D2%26gad_campaignid%3D22065228477&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+              - link "Combine IA com atendimento humano. Melhore a experiência do cliente com nosso chatbot! Melhore a eficiência e automatize..." [ref=f45e419]:
+                - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwiel9W_78eVAxW7WkgAHXDGGw0YACICCAEQABoCY2U&co=1&ase=2&gclid=EAIaIQobChMInpfVv-_HlQMVu1pIAB1wxhsNEAEYASAAEgImd_D_BwE&num=1&cid=CAAS0wHkaDa_vywKa7VjMaDnVgZIkghIyr7kQnZvjwbZFNCxso3VrbyXv3jK5CucAQJMgNtrrShwPDnDIBrNogTmssDiInzfAo-6tmz4DtvX7qAQoP5q0qIUf00QDzmhDxQGLnayh7pv9ypvmur0EyvY-lamk-697I4z68c8l_CwwXr5ztalES4MDTOnUj5p3NhrR_-h0VVbEMgsuDMRyB7ond6ltjfjeRLcChbtNpcznqoObuLtAmjx59oKo1bgXf6bBuitkBNwQS3J-XgkrG-5B_OpUE12&cce=2&category=acrcp_v1_32&sig=AOD64_3f1CBv0wUKZnjsbIdgPFhCQ3-IWg&adurl=https://vollsolutions.com.br/solucoes/voll-flows/%3Futm_source%3Dgoogle%26utm_medium%3Dsearch%26utm_campaign%3D22065228477%26utm_term%3Dbot%2520atendimento%2520whatsapp%26utm_content%3Dvollflowsexata%26gad_source%3D2%26gad_campaignid%3D22065228477&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=7
+              - generic [ref=f45e420]:
+                - generic [ref=f45e422]:
+                  - generic [ref=f45e423]: Patrocinado
+                  - text: ·
+                - generic [ref=f45e424]: https://www.vollsolutions.com.br/chatbot/vollsolutions
+            - button "Minha central de anúncios" [ref=f45e428]
+          - generic [ref=f45e435]:
+            - generic [ref=f45e437]:
+              - link [ref=f45e439] [cursor=pointer]:
+                - /url: /watch?v=SrTRgreNEks&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjbSBwkJTwsBhyohjO8%3D
+              - generic [ref=f45e441] [cursor=pointer]:
+                - generic [ref=f45e442]:
+                  - heading [level=3] [ref=f45e444]:
+                    - 'link "🛑 MELHOR Automação WHATSAPP IA 2026 🤖 Melhor CHATBOT com IA CHATBOT WHATSAPP GRÁTIS #whatsapp 13 minutos e 57 segundos" [ref=f45e445]':
+                      - /url: /watch?v=SrTRgreNEks&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjbSBwkJTwsBhyohjO8%3D
+                      - text: "🛑 MELHOR Automação WHATSAPP IA 2026 🤖 Melhor CHATBOT com IA CHATBOT WHATSAPP GRÁTIS #whatsapp"
+                  - generic [ref=f45e448]:
+                    - generic [ref=f45e449]: 33 visualizações
+                    - generic [ref=f45e450]: •há 3 dias
+                - generic [ref=f45e451]:
+                  - link "Acessar o canal Solução Digital Online" [ref=f45e452]:
+                    - /url: /@solucaodigitalonlineoficial
+                  - link "Solução Digital Online" [ref=f45e457]:
+                    - /url: /@solucaodigitalonlineoficial
+                - generic [ref=f45e458]:
+                  - generic [ref=f45e459]: "MELHOR Automação WHATSAPP IA 2026 Melhor CHATBOT com IA CHATBOT WHATSAPP GRÁTIS #whatsappstatus ."
+                  - tooltip "tooltip"
+                - img "Novo" [ref=f45e464]
+                - generic [ref=f45e468]:
+                  - generic [ref=f45e469]:
+                    - generic [ref=f45e472]: 7 capítulos
+                    - 'button "O maior erro de quem vende pelo WhatsApp | O que é o Zaptalk e como funciona? | Mostrando a IA respondendo clientes em 3 segundos | Como funciona o CRM Kanban automático | Integração exclusiva com Google Agenda | Preços, Planos e Teste Grátis | Conclusão: Zaptalk vale a pena?" [ref=f45e474]'
+                  - button "Mais" [ref=f45e479]
+            - generic [ref=f45e486]:
+              - link [ref=f45e488] [cursor=pointer]:
+                - /url: /watch?v=QBaUC65grFM&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e490] [cursor=pointer]:
+                - generic [ref=f45e491]:
+                  - heading [level=3] [ref=f45e493]:
+                    - link "Como criar um CHATBOT para whatsapp GRATUITO em 2026 (Em 10 minutos) 23 minutos" [ref=f45e494]:
+                      - /url: /watch?v=QBaUC65grFM&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Como criar um CHATBOT para whatsapp GRATUITO em 2026 (Em 10 minutos)
+                  - generic [ref=f45e497]:
+                    - generic [ref=f45e498]: 4 mil visualizações
+                    - generic [ref=f45e499]: •há 2 semanas
+                - generic [ref=f45e500]:
+                  - link "Acessar o canal Natan Sousa" [ref=f45e501]:
+                    - /url: /@natansousaads
+                  - generic [ref=f45e502]:
+                    - link "Natan Sousa" [ref=f45e506]:
+                      - /url: /@natansousaads
+                    - img "Verificado" [ref=f45e511]
+                - generic [ref=f45e513]:
+                  - text: "Clique aqui para utilizar o ChatFácil GRATUITAMENTE (Ilimitado): https://app.chatfacil.app/login Neste vídeo você vai aprender ..."
+                  - tooltip "tooltip"
+                - generic [ref=f45e516]:
+                  - generic [ref=f45e517]:
+                    - generic [ref=f45e520]: 18 capítulos
+                    - 'button "Como criar um chatbot gratuito para WhatsApp | Vendas automáticas no WhatsApp acontecendo ao vivo | O que você precisa: WhatsApp Business | Ferramenta de automação para vender no WhatsApp | ChatFácil: chatbot gratuito para vendas automáticas | Versão gratuita do ChatFácil liberada | Como conectar o WhatsApp Business no chatbot | Criando seu fluxo de automação no WhatsApp | O que é o gatilho da automação | Perguntas no funil do chatbot | Bloco de promessa: mensagem, áudio e vídeo | Como enviar áudio humanizado no chatbot | Bloco de história e segunda pergunta do funil | Inserindo o link de compra na automação | Agente de IA no atendimento automático | Publicando e testando o chatbot no WhatsApp | Testando a venda automática ao vivo | Resumo: chatbot gratuito com IA no WhatsApp" [ref=f45e522]'
+                  - button "Mais" [ref=f45e527]
+          - generic [ref=f45e539]:
+            - generic [ref=f45e540]: IA para WhatsApp - WhatsApp Automatizado 24h/dia
+            - generic [ref=f45e547]:
+              - generic [ref=f45e548] [cursor=pointer]:
+                - generic [ref=f45e549]:
+                  - link "Pare de Depender de Funcionários. Seus clientes atendidos todos os dias, sem descanso." [ref=f45e552]:
+                    - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwiel9W_78eVAxW7WkgAHXDGGw0YACICCAEQAhoCY2U&co=1&ase=2&gclid=EAIaIQobChMInpfVv-_HlQMVu1pIAB1wxhsNEAEYAiAAEgJDf_D_BwE&num=2&cid=CAAS0wHkaDa_vywKa7VjMaDnVgZIkghIyr7kQnZvjwbZFNCxso3VrbyXv3jK5CucAQJMgNtrrShwPDnDIBrNogTmssDiInzfAo-6tmz4DtvX7qAQoP5q0qIUf00QDzmhDxQGLnayh7pv9ypvmur0EyvY-lamk-697I4z68c8l_CwwXr5ztalES4MDTOnUj5p3NhrR_-h0VVbEMgsuDMRyB7ond6ltjfjeRLcChbtNpcznqoObuLtAmjx59oKo1bgXf6bBuitkBNwQS3J-XgkrG-5B_OpUE12&cce=2&category=acrcp_v1_32&sig=AOD64_03ZUpTqIYbzT1E4M67HVCfyN_CGg&adurl=https://plotado.com.br/%3Futm_term%3Dintelig%25C3%25AAncia%2520artificial%2520para%2520whatsapp%26ad_id%3D808617086074%26gad_source%3D2%26gad_campaignid%3D23842335284&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+                  - generic [ref=f45e553]:
+                    - generic [ref=f45e555]:
+                      - generic [ref=f45e556]: Patrocinado
+                      - text: ·
+                    - generic [ref=f45e557]: https://www.plotado.com.br/whatsapp/crm
+                - button "Minha central de anúncios" [ref=f45e561]
+              - generic [ref=f45e567]:
+                - link "Planos e Preços" [ref=f45e568]
+                - link "Planos de CRM Whatsapp" [ref=f45e570]
+                - link "Como Funciona" [ref=f45e572]
+                - link "Sobre a Plotado" [ref=f45e574]
+                - link "Funcionalidades" [ref=f45e576]
+                - link "Para Empresas" [ref=f45e578]
+          - generic [ref=f45e581]:
+            - generic [ref=f45e582]:
+              - heading "Shorts" [level=2] [ref=f45e590]
+              - generic [ref=f45e591]:
+                - generic [ref=f45e592]:
+                  - generic [ref=f45e595]:
+                    - link [ref=f45e596] [cursor=pointer]:
+                      - /url: /shorts/cZVPhaleijI
+                      - img [ref=f45e601]:
+                        - generic [ref=f45e602]: Novo
+                    - generic [ref=f45e603] [cursor=pointer]:
+                      - link "Os Melhores CRMs com Agentes de IA em 2026 Vale a Pena Investir" [ref=f45e604]:
+                        - /url: /shorts/cZVPhaleijI
+                      - generic [ref=f45e605]: 43 visualizações
+                    - button "Mais ações" [ref=f45e607] [cursor=pointer]
+                  - generic [ref=f45e615]:
+                    - link [ref=f45e616] [cursor=pointer]:
+                      - /url: /shorts/XKEyMh2IxAM
+                    - generic [ref=f45e620] [cursor=pointer]:
+                      - link "Dê adeus aos chatbots com IA no Whatsapp" [ref=f45e621]:
+                        - /url: /shorts/XKEyMh2IxAM
+                      - generic [ref=f45e622]: 5,1 mil visualizações
+                    - button "Mais ações" [ref=f45e624] [cursor=pointer]
+                  - generic [ref=f45e632]:
+                    - link [ref=f45e633] [cursor=pointer]:
+                      - /url: /shorts/RSa6CzMq4tg
+                    - generic [ref=f45e637] [cursor=pointer]:
+                      - link "Chatbot com IA para WhatsApp com Python 🤖🐍" [ref=f45e638]:
+                        - /url: /shorts/RSa6CzMq4tg
+                      - generic [ref=f45e639]: 4,7 mil visualizações
+                    - button "Mais ações" [ref=f45e641] [cursor=pointer]
+                - generic [ref=f45e647]:
+                  - generic [ref=f45e650]:
+                    - link [ref=f45e651] [cursor=pointer]:
+                      - /url: /shorts/nwPGpMbouiI
+                      - img [ref=f45e656]:
+                        - generic [ref=f45e657]: Novo
+                    - generic [ref=f45e658] [cursor=pointer]:
+                      - link "Como criar seu PRÓPRIO chatbot de IA (passo a passo) 🤖" [ref=f45e659]:
+                        - /url: /shorts/nwPGpMbouiI
+                      - generic [ref=f45e660]: 10 visualizações
+                    - button "Mais ações" [ref=f45e662] [cursor=pointer]
+                  - generic [ref=f45e670]:
+                    - link [ref=f45e671] [cursor=pointer]:
+                      - /url: /shorts/ELIjlL1RJMo
+                    - generic [ref=f45e675] [cursor=pointer]:
+                      - 'link "Zap.Ia WhatsApp Atendimento Inteligencia Artificial #shorts" [ref=f45e676]':
+                        - /url: /shorts/ELIjlL1RJMo
+                      - generic [ref=f45e677]: 360 visualizações
+                    - button "Mais ações" [ref=f45e679] [cursor=pointer]
+                  - generic [ref=f45e687]:
+                    - link [ref=f45e688] [cursor=pointer]:
+                      - /url: /shorts/Q0H6qB_krU4
+                    - generic [ref=f45e692] [cursor=pointer]:
+                      - 'link "Como conectar o CHATGPT no WhatsApp para responder meus contatos? #BotNinja #Automação" [ref=f45e693]':
+                        - /url: /shorts/Q0H6qB_krU4
+                      - generic [ref=f45e694]: 5,9 mil visualizações
+                    - button "Mais ações" [ref=f45e696] [cursor=pointer]
+                - generic [ref=f45e702]:
+                  - generic [ref=f45e705]:
+                    - link [ref=f45e706] [cursor=pointer]:
+                      - /url: /shorts/YlKSsBruckY
+                    - generic [ref=f45e710] [cursor=pointer]:
+                      - 'link "Chatbot para Whatsapp: DOBRE SUAS VENDAS Sem Precisar Pagar Mensalidades" [ref=f45e711]':
+                        - /url: /shorts/YlKSsBruckY
+                      - generic [ref=f45e712]: 29 mil visualizações
+                    - button "Mais ações" [ref=f45e714] [cursor=pointer]
+                  - generic [ref=f45e722]:
+                    - link [ref=f45e723] [cursor=pointer]:
+                      - /url: /shorts/DXIj_1wRpNo
+                      - img [ref=f45e728]:
+                        - generic [ref=f45e729]: Novo
+                    - generic [ref=f45e730] [cursor=pointer]:
+                      - link "Chatbot de botões ou agentes de IA para whatsapp?" [ref=f45e731]:
+                        - /url: /shorts/DXIj_1wRpNo
+                      - generic [ref=f45e732]: 149 visualizações
+                    - button "Mais ações" [ref=f45e734] [cursor=pointer]
+                  - generic [ref=f45e742]:
+                    - link [ref=f45e743] [cursor=pointer]:
+                      - /url: /shorts/QnDx-9nEIUs
+                      - img [ref=f45e748]:
+                        - generic [ref=f45e749]: Novo
+                    - generic [ref=f45e750] [cursor=pointer]:
+                      - link "Testei 3 assistentes de IA no meu WhatsApp e o vencedor surpreende" [ref=f45e751]:
+                        - /url: /shorts/QnDx-9nEIUs
+                      - generic [ref=f45e752]: 18 visualizações
+                    - button "Mais ações" [ref=f45e754] [cursor=pointer]
+                - generic [ref=f45e760]:
+                  - generic [ref=f45e763]:
+                    - link [ref=f45e764] [cursor=pointer]:
+                      - /url: /shorts/VgUeaOFPngI
+                    - generic [ref=f45e768] [cursor=pointer]:
+                      - link "MELHOR BOT DE WHATSAPP PARA O SEU GRUPO!" [ref=f45e769]:
+                        - /url: /shorts/VgUeaOFPngI
+                      - generic [ref=f45e770]: 127 mil visualizações
+                    - button "Mais ações" [ref=f45e772] [cursor=pointer]
+                  - generic [ref=f45e780]:
+                    - link [ref=f45e781] [cursor=pointer]:
+                      - /url: /shorts/7xjo9K83jig
+                    - generic [ref=f45e785] [cursor=pointer]:
+                      - link "WHATSAPP AUTOMATIZADO COM IA" [ref=f45e786]:
+                        - /url: /shorts/7xjo9K83jig
+                      - generic [ref=f45e787]: 258 visualizações
+                    - button "Mais ações" [ref=f45e789] [cursor=pointer]
+                  - generic [ref=f45e797]:
+                    - link [ref=f45e798] [cursor=pointer]:
+                      - /url: /shorts/ZGyk4JamoaQ
+                    - generic [ref=f45e802] [cursor=pointer]:
+                      - 'link "Secretaria IA 2.0 no N8N para WhatsApp #automação #chatbot #whatsapp #n8n #secretaria #empreendedor" [ref=f45e803]':
+                        - /url: /shorts/ZGyk4JamoaQ
+                      - generic [ref=f45e804]: 6,4 mil visualizações
+                    - button "Mais ações" [ref=f45e806] [cursor=pointer]
+              - button "Mostrar mais" [ref=f45e815] [cursor=pointer]
+            - generic [ref=f45e823]:
+              - link [ref=f45e825] [cursor=pointer]:
+                - /url: /watch?v=UiK9pl8tKao&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e827] [cursor=pointer]:
+                - generic [ref=f45e828]:
+                  - heading [level=3] [ref=f45e830]:
+                    - 'link "AGENTES DE IA: Como CRIAR e USAR para AUTOMATIZAR TUDO em 2026 | Tutorial Completo GRÁTIS 26 minutos" [ref=f45e831]':
+                      - /url: /watch?v=UiK9pl8tKao&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: "AGENTES DE IA: Como CRIAR e USAR para AUTOMATIZAR TUDO em 2026 | Tutorial Completo GRÁTIS"
+                  - generic [ref=f45e834]:
+                    - generic [ref=f45e835]: 52 mil visualizações
+                    - generic [ref=f45e836]: •há 3 semanas
+                - generic [ref=f45e837]:
+                  - link "Acessar o canal Negócios em Mente" [ref=f45e838]:
+                    - /url: /@negociosemmente
+                  - link "Negócios em Mente" [ref=f45e843]:
+                    - /url: /@negociosemmente
+                - generic [ref=f45e844]:
+                  - text: "10X MAIS PRODUTIVO - Gestão de tarefas e projetos GRÁTIS (Monday): https://try.monday.com/142l08 Neste vídeo, eu vou te ..."
+                  - tooltip "tooltip"
+                - generic [ref=f45e847]:
+                  - generic [ref=f45e848]:
+                    - generic [ref=f45e849]: Resumo
+                    - button "Tainara Shimite apresenta as distinções cruciais entre chatbots e agentes, demonstrando como implementar este último para executar tarefas complexas automaticamente. Aprenda a estruturar comandos em formato de contrato, utilizando objetivos, limites, formatos e saídas para otimizar o uso de ferramentas consagradas e elevar sua produtividade diária." [ref=f45e852]
+                    - text: ·
+                  - button "Mais" [ref=f45e857]
+            - generic [ref=f45e864]:
+              - link [ref=f45e866] [cursor=pointer]:
+                - /url: /watch?v=gzY3GcB6JGg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e868] [cursor=pointer]:
+                - generic [ref=f45e869]:
+                  - heading [level=3] [ref=f45e871]:
+                    - 'link "IA no WhatsApp GRÁTIS: Como criar um Agente de IA em 5 Minutos (Sem Programação!) 5 minutos e 55 segundos" [ref=f45e872]':
+                      - /url: /watch?v=gzY3GcB6JGg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: "IA no WhatsApp GRÁTIS: Como criar um Agente de IA em 5 Minutos (Sem Programação!)"
+                  - generic [ref=f45e875]:
+                    - generic [ref=f45e876]: 18 mil visualizações
+                    - generic [ref=f45e877]: •há 3 meses
+                - generic [ref=f45e878]:
+                  - link "Acessar o canal Sâmara | TSG Digital" [ref=f45e879]:
+                    - /url: /@tsgsites
+                  - link "Sâmara | TSG Digital" [ref=f45e884]:
+                    - /url: /@tsgsites
+                - generic [ref=f45e885]:
+                  - generic [ref=f45e886]: Neste vídeo, eu vou te entregar uma pasta pronta para você rodar seu próprio bot com inteligência artificial no WhatsApp, direto ...
+                  - tooltip "tooltip"
+                - generic [ref=f45e889]:
+                  - generic [ref=f45e890]:
+                    - generic [ref=f45e891]: Resumo
+                    - button "Sâmara | TSG Digital apresenta o passo a passo para configurar um assistente virtual inteligente utilizando o Node.js e a API gratuita do Groq. O tutorial guia através da instalação, extração de arquivos e conexão via QR Code para automatizar respostas no computador." [ref=f45e894]
+                    - text: ·
+                  - button "Mais" [ref=f45e899]
+            - generic [ref=f45e906]:
+              - link [ref=f45e908] [cursor=pointer]:
+                - /url: /watch?v=4LVALSXHDcg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e910] [cursor=pointer]:
+                - generic [ref=f45e911]:
+                  - heading [level=3] [ref=f45e913]:
+                    - link "COMO CRIAR UM AGENTE DE IA PARA WHATSAPP EM 10 MINUTOS (Passo a Passo) 15 minutos" [ref=f45e914]:
+                      - /url: /watch?v=4LVALSXHDcg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: COMO CRIAR UM AGENTE DE IA PARA WHATSAPP EM 10 MINUTOS (Passo a Passo)
+                  - generic [ref=f45e917]:
+                    - generic [ref=f45e918]: 192 mil visualizações
+                    - generic [ref=f45e919]: •há 9 meses
+                - generic [ref=f45e920]:
+                  - link "Acessar o canal Hora de Negócios" [ref=f45e921]:
+                    - /url: /@horadenegocios
+                  - generic [ref=f45e922]:
+                    - link "Hora de Negócios" [ref=f45e926]:
+                      - /url: /@horadenegocios
+                    - img "Verificado" [ref=f45e931]
+                - generic [ref=f45e933]:
+                  - generic [ref=f45e934]: Neste vídeo você vai aprender a como criar um agente de IA para WhatsApp em apenas 10 minutos usando inteligência artificial ...
+                  - tooltip "tooltip"
+                - generic [ref=f45e937]:
+                  - generic [ref=f45e938]:
+                    - generic [ref=f45e941]: 12 capítulos
+                    - button [ref=f45e943]
+                  - button "Mais" [ref=f45e948]
+            - generic [ref=f45e955] [cursor=pointer]:
+              - link [ref=f45e956]:
+                - /url: /watch?v=oEiKLyjBtEQ&list=PLgheMYmm7jDu3WIZ6_6fvnAqpOFILaPcH
+                - generic [ref=f45e957]: 16 vídeos
+              - generic [ref=f45e971]:
+                - heading "Curso de N8N | Automações com IA para WhatsApp" [level=3] [ref=f45e972]:
+                  - link "Curso de N8N | Automações com IA para WhatsApp" [ref=f45e973]:
+                    - /url: /watch?v=oEiKLyjBtEQ&list=PLgheMYmm7jDu3WIZ6_6fvnAqpOFILaPcH
+                - generic [ref=f45e975]:
+                  - group [ref=f45e976]:
+                    - link "Rhavi Criador Digital" [ref=f45e979]:
+                      - /url: /@OCriadorDigital
+                    - generic [ref=f45e980]: •
+                    - link "Playlist" [ref=f45e983]:
+                      - /url: /@OCriadorDigital
+                  - group [ref=f45e984]
+                  - group [ref=f45e985]:
+                    - 'link "Automação e Agentes de IA no N8N: Recebendo mensagens do WhatsApp (Aula 1) · 18:25" [ref=f45e987]':
+                      - /url: /watch?v=oEiKLyjBtEQ&list=PLgheMYmm7jDu3WIZ6_6fvnAqpOFILaPcH
+                  - group [ref=f45e988]:
+                    - link "Como iniciar no N8N para Automatizar o WhatsApp | Curso de Agentes (Aula 2) · 13:13" [ref=f45e990]:
+                      - /url: /watch?v=lz_rbv7hIVc&list=PLgheMYmm7jDu3WIZ6_6fvnAqpOFILaPcH
+                  - group [ref=f45e991]
+                  - group [ref=f45e992]:
+                    - link "Ver playlist completa" [ref=f45e995]:
+                      - /url: /playlist?list=PLgheMYmm7jDu3WIZ6_6fvnAqpOFILaPcH
+          - generic [ref=f45e1002]:
+            - generic [ref=f45e1003]: Chatbot gratuito para WhatsApp - chat bot whatsapp
+            - generic [ref=f45e1011] [cursor=pointer]:
+              - generic [ref=f45e1012]:
+                - link "Teste gratuitamente o Chat bot WhatsApp e aumente suas vendas imediatamente!" [ref=f45e1015]:
+                  - /url: https://www.google.com/aclk?sa=L&ai=DChsSEwiel9W_78eVAxW7WkgAHXDGGw0YACICCAEQCRoCY2U&co=1&ase=2&gclid=EAIaIQobChMInpfVv-_HlQMVu1pIAB1wxhsNEAEYAyAAEgJdTvD_BwE&num=3&cid=CAAS0wHkaDa_vywKa7VjMaDnVgZIkghIyr7kQnZvjwbZFNCxso3VrbyXv3jK5CucAQJMgNtrrShwPDnDIBrNogTmssDiInzfAo-6tmz4DtvX7qAQoP5q0qIUf00QDzmhDxQGLnayh7pv9ypvmur0EyvY-lamk-697I4z68c8l_CwwXr5ztalES4MDTOnUj5p3NhrR_-h0VVbEMgsuDMRyB7ond6ltjfjeRLcChbtNpcznqoObuLtAmjx59oKo1bgXf6bBuitkBNwQS3J-XgkrG-5B_OpUE12&cce=2&category=acrcp_v1_32&sig=AOD64_1E3NJWYRbhcAxFpDzpvHEBR8QdYw&adurl=https://dealism.ai/pt/whatsapp-ai-chatbot%3Fpt/whatsapp-auto-reply%26gad_source%3D2%26gad_campaignid%3D23454987335&ms=%5BCLICK_MS%5D&nx=%5BNX%5D&ny=%5BNY%5D&nb=0
+                - generic [ref=f45e1016]:
+                  - generic [ref=f45e1018]:
+                    - generic [ref=f45e1019]: Patrocinado
+                    - text: ·
+                  - generic [ref=f45e1020]: https://www.dealism.ai/
+              - button "Minha central de anúncios" [ref=f45e1024]
+          - generic [ref=f45e1031]:
+            - generic [ref=f45e1033]:
+              - link [ref=f45e1035] [cursor=pointer]:
+                - /url: /watch?v=75YD5jPJdTw&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1037] [cursor=pointer]:
+                - generic [ref=f45e1038]:
+                  - heading [level=3] [ref=f45e1040]:
+                    - link "CHATBOT COM IA NO WHATSAPP! NOVO VENDEDOR DE IA NO WHATSAPP EM 2026! 6 minutos e 21 segundos" [ref=f45e1041]:
+                      - /url: /watch?v=75YD5jPJdTw&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: CHATBOT COM IA NO WHATSAPP! NOVO VENDEDOR DE IA NO WHATSAPP EM 2026!
+                  - generic [ref=f45e1044]:
+                    - generic [ref=f45e1045]: 96 visualizações
+                    - generic [ref=f45e1046]: •há 1 mês
+                - generic [ref=f45e1047]:
+                  - button "Canais de collab" [ref=f45e1049]
+                  - generic [ref=f45e1080]: Naasson Santos — Whats Lucrativo e mais 3
+                - generic [ref=f45e1083]:
+                  - text: "Site Oficial UltraBot Zap + Desconto + Bônus Link aqui: https://siteoficial.adm.br/ultrabot-zap Link aqui: ..."
+                  - tooltip "tooltip"
+                - img "Legendas descritivas" [ref=f45e1088]:
+                  - generic [ref=f45e1089]: Legendas
+            - generic [ref=f45e1091]:
+              - link [ref=f45e1093] [cursor=pointer]:
+                - /url: /watch?v=IF7qE9DrnOM&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1095] [cursor=pointer]:
+                - generic [ref=f45e1096]:
+                  - heading [level=3] [ref=f45e1098]:
+                    - link "Como automatizar o WhatsApp Business e o Messenger com IA em 2026 grátis! 11 minutos e 51 segundos" [ref=f45e1099]:
+                      - /url: /watch?v=IF7qE9DrnOM&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Como automatizar o WhatsApp Business e o Messenger com IA em 2026 grátis!
+                  - generic [ref=f45e1102]:
+                    - generic [ref=f45e1103]: 207 visualizações
+                    - generic [ref=f45e1104]: •há 2 meses
+                - generic [ref=f45e1105]:
+                  - link "Acessar o canal Maycon | Marketing e vendas" [ref=f45e1106]:
+                    - /url: /@Focryoficial
+                  - link "Maycon | Marketing e vendas" [ref=f45e1111]:
+                    - /url: /@Focryoficial
+                - generic [ref=f45e1112]:
+                  - generic [ref=f45e1113]: Neste vídeo, você vai aprender como automatizar seu WhatsApp Business e o Messenger de forma 100% gratuita, economizar ...
+                  - tooltip "tooltip"
+            - generic [ref=f45e1115]:
+              - link [ref=f45e1117] [cursor=pointer]:
+                - /url: /watch?v=GmfjMhMNweg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1119] [cursor=pointer]:
+                - generic [ref=f45e1120]:
+                  - heading [level=3] [ref=f45e1122]:
+                    - link "2026 Whastsapp Bussine Com IA Gratuita! Será o fim das automações? 18 minutos" [ref=f45e1123]:
+                      - /url: /watch?v=GmfjMhMNweg&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: 2026 Whastsapp Bussine Com IA Gratuita! Será o fim das automações?
+                  - generic [ref=f45e1126]:
+                    - generic [ref=f45e1127]: 312 visualizações
+                    - generic [ref=f45e1128]: •há 2 meses
+                - generic [ref=f45e1129]:
+                  - link "Acessar o canal Citizen Developer Academy" [ref=f45e1130]:
+                    - /url: /@acitizendeveloper
+                  - link "Citizen Developer Academy" [ref=f45e1135]:
+                    - /url: /@acitizendeveloper
+                - generic [ref=f45e1136]:
+                  - generic [ref=f45e1137]: A Meta lançou sua IA gratuita nativa dentro do WhatsApp Business. E agora? Será que isso vai acabar com o mercado de ...
+                  - tooltip "tooltip"
+            - generic [ref=f45e1139]:
+              - link [ref=f45e1141] [cursor=pointer]:
+                - /url: /watch?v=I85l22muXPc&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1143] [cursor=pointer]:
+                - generic [ref=f45e1144]:
+                  - heading [level=3] [ref=f45e1146]:
+                    - link "Criei um Bot no WhatsApp com IA que responde por mim 24h — veja como 2 minutos e 49 segundos" [ref=f45e1147]:
+                      - /url: /watch?v=I85l22muXPc&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Criei um Bot no WhatsApp com IA que responde por mim 24h — veja como
+                  - generic [ref=f45e1150]:
+                    - generic [ref=f45e1151]: 782 visualizações
+                    - generic [ref=f45e1152]: •há 1 mês
+                - generic [ref=f45e1153]:
+                  - link "Acessar o canal O Arquiteto de IA" [ref=f45e1154]:
+                    - /url: /@oArquitetodeIA-oficial
+                  - link "O Arquiteto de IA" [ref=f45e1159]:
+                    - /url: /@oArquitetodeIA-oficial
+                - generic [ref=f45e1160]:
+                  - generic [ref=f45e1161]: Automatizando o WhatsApp Neste vídeo estou mostrando como criar automações, bots e integrações usando IA, Python e ...
+                  - tooltip "tooltip"
+            - generic [ref=f45e1163]:
+              - link [ref=f45e1165] [cursor=pointer]:
+                - /url: /watch?v=sdb5rldX7Oc&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1167] [cursor=pointer]:
+                - generic [ref=f45e1168]:
+                  - heading [level=3] [ref=f45e1170]:
+                    - link "WhatsApp Business AI | Atendentes de IA GRÁTIS para VENDER MAIS 17 minutos" [ref=f45e1171]:
+                      - /url: /watch?v=sdb5rldX7Oc&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: WhatsApp Business AI | Atendentes de IA GRÁTIS para VENDER MAIS
+                  - generic [ref=f45e1174]:
+                    - generic [ref=f45e1175]: 41 mil visualizações
+                    - generic [ref=f45e1176]: •há 3 meses
+                - generic [ref=f45e1177]:
+                  - link "Acessar o canal Paulo Moraes - Consultoria de Marketing Digital" [ref=f45e1178]:
+                    - /url: /@OconsultorWeb
+                  - link "Paulo Moraes - Consultoria de Marketing Digital" [ref=f45e1183]:
+                    - /url: /@OconsultorWeb
+                - generic [ref=f45e1184]:
+                  - generic [ref=f45e1185]: "NOVO: Inteligência Artificial no WhatsApp Business para atender e vender automaticamente Se você ainda não entendeu o ..."
+                  - tooltip "tooltip"
+                - generic [ref=f45e1188]:
+                  - generic [ref=f45e1189]:
+                    - generic [ref=f45e1192]: 17 capítulos
+                    - 'button "Inicio | Ter acesso antecipado (beta Tester) | Para quem não tem acesso | Como Encontrar o Business AI | Atenção: O Business AI sumiu! | Etapas inicias de cadastro | Informações da empresa | O item mais importante para sua Business AI | recomendar itens mais vendidos | Entendendo o que é respostas de exemplo | Vendo na prática como fazer respostas de exemplo | Pedir informações do cliente | Quando a IA transfere a conversa? | Quando Pedir mais informações do cliente? | Configurando as respostas | Adicionando serviços e produtos | Testar a IA antes de ativar na pratica" [ref=f45e1194]'
+                  - button "Mais" [ref=f45e1199]
+            - generic [ref=f45e1213] [cursor=pointer]:
+              - link [ref=f45e1214]:
+                - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrMn6ZMVQaoUS3Kuhsg_Zs7mRBtqBsIGIAce5u_r5FWQQAiAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ_LqiAqgDBMgDCqoExQJP0CvlJPo-r6TBkxAMLpFub1EfSoaw1JiU0oiRII8G8xrEsFWgASxcMsA9lLeLycac1xcxFnRoQfkxWshC0t4QPyiWpK395KflXj5iEmCckh_a0CRS_1RTQRkVs-JCFZc2R7CLkvO9wV3BkWUQ7HsFvUb5P_Zp70m6yIkxGlcq_VjPHLGdCmauLPIRwQ8ZdmRwXLrdwZQ4kpjw28zM8KpxgLyVrG0jJ96Sz8R5-2ezV8f8v-caiZVNh1i8ledybvc6cn-zjOSu2vkyi7ww9raY18bZb6KPrhdtfA4887o57aX4Ml7bw8a4Cq0c2GSrrbmXaYrdv9R4uCiUbgnTZw_SJMr0LVvVzwDf-TQF1jnFgM0ntOiTZxvNaHeDqjXhj9DAfSgN8VyrAZcECz_UkxumN6x65QtGPxOl-1CG8K-RqdVxVUfLiAX-uoylWZIFCAgTeLST4ecdoAahAYAH_Kq6xh2QBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC29JVU16Sk5IcmxVqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYgMLEv-_HlQNgAZoJFWh0dHBzOi8vd3d3LnBpcHBpdC5habEJjKMOecmYkbnICRfICY8ByAnCAZgLAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlzY2zQCxKiDD1iFgoUY29tLmxlbW9uLmx2b3ZlcnNlYXNqHgocY29tLmJ5dGVkYW5jZS5waXBwaXRvdmVyc2Vhc3gAiAEA0gwCEAGaDQESqg0CQlLIDQHSDYkCaHR0cHM6Ly93d3cucGlwcGl0LmFpP3V0bV9tZWRpdW09TWVkaWEmdXRtX3NvdXJjZT1ib29zdGluZyZ1dG1fY2FtcGFpZ249Z29vZ2xlYWR3b3Jkc19pbnQmdXRtX2NvbnRlbnQ9R3VzdGF2b0NhbXBvc0lBMjYwNjI1JnBpZD01NzMyMTEmYWZfY19pZD0yMzk2ODU1NDM2NiZhZHNldF9pZD0xOTgyODM0MjI4NTYmYWRfaWQ9ODE0MTI0MzI4MjM4JnBsYWNlbWVudD0mdGFyZ2V0aWQ9JmNoYW5uZWw9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk2ODU1NDM2NrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfB1dbzGE3yj7oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYAiAAEgJ-SfD_BwE&num=2&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_03D-KlWD4TFcI0R4qWpDbPZ75jxg&ctype=110&video_id=oIUMzJNHrlU&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                - button [ref=f45e1219]
+              - generic [ref=f45e1225]:
+                - generic [ref=f45e1226]:
+                  - generic [ref=f45e1227]:
+                    - 'link "Pippit: Free AI Video Generator | Your Smart Creative Agent" [ref=f45e1230]':
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrMn6ZMVQaoUS3Kuhsg_Zs7mRBtqBsIGIAce5u_r5FWQQAiAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ_LqiAqgDBMgDCqoExQJP0CvlJPo-r6TBkxAMLpFub1EfSoaw1JiU0oiRII8G8xrEsFWgASxcMsA9lLeLycac1xcxFnRoQfkxWshC0t4QPyiWpK395KflXj5iEmCckh_a0CRS_1RTQRkVs-JCFZc2R7CLkvO9wV3BkWUQ7HsFvUb5P_Zp70m6yIkxGlcq_VjPHLGdCmauLPIRwQ8ZdmRwXLrdwZQ4kpjw28zM8KpxgLyVrG0jJ96Sz8R5-2ezV8f8v-caiZVNh1i8ledybvc6cn-zjOSu2vkyi7ww9raY18bZb6KPrhdtfA4887o57aX4Ml7bw8a4Cq0c2GSrrbmXaYrdv9R4uCiUbgnTZw_SJMr0LVvVzwDf-TQF1jnFgM0ntOiTZxvNaHeDqjXhj9DAfSgN8VyrAZcECz_UkxumN6x65QtGPxOl-1CG8K-RqdVxVUfLiAX-uoylWZIFCAgTeLST4ecdoAahAYAH_Kq6xh2QBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC29JVU16Sk5IcmxVqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYgMLEv-_HlQNgAZoJFWh0dHBzOi8vd3d3LnBpcHBpdC5habEJjKMOecmYkbnICRfICY8ByAnCAZgLAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlzY2zQCxKiDD1iFgoUY29tLmxlbW9uLmx2b3ZlcnNlYXNqHgocY29tLmJ5dGVkYW5jZS5waXBwaXRvdmVyc2Vhc3gAiAEA0gwCEAGaDQESqg0CQlLIDQHSDYkCaHR0cHM6Ly93d3cucGlwcGl0LmFpP3V0bV9tZWRpdW09TWVkaWEmdXRtX3NvdXJjZT1ib29zdGluZyZ1dG1fY2FtcGFpZ249Z29vZ2xlYWR3b3Jkc19pbnQmdXRtX2NvbnRlbnQ9R3VzdGF2b0NhbXBvc0lBMjYwNjI1JnBpZD01NzMyMTEmYWZfY19pZD0yMzk2ODU1NDM2NiZhZHNldF9pZD0xOTgyODM0MjI4NTYmYWRfaWQ9ODE0MTI0MzI4MjM4JnBsYWNlbWVudD0mdGFyZ2V0aWQ9JmNoYW5uZWw9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk2ODU1NDM2NrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfB1dbzGE3yj7oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYAiAAEgJ-SfD_BwE&num=2&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_03D-KlWD4TFcI0R4qWpDbPZ75jxg&ctype=110&video_id=oIUMzJNHrlU&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=0&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - 'link "Pippit: Free AI Video Generator | Your Smart Creative Agent" [ref=f45e1233]':
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrMn6ZMVQaoUS3Kuhsg_Zs7mRBtqBsIGIAce5u_r5FWQQAiAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ_LqiAqgDBMgDCqoExQJP0CvlJPo-r6TBkxAMLpFub1EfSoaw1JiU0oiRII8G8xrEsFWgASxcMsA9lLeLycac1xcxFnRoQfkxWshC0t4QPyiWpK395KflXj5iEmCckh_a0CRS_1RTQRkVs-JCFZc2R7CLkvO9wV3BkWUQ7HsFvUb5P_Zp70m6yIkxGlcq_VjPHLGdCmauLPIRwQ8ZdmRwXLrdwZQ4kpjw28zM8KpxgLyVrG0jJ96Sz8R5-2ezV8f8v-caiZVNh1i8ledybvc6cn-zjOSu2vkyi7ww9raY18bZb6KPrhdtfA4887o57aX4Ml7bw8a4Cq0c2GSrrbmXaYrdv9R4uCiUbgnTZw_SJMr0LVvVzwDf-TQF1jnFgM0ntOiTZxvNaHeDqjXhj9DAfSgN8VyrAZcECz_UkxumN6x65QtGPxOl-1CG8K-RqdVxVUfLiAX-uoylWZIFCAgTeLST4ecdoAahAYAH_Kq6xh2QBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC29JVU16Sk5IcmxVqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYgMLEv-_HlQNgAZoJFWh0dHBzOi8vd3d3LnBpcHBpdC5habEJjKMOecmYkbnICRfICY8ByAnCAZgLAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlzY2zQCxKiDD1iFgoUY29tLmxlbW9uLmx2b3ZlcnNlYXNqHgocY29tLmJ5dGVkYW5jZS5waXBwaXRvdmVyc2Vhc3gAiAEA0gwCEAGaDQESqg0CQlLIDQHSDYkCaHR0cHM6Ly93d3cucGlwcGl0LmFpP3V0bV9tZWRpdW09TWVkaWEmdXRtX3NvdXJjZT1ib29zdGluZyZ1dG1fY2FtcGFpZ249Z29vZ2xlYWR3b3Jkc19pbnQmdXRtX2NvbnRlbnQ9R3VzdGF2b0NhbXBvc0lBMjYwNjI1JnBpZD01NzMyMTEmYWZfY19pZD0yMzk2ODU1NDM2NiZhZHNldF9pZD0xOTgyODM0MjI4NTYmYWRfaWQ9ODE0MTI0MzI4MjM4JnBsYWNlbWVudD0mdGFyZ2V0aWQ9JmNoYW5uZWw9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk2ODU1NDM2NrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfB1dbzGE3yj7oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYAiAAEgJ-SfD_BwE&num=2&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_03D-KlWD4TFcI0R4qWpDbPZ75jxg&ctype=110&video_id=oIUMzJNHrlU&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=7&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+                    - generic [ref=f45e1234]:
+                      - button "Gustavo Campos - IA" [ref=f45e1238]
+                      - generic [ref=f45e1242]:
+                        - generic [ref=f45e1243]: Patrocinado
+                        - text: ·
+                      - generic [ref=f45e1244]: Pippit
+                  - button "Minha central de anúncios" [ref=f45e1248]
+                - generic [ref=f45e1256]:
+                  - link "Assistir" [ref=f45e1259]:
+                    - /url: /watch?v=oIUMzJNHrlU
+                  - link "Inscrever-se" [ref=f45e1266]:
+                    - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrMn6ZMVQaoUS3Kuhsg_Zs7mRBtqBsIGIAce5u_r5FWQQAiAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGZ_LqiAqgDBMgDCqoExQJP0CvlJPo-r6TBkxAMLpFub1EfSoaw1JiU0oiRII8G8xrEsFWgASxcMsA9lLeLycac1xcxFnRoQfkxWshC0t4QPyiWpK395KflXj5iEmCckh_a0CRS_1RTQRkVs-JCFZc2R7CLkvO9wV3BkWUQ7HsFvUb5P_Zp70m6yIkxGlcq_VjPHLGdCmauLPIRwQ8ZdmRwXLrdwZQ4kpjw28zM8KpxgLyVrG0jJ96Sz8R5-2ezV8f8v-caiZVNh1i8ledybvc6cn-zjOSu2vkyi7ww9raY18bZb6KPrhdtfA4887o57aX4Ml7bw8a4Cq0c2GSrrbmXaYrdv9R4uCiUbgnTZw_SJMr0LVvVzwDf-TQF1jnFgM0ntOiTZxvNaHeDqjXhj9DAfSgN8VyrAZcECz_UkxumN6x65QtGPxOl-1CG8K-RqdVxVUfLiAX-uoylWZIFCAgTeLST4ecdoAahAYAH_Kq6xh2QBwSoB_LAsQKoB7jEsQKoB-G2sQKoB6XPsQKoB-edsQKoB-idsQKoB--1sQKoB_C1sQKoB_nTsQKoB8nasQKoB6ngsQKoB4QIqAem1LECqAeo0huoB7YHqAex3BuoB7CbsQKoB66xsQKoB_2ysQKoB8jPsQKoB8nPsQKoB83HsQKoB_HRsQKoB_zVsQKoB_vVsQKoB4zWsQKoB4vWsQKoB5risQKoB5visQKoB53XsQKoB53UsQKoB4HGG6gH_K-xAqgH1c4bqAe-2bECqAerxRuoB5zcG6gHt6GxAqgH1amxAqgH59qxAqgH3rWxApIIC29JVU16Sk5IcmxVqAgB0gguCIBBEAEYXjICggI6D4BCgMCAgICAgIACqoCAEEjZoNI1UBRYgMLEv-_HlQNgAZoJFWh0dHBzOi8vd3d3LnBpcHBpdC5habEJjKMOecmYkbnICRfICY8ByAnCAZgLAboLPQgDEAUYBCAHKAEwHEABSABYfWAAaABwAYgBAJgBAaIBCAoAqAIB2AICqAEB2AEBgAIBiAIFugMFdmlzY2zQCxKiDD1iFgoUY29tLmxlbW9uLmx2b3ZlcnNlYXNqHgocY29tLmJ5dGVkYW5jZS5waXBwaXRvdmVyc2Vhc3gAiAEA0gwCEAGaDQESqg0CQlLIDQHSDYkCaHR0cHM6Ly93d3cucGlwcGl0LmFpP3V0bV9tZWRpdW09TWVkaWEmdXRtX3NvdXJjZT1ib29zdGluZyZ1dG1fY2FtcGFpZ249Z29vZ2xlYWR3b3Jkc19pbnQmdXRtX2NvbnRlbnQ9R3VzdGF2b0NhbXBvc0lBMjYwNjI1JnBpZD01NzMyMTEmYWZfY19pZD0yMzk2ODU1NDM2NiZhZHNldF9pZD0xOTgyODM0MjI4NTYmYWRfaWQ9ODE0MTI0MzI4MjM4JnBsYWNlbWVudD0mdGFyZ2V0aWQ9JmNoYW5uZWw9JmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk2ODU1NDM2NrgT____________AYgUAbAUA8AVgYCAQNAVAdgVAZgWAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfB1dbzGE3yj7oXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYAiAAEgJ-SfD_BwE&num=2&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_03D-KlWD4TFcI0R4qWpDbPZ75jxg&ctype=110&video_id=oIUMzJNHrlU&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=8&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D
+            - generic [ref=f45e1271]:
+              - heading "Tecnologia" [level=2] [ref=f45e1279]
+              - generic [ref=f45e1281]:
+                - generic [ref=f45e1284]:
+                  - link [ref=f45e1285] [cursor=pointer]:
+                    - /url: /shorts/-s7SvKeVkoA
+                  - generic [ref=f45e1289] [cursor=pointer]:
+                    - 'link "🚨 ChatGPT chegou no WhatsApp! #ia #chatgpt #whatsapp" [ref=f45e1290]':
+                      - /url: /shorts/-s7SvKeVkoA
+                    - generic [ref=f45e1291]: 123 mil visualizações
+                  - button "Mais ações" [ref=f45e1293] [cursor=pointer]
+                - generic [ref=f45e1301]:
+                  - link [ref=f45e1302] [cursor=pointer]:
+                    - /url: /shorts/Q0H6qB_krU4
+                  - generic [ref=f45e1306] [cursor=pointer]:
+                    - 'link "Como conectar o CHATGPT no WhatsApp para responder meus contatos? #BotNinja #Automação" [ref=f45e1307]':
+                      - /url: /shorts/Q0H6qB_krU4
+                    - generic [ref=f45e1308]: 5,9 mil visualizações
+                  - button "Mais ações" [ref=f45e1310] [cursor=pointer]
+                - generic [ref=f45e1318]:
+                  - link [ref=f45e1319] [cursor=pointer]:
+                    - /url: /shorts/ZGyk4JamoaQ
+                  - generic [ref=f45e1323] [cursor=pointer]:
+                    - 'link "Secretaria IA 2.0 no N8N para WhatsApp #automação #chatbot #whatsapp #n8n #secretaria #empreendedor" [ref=f45e1324]':
+                      - /url: /shorts/ZGyk4JamoaQ
+                    - generic [ref=f45e1325]: 6,4 mil visualizações
+                  - button "Mais ações" [ref=f45e1327] [cursor=pointer]
+              - button "Mostrar mais" [ref=f45e1336] [cursor=pointer]
+            - generic [ref=f45e1344]:
+              - link [ref=f45e1346] [cursor=pointer]:
+                - /url: /watch?v=U6EHgCyVQDI&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1348] [cursor=pointer]:
+                - generic [ref=f45e1349]:
+                  - heading [level=3] [ref=f45e1351]:
+                    - link "Os 6 Melhores Chatbots para WhatsApp em 2026 (Comparativo Definitivo) 11 minutos e 46 segundos" [ref=f45e1352]:
+                      - /url: /watch?v=U6EHgCyVQDI&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Os 6 Melhores Chatbots para WhatsApp em 2026 (Comparativo Definitivo)
+                  - generic [ref=f45e1355]:
+                    - generic [ref=f45e1356]: 1,8 mil visualizações
+                    - generic [ref=f45e1357]: •há 1 mês
+                - generic [ref=f45e1358]:
+                  - link "Acessar o canal Joren Wouters" [ref=f45e1359]:
+                    - /url: /@chatimize
+                  - link "Joren Wouters" [ref=f45e1364]:
+                    - /url: /@chatimize
+                - generic [ref=f45e1365]:
+                  - text: Vou apresentar as melhores plataformas de chatbot para WhatsApp do mercado. Crio chatbots para WhatsApp há 6 anos, usei mais ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=f45e1370]
+                - generic [ref=f45e1374]:
+                  - generic [ref=f45e1375]:
+                    - generic [ref=f45e1378]: 9 capítulos
+                    - button "Intro | 1 Manychat | 2 Chatbase | 3 Botpress | 4 Tidio | 5 UChat | 6 Freshchat | Which one is best for you? | Your Next Step" [ref=f45e1380]
+                  - button "Mais" [ref=f45e1385]
+            - generic [ref=f45e1392]:
+              - link [ref=f45e1394] [cursor=pointer]:
+                - /url: /watch?v=SIcRKDdCNU8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1396] [cursor=pointer]:
+                - generic [ref=f45e1397]:
+                  - heading [level=3] [ref=f45e1399]:
+                    - link "Chatbot para WhatsApp 2026 | A melhor automação com IA (Umbler talk) 10 minutos e 11 segundos" [ref=f45e1400]:
+                      - /url: /watch?v=SIcRKDdCNU8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Chatbot para WhatsApp 2026 | A melhor automação com IA (Umbler talk)
+                  - generic [ref=f45e1403]:
+                    - generic [ref=f45e1404]: 18 mil visualizações
+                    - generic [ref=f45e1405]: •há 1 ano
+                - generic [ref=f45e1406]:
+                  - link "Acessar o canal Carlos Novaes" [ref=f45e1407]:
+                    - /url: /@CarlosNovaes
+                  - link "Carlos Novaes" [ref=f45e1412]:
+                    - /url: /@CarlosNovaes
+                - generic [ref=f45e1413]:
+                  - text: "Teste a Umbler Talk por 7 dias Grátis: https://carlosnovaes.com.br/umblertalk ✓ Meu curso completo de Tráfego Pago: ..."
+                  - tooltip "tooltip"
+                - generic [ref=f45e1416]:
+                  - generic [ref=f45e1417]:
+                    - generic [ref=f45e1418]: Resumo
+                    - button "Carlos Novaes demonstra como otimizar o atendimento ao cliente centralizando diversos atendentes em um único número de WhatsApp. O tutorial detalha o uso de etiquetas, funis de vendas via CRM e a configuração prática de fluxos de automação com chatbots para organizar processos internos e gerenciar leads de forma eficiente na plataforma Umbler Talk." [ref=f45e1421]
+                    - text: ·
+                  - button "Mais" [ref=f45e1426]
+            - generic [ref=f45e1433]:
+              - link [ref=f45e1435] [cursor=pointer]:
+                - /url: /watch?v=4V5mOS-xL08&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1437] [cursor=pointer]:
+                - generic [ref=f45e1438]:
+                  - heading [level=3] [ref=f45e1440]:
+                    - link "Agente de AI Grátis no WhatsApp Business Chegou | Guia Completo (ATUALIZAÇÃO) 19 minutos" [ref=f45e1441]:
+                      - /url: /watch?v=4V5mOS-xL08&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Agente de AI Grátis no WhatsApp Business Chegou | Guia Completo (ATUALIZAÇÃO)
+                  - generic [ref=f45e1444]:
+                    - generic [ref=f45e1445]: 35 mil visualizações
+                    - generic [ref=f45e1446]: •há 1 mês
+                - generic [ref=f45e1447]:
+                  - link "Acessar o canal Filipe Detrey" [ref=f45e1448]:
+                    - /url: /@FilipeDetrey
+                  - generic [ref=f45e1449]:
+                    - link "Filipe Detrey" [ref=f45e1453]:
+                      - /url: /@FilipeDetrey
+                    - img "Verificado" [ref=f45e1458]
+                - generic [ref=f45e1460]:
+                  - generic [ref=f45e1461]: Atenção, empreendedor! Saiu a nova atualização do WhatsApp Business que vai mudar o seu jogo. Agora você pode criar e ...
+                  - tooltip "tooltip"
+                - img "4K" [ref=f45e1466]
+                - generic [ref=f45e1470]:
+                  - generic [ref=f45e1471]:
+                    - generic [ref=f45e1474]: 13 capítulos
+                    - 'button "Nova Atualização: Agentes de IA no WhatsApp Business | Como identificar a versão correta do WhatsApp Business | Onde encontrar e ativar os \"Agentes de AI\" | Vantagens do agente integrado e gratuito (Meta) | Como iniciar a criação e configuração do seu agente | Treinamento da IA: Histórico de conversas vs. Arquivo próprio | Sincronizando o Catálogo de Produtos do Meta Ads | Como subir documentos (PDF) e links para treinar a IA | Gerenciando e revisando os conhecimentos da empresa | Testando as respostas do Agente de IA na prática | Corrigindo e refinando os erros da Inteligência Artificial | Como ativar e supervisionar a IA nas conversas com clientes | Conclusão e Como se inscrever no canal" [ref=f45e1476]'
+                  - button "Mais" [ref=f45e1481]
+            - generic [ref=f45e1488]:
+              - link [ref=f45e1490] [cursor=pointer]:
+                - /url: /watch?v=t4SPV5wr-h8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1492] [cursor=pointer]:
+                - generic [ref=f45e1493]:
+                  - heading [level=3] [ref=f45e1495]:
+                    - link "Como automatizar seu WhatsApp com Inteligência Artificial | Ianoto Bot 1 minuto e 46 segundos" [ref=f45e1496]:
+                      - /url: /watch?v=t4SPV5wr-h8&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: Como automatizar seu WhatsApp com Inteligência Artificial | Ianoto Bot
+                  - generic [ref=f45e1499]:
+                    - generic [ref=f45e1500]: 11 visualizações
+                    - generic [ref=f45e1501]: •há 2 meses
+                - generic [ref=f45e1502]:
+                  - link "Acessar o canal IAnoto" [ref=f45e1503]:
+                    - /url: /@IAnoto-IA
+                  - link "IAnoto" [ref=f45e1508]:
+                    - /url: /@IAnoto-IA
+                - generic [ref=f45e1509]:
+                  - generic [ref=f45e1510]: Descubra como automatizar seu WhatsApp com Inteligência Artificial usando o Ianoto Bot. Neste vídeo de 1 minuto e 46 ...
+                  - tooltip "tooltip"
+            - generic [ref=f45e1512]:
+              - link [ref=f45e1514] [cursor=pointer]:
+                - /url: /watch?v=KkKlfAb3TSI&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1516] [cursor=pointer]:
+                - generic [ref=f45e1517]:
+                  - heading [level=3] [ref=f45e1519]:
+                    - 'link "N8N + WhatsApp GRÁTIS: Crie seu Agente de IA sem gastar NADA! (Tutorial fácil para iniciantes 2025) 13 minutos e 2 segundos" [ref=f45e1520]':
+                      - /url: /watch?v=KkKlfAb3TSI&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: "N8N + WhatsApp GRÁTIS: Crie seu Agente de IA sem gastar NADA! (Tutorial fácil para iniciantes 2025)"
+                  - generic [ref=f45e1523]:
+                    - generic [ref=f45e1524]: 801 mil visualizações
+                    - generic [ref=f45e1525]: •há 1 ano
+                - generic [ref=f45e1526]:
+                  - link "Acessar o canal Guilherme Lazarotto - Tecnologia & Automação" [ref=f45e1527]:
+                    - /url: /@guilherme_laz
+                  - link "Guilherme Lazarotto - Tecnologia & Automação" [ref=f45e1532]:
+                    - /url: /@guilherme_laz
+                - generic [ref=f45e1533]:
+                  - generic [ref=f45e1534]: Aprenda a criar um Chatbot no Whatsapp sem gastar NADA, utilizando o N8N e uma API de Whatsapp gratuita (WAHA)! Meu ...
+                  - tooltip "tooltip"
+                - generic [ref=f45e1537]:
+                  - generic [ref=f45e1538]:
+                    - generic [ref=f45e1539]: Resumo
+                    - button "Guilherme Lazarotto ensina a configurar o N8N, a API WAHA e o banco de dados Redis usando Docker Desktop no computador local. O tutorial abrange a conexão com o WhatsApp, integração com o Google Gemini para IA e criação de um fluxo de trabalho automatizado de ponta a ponta." [ref=f45e1542]
+                    - text: ·
+                  - button "Mais" [ref=f45e1547]
+            - generic [ref=f45e1554]:
+              - link [ref=f45e1556] [cursor=pointer]:
+                - /url: /watch?v=-OPfJnMRTJo&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1558] [cursor=pointer]:
+                - generic [ref=f45e1559]:
+                  - heading [level=3] [ref=f45e1561]:
+                    - 'link "Manychat para WhatsApp 2026: Como Criar um Robô que Vende no Automático (Tutorial) 11 minutos e 10 segundos" [ref=f45e1562]':
+                      - /url: /watch?v=-OPfJnMRTJo&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: "Manychat para WhatsApp 2026: Como Criar um Robô que Vende no Automático (Tutorial)"
+                  - generic [ref=f45e1565]:
+                    - generic [ref=f45e1566]: 1,4 mil visualizações
+                    - generic [ref=f45e1567]: •há 5 meses
+                - generic [ref=f45e1568]:
+                  - link "Acessar o canal Carlos Novaes" [ref=f45e1569]:
+                    - /url: /@CarlosNovaes
+                  - link "Carlos Novaes" [ref=f45e1574]:
+                    - /url: /@CarlosNovaes
+                - generic [ref=f45e1575]:
+                  - text: "Pegue sua conta FREE no ManyChat + Versão PRO com 14 dias Grátis: https://carlosnovaes.com.br/manychat ✓Serviço de ..."
+                  - tooltip "tooltip"
+            - generic [ref=f45e1577]:
+              - link [ref=f45e1579] [cursor=pointer]:
+                - /url: /watch?v=lv_CJBLuHik&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1581] [cursor=pointer]:
+                - generic [ref=f45e1582]:
+                  - heading [level=3] [ref=f45e1584]:
+                    - link "AUTOMAÇÃO PARA WHATSAPP! A FERRAMENTA MAIS COMPLETA! CHATBOT, AGENTE IA, MULTIPLOS ATENDENTES! 8 minutos e 2 segundos" [ref=f45e1585]:
+                      - /url: /watch?v=lv_CJBLuHik&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: AUTOMAÇÃO PARA WHATSAPP! A FERRAMENTA MAIS COMPLETA! CHATBOT, AGENTE IA, MULTIPLOS ATENDENTES!
+                  - generic [ref=f45e1588]:
+                    - generic [ref=f45e1589]: 95 visualizações
+                    - generic [ref=f45e1590]: •há 1 mês
+                - generic [ref=f45e1591]:
+                  - button "Canais de collab" [ref=f45e1593]
+                  - generic [ref=f45e1617]: Naasson Santos — Whats Lucrativo e mais 2
+                - generic [ref=f45e1620]:
+                  - text: "Site Oficial UltraBot Zap + Desconto + Bônus Link aqui: https://siteoficial.adm.br/ultrabot-zap Link aqui: ..."
+                  - tooltip "tooltip"
+                - img "Legendas descritivas" [ref=f45e1625]:
+                  - generic [ref=f45e1626]: Legendas
+                - generic [ref=f45e1629]:
+                  - generic [ref=f45e1630]:
+                    - generic [ref=f45e1633]: 5 capítulos
+                    - 'button "Automação para WhatsApp: Melhor Ferramenta de Chatbot 2026 | Múltiplos Atendentes no WhatsApp (Escala de Vendas) | Chatbot Automático + Inteligência Artificial (Passo a Passo) | Filtro de Contatos + Disparo em Massa (Sem Perder Tempo) | Funções Avançadas: Status, Grupos e Extração de Leads" [ref=f45e1635]'
+                  - button "Mais" [ref=f45e1640]
+            - generic [ref=f45e1647]:
+              - link [ref=f45e1649] [cursor=pointer]:
+                - /url: /watch?v=cQWdmkghDV0&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+              - generic [ref=f45e1651] [cursor=pointer]:
+                - generic [ref=f45e1652]:
+                  - heading [level=3] [ref=f45e1654]:
+                    - 'link "WhatsApp + IA para Negócios: Automação que Vende 23 minutos" [ref=f45e1655]':
+                      - /url: /watch?v=cQWdmkghDV0&pp=ygUyaWEgYXV0b21hY2FvIGJvdHMgd2hhdHNhcHAgY3JpYWRvciBicmFzaWxlaXJvIDIwMjY%3D
+                      - text: "WhatsApp + IA para Negócios: Automação que Vende"
+                  - generic [ref=f45e1658]:
+                    - generic [ref=f45e1659]: 4,8 mil visualizações
+                    - generic [ref=f45e1660]: •há 2 meses
+                - generic [ref=f45e1661]:
+                  - link "Acessar o canal Luciana Papini | Automação e IA" [ref=f45e1662]:
+                    - /url: /@lucianafpapini
+                  - link "Luciana Papini | Automação e IA" [ref=f45e1667]:
+                    - /url: /@lucianafpapini
+                - generic [ref=f45e1668]:
+                  - text: "Aprenda a ganhar R$10k/mês através das automações mais lucrativas: https://lucianapapini.com/descricao Guia Seu 1º passo ..."
+                  - tooltip "tooltip"
+                - generic [ref=f45e1671]:
+                  - generic [ref=f45e1672]:
+                    - generic [ref=f45e1675]: 7 capítulos
+                    - 'button "WhatsApp + IA para Negócios: Automação que Vende | Por que negócio local é o cliente ideal para gestor de automação | Apresentando o GPT Maker: como criar agentes sem programar | Caso 1: agente de atendimento e agendamento para clínica | Caso 2: agente de qualificação de leads para imobiliária | Caso 3: agente vendedor para empresa de energia solar | Como cobrar pela implementação e criar recorrência mensal" [ref=f45e1677]'
+                  - button "Mais" [ref=f45e1682]
+  - generic [ref=f45e1713]:
+    - link:
+      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CFXWoZMVQaoUS3Kuhsg_Zs7mRBtK2suKHAYPOyJLvFWQQASAAYM2AgICcA4IBF2NhLXB1Yi02MjE5ODExNzQ3MDQ5MzcxoAGf6LGdPqkCnlGJVL07ij6oAwTIAwqqBNUCT9Ar5ST6Pq-kwZMQDC6Rbm9RH0qGsNSYlNKIkSCPBvMaxLBVoAEsXDLAPZS3i8nGnNcXMRZ0aEH5MVrIQtLeED8olqSt_eSn5V4-YhJgnJIf2tAkUv9UU0EZFbPiQhWXNkewi5LzvcFdwZFlEOx7Bb1G-T_2ae9JusiJMRpXKv1YzxyxnQpmrizyEcEPGXZkcFy63cGUOJKY8NvMzPCqcYC8laxtIyfeks_Eeftns1fH_L_nGomVTYdYvJXncm73OnJ_s4zkrtr5Mou8MPa2mNfG2W-ij64XbXwOPPO6Oe2l-DJe28PGuAqtHNhkq625l2mK3b_UeLgolG4J02crwCTK9C1b2-sToP00Bals-u7JJ7Qfb0QbzWh3g6pA8pDQwG0oNtIb1hKXOnxDzZwzpORrw9Uv9tOSASFpvHhUfiBd38jP9uH9ZlmS3Zopm8yW8-1lOCWIBZ-srJpZkgUICBN4y8beiRmgBqEBgAefoIL9GJAHBKgH8sCxAqgHuMSxAqgH4baxAqgHpc-xAqgH552xAqgH6J2xAqgH77WxAqgH8LWxAqgH-dOxAqgHydqxAqgHqeCxAqgHhAioB6bUsQKoB6jSG6gHtgeoB7HcG6gHsJuxAqgHrrGxAqgH_bKxAqgHyM-xAqgHyc-xAqgHzcexAqgH8dGxAqgH_NWxAqgH-9WxAqgHjNaxAqgHi9axAqgHmuKxAqgHm-KxAqgHndexAqgHndSxAqgHgcYbqAf8r7ECqAfVzhuoB77ZsQKoB6vFG6gHnNwbqAe3obECqAfVqbECqAfn2rECqAfetbECkggLb1hzem0wdlJxMDSoCAHSCC4IgEEQARheMgKCAjoPgEKAwICAgICAgAKqgIAQSNmg0jVQFFiAwsS_78eVA2ABmgkdaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDOxCQTEqJ3ytJf5yAkXyAmPAcgJwgGYCwG6Cz0IAxAFGAQgBygBMBxAAUgAWH1gAGgAcAGIAQCYAQGiAQgKAKgCAdgCAqgBAdgBAYACAYgCBboDBXZpc2Ns0AsS0gwCEAGaDQESqg0CQlLIDQHSDbgBaHR0cHM6Ly9jaGF0Y2VudGVyLmNvbS5ici9scDM_dXRtX3NvdXJjZT1nb29nbGVhZHMmdXRtX21lZGl1bT1zZWFyY2gmdXRtX2NhbXBhaWduPWNoYXRjZW50ZXImdXRtX2NvbnRlbnQ9YWdlbnRlZGVpYSZ1dG1fdGVybT0mYWRfaWQ9ODEyODkzMzU1NzEzJmdhZF9zb3VyY2U9MiZnYWRfY2FtcGFpZ25pZD0yMzk0NjAwODA5NbgT____________AbAUA8AVgYCAQNAVAdgVAeIWAggBgBcBihcYCAMYASABKAEwATgBQAFIAVABWAFgAmgBoBcBqRfdVTgpOAyhOroXBigAMAA4AdAYAfAYAcIZAggB&gclid=EAIaIQobChMIhdTEv-_HlQMV3FVIAB3ZWS5iEAEYASAAEgLP0fD_BwE&num=1&cid=CAASwwHkaPQJVka7xd6lIOnzFYZ2sLf68IvmlATMHSy2XJpu0dPOUQjXSQnIZR9Jn8DZDwr5VtD6zvNs9XD3UN1mtgNZLlthnNaXDMwUNLeEPli3AEBqYolGpeYf-n2VTLg_AqioMJgUUonBtd-FDAZeh6tmU401EvtrFbh6l1jDpnY2DsN8BDLOt5kF0vJjDOO38OQ3w4lJNmOGUcuK99pDbGzO2mGcJkIIHzM4mBBYyXuIqUhSu9lk_tVU7f51cwUdcmGYQMA&ad_cpn=%5BCPN%5D&sig=AOD64_2iSQz7LjxauugI20Kx5qVS4BEHWw&ctype=110&video_id=oXszm0vRq04&label=video_click_to_advertiser_site&ms=%5BCLICK_MS%5D&nb=21&nx=%5BNX%5D&ny=%5BNY%5D&dim=%5BDIM%5D

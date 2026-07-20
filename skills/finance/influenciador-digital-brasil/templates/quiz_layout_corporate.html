@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px; height: 1350px;
+    background: #ffffff;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    display: flex; flex-direction: column;
+    overflow: hidden;
+  }
+  .top-bar {
+    height: 8px;
+    background: linear-gradient(90deg, #2563EB, #3B82F6, #60A5FA);
+  }
+  .header {
+    padding: 40px 60px 20px 60px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .logo-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, #2563EB, #3B82F6);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 24px; font-weight: bold;
+  }
+  .logo-text { font-size: 22px; font-weight: 700; color: #1E293B; }
+  .logo-sub { font-size: 13px; color: #64748B; }
+  .tag-row {
+    padding: 0 60px; display: flex; gap: 10px;
+  }
+  .tag {
+    background: #EFF6FF; color: #2563EB;
+    padding: 6px 16px; border-radius: 20px;
+    font-size: 14px; font-weight: 600;
+  }
+  .badge {
+    background: #F0FDF4; color: #16A34A;
+    padding: 6px 16px; border-radius: 20px;
+    font-size: 14px; font-weight: 600;
+  }
+  .main-content {
+    flex: 1; display: flex; flex-direction: column;
+    justify-content: center; padding: 40px 80px;
+  }
+  .line {
+    width: 60px; height: 4px; background: #2563EB;
+    border-radius: 2px; margin-bottom: 24px;
+  }
+  .question-label {
+    font-size: 16px; color: #64748B; text-transform: uppercase;
+    letter-spacing: 3px; margin-bottom: 12px; font-weight: 600;
+  }
+  .question {
+    font-size: 38px; font-weight: 700; color: #0F172A;
+    line-height: 1.3; margin-bottom: 40px;
+  }
+  .alternatives {
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .alt {
+    display: flex; align-items: center; gap: 16px;
+    padding: 20px 24px;
+    border: 2px solid #E2E8F0;
+    border-radius: 16px;
+    font-size: 24px; color: #334155;
+  }
+  .alt-letter {
+    width: 48px; height: 48px;
+    background: #F1F5F9;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 22px; color: #475569;
+  }
+  .footer {
+    padding: 30px 60px; display: flex;
+    justify-content: space-between; align-items: center;
+    border-top: 1px solid #E2E8F0;
+  }
+  .footer-text { font-size: 15px; color: #94A3B8; }
+  .slide-count {
+    font-size: 15px; color: #475569; font-weight: 600;
+    background: #F1F5F9; padding: 8px 18px; border-radius: 20px;
+  }
+</style>
+</head>
+<body>
+  <div class="top-bar"></div>
+  <div class="header">
+    <div class="logo-icon">📊</div>
+    <div>
+      <div class="logo-text">@quiz_financas</div>
+      <div class="logo-sub">Finanças & Programação</div>
+    </div>
+  </div>
+  <div class="tag-row">
+    <span class="tag">{{CATEGORIA}}</span>
+    <span class="badge">{{NIVEL}}</span>
+  </div>
+  <div class="main-content">
+    <div class="line"></div>
+    <div class="question-label">P E R G U N T A</div>
+    <div class="question">{{PERGUNTA}}</div>
+    <div class="alternatives">
+      <div class="alt"><div class="alt-letter">A</div><div>{{ALT_A}}</div></div>
+      <div class="alt"><div class="alt-letter">B</div><div>{{ALT_B}}</div></div>
+      <div class="alt"><div class="alt-letter">C</div><div>{{ALT_C}}</div></div>
+      <div class="alt"><div class="alt-letter">D</div><div>{{ALT_D}}</div></div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="footer-text">Resposta amanhã nos stories ⏰</div>
+    <div class="slide-count">1 / 5</div>
+  </div>
+</body>
+</html>

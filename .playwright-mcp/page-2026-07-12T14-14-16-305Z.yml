@@ -1,0 +1,214 @@
+- generic [active] [ref=e1]:
+  - region "We value your privacy" [ref=e2]:
+    - generic [ref=e5]:
+      - heading "We value your privacy" [level=2] [ref=e6]
+      - generic [ref=e7]:
+        - paragraph [ref=e9]: We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies.
+        - generic [ref=e10]:
+          - button "Customise" [ref=e11] [cursor=pointer]
+          - button "Reject All" [ref=e12] [cursor=pointer]
+          - button "Accept All" [ref=e13] [cursor=pointer]
+  - link "Skip to content" [ref=e15] [cursor=pointer]:
+    - /url: "#wp--skip-link--target"
+  - generic [ref=e16]:
+    - banner [ref=e17]:
+      - banner [ref=e18]:
+        - generic [ref=e19]:
+          - link [ref=e23] [cursor=pointer]:
+            - /url: https://towardsdatascience.com/
+            - img "Towards Data Science" [ref=e24]
+          - generic [ref=e25]:
+            - navigation [ref=e26]:
+              - button "Toggle Mobile Navigation" [ref=e28] [cursor=pointer]
+            - button "Toggle Search" [ref=e34] [cursor=pointer]
+      - iframe [ref=e41]:
+        - generic [ref=f4e9] [cursor=pointer]:
+          - strong [ref=f4e11]: Ship AI Agents With Confidence
+          - generic [ref=f4e12]: Discover how to benchmark agent behavior against golden-path trajectories before hitting production.
+    - main [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Page Not Found" [level=2] [ref=e45]
+          - heading "404" [level=1] [ref=e46]
+          - paragraph [ref=e47]: Unfortunately, this page could not be found. Try searching your favorite topic.
+          - paragraph [ref=e48]:
+            - text: Or, why not write the article you were looking for?
+            - link "Submit an article here." [ref=e49] [cursor=pointer]:
+              - /url: https://towardsdatascience.com/questions-96667b06af5/
+        - search [ref=e50]:
+          - generic [ref=e51]: Search
+          - generic [ref=e52]:
+            - searchbox "Search" [ref=e53]
+            - button "Search" [ref=e54] [cursor=pointer]
+        - separator [ref=e57]: ···
+        - generic [ref=e58]:
+          - heading "All the Latest" [level=2] [ref=e59]
+          - list [ref=e61]:
+            - listitem [ref=e62] [cursor=pointer]:
+              - generic [ref=e63]:
+                - figure [ref=e64]
+                - generic [ref=e65]:
+                  - generic [ref=e66]:
+                    - heading [level=2] [ref=e67]:
+                      - link "How to Orchestrate 100+ Agents With Claude Code" [ref=e68]:
+                        - /url: https://towardsdatascience.com/how-to-orchestrate-100-agents-with-claude-code/
+                    - link "LLM Applications" [ref=e69]:
+                      - /url: https://towardsdatascience.com/category/artificial-intelligence/llm-applications/
+                  - paragraph [ref=e71]: Run 100+ agents in parallel
+                  - generic [ref=e73]:
+                    - link "Eivind Kjosbakken" [ref=e75]:
+                      - /url: https://towardsdatascience.com/author/oieivind/
+                    - generic [ref=e76]:
+                      - time [ref=e78]: Jul 12
+                      - generic [ref=e79]: 8 min read
+            - listitem [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]:
+                - figure [ref=e82]
+                - generic [ref=e83]:
+                  - generic [ref=e84]:
+                    - heading [level=2] [ref=e85]:
+                      - link "Long Context Isn’t Free — I Built a Safe Prompt-Pruning Layer That Makes LLM Systems Work" [ref=e86]:
+                        - /url: https://towardsdatascience.com/long-context-isnt-free-i-built-a-safe-prompt-pruning-layer-that-makes-llm-systems-work/
+                    - link "Large Language Model" [ref=e87]:
+                      - /url: https://towardsdatascience.com/category/large-language-model/
+                  - paragraph [ref=e89]: LLMs don’t fail because they forget—they fail because they remember too much. As conversations grow,…
+                  - generic [ref=e91]:
+                    - link "Emmimal P Alexander" [ref=e93]:
+                      - /url: https://towardsdatascience.com/author/emmimalp-alexander/
+                    - generic [ref=e94]:
+                      - time [ref=e96]: Jul 11
+                      - generic [ref=e97]: 22 min read
+            - listitem [ref=e98] [cursor=pointer]:
+              - generic [ref=e99]:
+                - figure [ref=e100]
+                - generic [ref=e101]:
+                  - generic [ref=e102]:
+                    - heading [level=2] [ref=e103]:
+                      - 'link "That Is Embarrassing: Why Frontier AI Still Makes Things Up, and What to Do About It" [ref=e104]':
+                        - /url: https://towardsdatascience.com/that-is-embarrassing-why-frontier-ai-still-makes-things-up-and-what-to-do-about-it/
+                    - link "Artificial Intelligence" [ref=e105]:
+                      - /url: https://towardsdatascience.com/category/artificial-intelligence/
+                  - paragraph [ref=e107]: The best AI models still hallucinate. These hallucinations are sometimes funny, and sometimes cause actual…
+                  - generic [ref=e109]:
+                    - link "Omer Rosenbaum" [ref=e111]:
+                      - /url: https://towardsdatascience.com/author/omer-rosenbaum/
+                    - generic [ref=e112]:
+                      - time [ref=e114]: Jul 11
+                      - generic [ref=e115]: 22 min read
+            - listitem [ref=e116] [cursor=pointer]:
+              - generic [ref=e117]:
+                - figure [ref=e118]
+                - generic [ref=e119]:
+                  - generic [ref=e120]:
+                    - heading [level=2] [ref=e121]:
+                      - link "I Built My Second ETL Pipeline. This Time, I Started Thinking Like a Data Engineer" [ref=e122]:
+                        - /url: https://towardsdatascience.com/i-built-my-second-etl-pipeline-this-time-i-started-thinking-like-a-data-engineer/
+                    - link "Data Engineering" [ref=e123]:
+                      - /url: https://towardsdatascience.com/category/data-science/data-engineering/
+                  - paragraph [ref=e125]: Building a production-ready RSS pipeline with Python, Docker, PostgreSQL, and Kestra
+                  - generic [ref=e127]:
+                    - link "Ibrahim Salami" [ref=e129]:
+                      - /url: https://towardsdatascience.com/author/ibrahim-salami/
+                    - generic [ref=e130]:
+                      - time [ref=e132]: Jul 10
+                      - generic [ref=e133]: 18 min read
+            - listitem [ref=e134] [cursor=pointer]:
+              - generic [ref=e135]:
+                - figure [ref=e136]
+                - generic [ref=e137]:
+                  - generic [ref=e138]:
+                    - heading [level=2] [ref=e139]:
+                      - 'link "PySpark for Beginners: Building Intermediate-Level Skills" [ref=e140]':
+                        - /url: https://towardsdatascience.com/pyspark-for-beginners-building-intermediate-level-skills/
+                    - link "Programming" [ref=e141]:
+                      - /url: https://towardsdatascience.com/category/programming/
+                  - paragraph [ref=e143]: A practical next step into partitions, shuffles, joins, caching, and execution plans.
+                  - generic [ref=e145]:
+                    - link "Thomas Reid" [ref=e147]:
+                      - /url: https://towardsdatascience.com/author/thomas_reid/
+                    - generic [ref=e148]:
+                      - time [ref=e150]: Jul 10
+                      - generic [ref=e151]: 16 min read
+            - listitem [ref=e152] [cursor=pointer]:
+              - generic [ref=e153]:
+                - figure [ref=e154]
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - heading [level=2] [ref=e157]:
+                      - link "RAG Was Always a Temporary Workaround. What is Next?" [ref=e158]:
+                        - /url: https://towardsdatascience.com/rag-was-always-a-temporary-workaround-what-is-next/
+                    - link "Machine Learning" [ref=e159]:
+                      - /url: https://towardsdatascience.com/category/artificial-intelligence/machine-learning/
+                  - paragraph [ref=e161]: Vector databases are a temporary bridge. Discover why the next AI infrastructure revolution relies on…
+                  - generic [ref=e163]:
+                    - link "Anubhab Banerjee" [ref=e165]:
+                      - /url: https://towardsdatascience.com/author/anubhab-banerjee/
+                    - generic [ref=e166]:
+                      - time [ref=e168]: Jul 10
+                      - generic [ref=e169]: 8 min read
+            - listitem [ref=e170] [cursor=pointer]:
+              - generic [ref=e171]:
+                - figure [ref=e172]
+                - generic [ref=e173]:
+                  - generic [ref=e174]:
+                    - heading [level=2] [ref=e175]:
+                      - link "The Big Con of Agentic AI" [ref=e176]:
+                        - /url: https://towardsdatascience.com/the-big-con-of-agentic-ai/
+                    - link "Agentic AI" [ref=e177]:
+                      - /url: https://towardsdatascience.com/category/artificial-intelligence/agentic-ai/
+                  - paragraph [ref=e179]: What our over-dependence on external consulting teaches us about delegating our minds to machines
+                  - generic [ref=e181]:
+                    - link "Chinmay Kakatkar" [ref=e183]:
+                      - /url: https://towardsdatascience.com/author/kcpub21/
+                    - generic [ref=e184]:
+                      - time [ref=e186]: Jul 10
+                      - generic [ref=e187]: 25 min read
+    - contentinfo [ref=e188]:
+      - generic [ref=e189]:
+        - list [ref=e191]:
+          - listitem [ref=e192]:
+            - link "YouTube" [ref=e193] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/TowardsDataScience
+          - listitem [ref=e197]:
+            - link "X" [ref=e198] [cursor=pointer]:
+              - /url: https://x.com/TDataScience
+          - listitem [ref=e202]:
+            - link "LinkedIn" [ref=e203] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/towards-data-science/?originalSubdomain=ca
+          - listitem [ref=e207]:
+            - link "Threads" [ref=e208] [cursor=pointer]:
+              - /url: https://www.threads.net/@towardsdatascience
+          - listitem [ref=e212]:
+            - link "Bluesky" [ref=e213] [cursor=pointer]:
+              - /url: https://bsky.app/profile/towardsdatascience.com
+        - generic [ref=e217]:
+          - generic [ref=e218]:
+            - link [ref=e220] [cursor=pointer]:
+              - /url: https://towardsdatascience.com/
+              - img "Towards Data Science" [ref=e221]
+            - paragraph [ref=e222]: Your home for data science and Al. The world’s leading publication for data science, data analytics, data engineering, machine learning, and artificial intelligence professionals.
+            - generic [ref=e223]: © Insight Media Group, LLC 2026
+          - generic [ref=e225]:
+            - button "Subscribe to Our Newsletter" [ref=e228] [cursor=pointer]
+            - navigation "Site Footer Navigation" [ref=e229]:
+              - list [ref=e230]:
+                - listitem [ref=e231]:
+                  - link "Write For TDS" [ref=e232] [cursor=pointer]:
+                    - /url: https://towardsdatascience.com/questions-96667b06af5/
+                  - text: •
+                - listitem [ref=e233]:
+                  - link "About" [ref=e234] [cursor=pointer]:
+                    - /url: https://towardsdatascience.com/about-towards-data-science-d691af11cc2f/
+                  - text: •
+                - listitem [ref=e235]:
+                  - link "Advertise" [ref=e236] [cursor=pointer]:
+                    - /url: https://contact.towardsdatascience.com/advertise-with-towards-data-science
+                  - text: •
+                - listitem [ref=e237]:
+                  - link "Privacy Policy" [ref=e238] [cursor=pointer]:
+                    - /url: https://towardsdatascience.com/privacy-policy/
+                  - text: •
+                - listitem [ref=e239]:
+                  - link "Terms of Use" [ref=e240] [cursor=pointer]:
+                    - /url: https://towardsdatascience.com/website-terms-of-use/
+  - generic [ref=e241]: Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.
