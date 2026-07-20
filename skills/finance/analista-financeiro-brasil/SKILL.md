@@ -461,14 +461,41 @@ O script produz `~/.hermes/finance/exports/DRE_Modelo_Profissional.xlsx` com:
 ou `pip install --user`. Verificar com `python3 -c "import openpyxl"` antes de rodar.
 Fallback: adicionar `sys.path.insert(0, '/home/fabiorjvr/.local/lib/python3.12/site-packages')`.
 
-### Extensão para Normas Oficiais (References)
+### Extensão para Normas Oficiais — Extração do Planalto (Técnica Validada)
 
-Para reduzir alucinação em análises, adicionar normas oficiais brasileiras como
-arquivos de referência na pasta `references/`:
-- `references/normas-cpc-oficiais.md` — CPC 00, 26, 27, 15, 01 (fonte: cpccomite.org.br)
-- `references/lei-6404-76.md` — Lei das S/As
-- `references/normas-bacen.md` — Normas Banco Central
-- `references/normas-cvm.md` — Instruções CVM
+Para extrair texto de Leis Complementares do site do Planalto (planalto.gov.br), o método `browser_navigate` e `wget`/`curl` diretocostumam falhar por IPv6 lento/bloqueio. A técnica validada (20/07/2026) é:
+
+```python
+import urllib.request
+
+def fetch_planalto(url, timeout=60):
+    """Baixa texto de lei do Planalto. Funciona onde browser/wget falham."""
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    resp = urllib.request.urlopen(req, timeout=timeout)
+    return resp.read().decode('latin-1', errors='replace')
+
+texto = fetch_planalto("https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm")
+```
+
+Depois de baixar, limpar HTML e buscar artigos com regex:
+```python
+import re
+texto_limpo = re.sub(r'<[^>]+>', ' ', texto)
+texto_limpo = re.sub(r'&nbsp;|\xa0', ' ', texto_limpo)
+texto_limpo = re.sub(r'\s+', ' ', texto_limpo)
+# Buscar artigo específico:
+m = re.findall(r'Art\. 38-A.{0,3000}', texto_limpo)
+```
+
+URLs de leis comuns:
+- LC 123/2006 (Simples Nacional): `https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm`
+- LC 214/2025 (IBS/CBS): `https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp214.htm`
+
+### Extensão para Normas Oficiais (References) — Leis Complementares (NOVO 20/07/2026)
+
+Para reduzir alucinação em reformas tributárias e regras legais, a skill mantém referências de leis já consultadas:
+- `references/lc-214-2025-iva.md` — Lei Complementar 214/2025 artigos chave do cronograma IBS/CBS
+- `references/lc-123-2006-simples.md` — Lei Complementar 123/2006 artigos 38-A (multas) e 18-A (MEI)
 
 Na SKILL.md, adicionar à tabela de referências com gatilho de carregamento.
 O modelo DEVE ler o reference ANTES de responder sobre o tema.
